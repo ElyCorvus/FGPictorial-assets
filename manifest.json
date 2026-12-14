@@ -1,8 +1,8 @@
 {
-  "releaseId": "v20261210",
-  "generatedAt": "2026-12-09T19:45:27.900Z",
+  "releaseId": "v20261215",
+  "generatedAt": "2026-12-14T18:14:42.827Z",
   "keyId": "bd9d63884be6",
-  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261210/",
+  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261215/",
   "assetBase": "https://cdn.jsdelivr.net/gh/ElyCorvus/FGPictorial-assets@main",
   "tables": {
     "main": {
@@ -56,13 +56,13 @@
       "src": "jsd"
     },
     "activity": {
-      "hash": "64587758fc84a5b51bcbf3f2b4529a45eecdcbfebb3fa73ccadb997a4db7a1c4",
+      "hash": "6302ef8f87b63589e0e2bf4417340ec00b3e6a5463cc1b8da8923cc1228abe10",
       "count": 18,
       "file": "data/activity.enc",
-      "bytes": 74420,
-      "plainBytes": 55797,
+      "bytes": 76580,
+      "plainBytes": 57417,
       "fileZ": "data/activity.z.enc",
-      "bytesZ": 9048,
+      "bytesZ": 9128,
       "src": "jsd"
     },
     "announcement": {
@@ -96,13 +96,13 @@
       "src": "jsd"
     },
     "chess2": {
-      "hash": "9b3be0e5709b7505cc603669529720df332b6fecd4a1ddbdd399f851660e1e7b",
+      "hash": "81e9a0b3356c8873e859eb0854597af6132237c21db8df75b478cb0d45493c2d",
       "count": 6,
       "file": "data/chess2.enc",
-      "bytes": 105224,
-      "plainBytes": 78902,
+      "bytes": 105292,
+      "plainBytes": 78952,
       "fileZ": "data/chess2.z.enc",
-      "bytesZ": 15088,
+      "bytesZ": 15548,
       "src": "jsd"
     },
     "cardSeasons": {
@@ -156,12 +156,12 @@
   "assetTotalBytes": 16142907,
   "bundle": {
     "file": "data/all.enc",
-    "bytes": 1010272,
+    "bytes": 1012500,
     "src": "jsd"
   },
   "bundleZ": {
     "file": "data/all.z.enc",
-    "bytes": 189576,
+    "bytes": 190116,
     "src": "jsd"
   }
 }
