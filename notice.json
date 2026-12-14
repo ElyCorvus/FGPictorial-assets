@@ -1,5 +1,5 @@
 {
-  "notice": "卡牌赛季「冬日暖意」第二周，本周有烟花卡牌。\n本周活动推荐 烹调≈汉堡>木桶漂流>可乐，需要赶着集齐第一套的朋友可以全勤。\n\n新餐厅系列内容与本季卡册已更新。",
+  "notice": "卡牌赛季「冬日暖意」第三周。\n本周活动推荐 汪汪寻骨≈芝士漂流>象背≈拳击。\n\n新餐厅系列内容与本季卡册已更新。",
   "changelog": [
     {
       "date": "2026-11-19",
@@ -87,53 +87,58 @@
       {
         "label": "周一",
         "acts": [
-          "FloatRace",
-          "Clover"
+          "Collection",
+          "Clover",
+          "Gems"
         ]
       },
       {
         "label": "周二",
         "acts": [
-          "FireRank",
-          "DoubleCardPack"
+          "UpgradeRace",
+          "DoubleCardPack",
+          "Gems"
         ]
       },
       {
         "label": "周三",
         "acts": [
-          "FireRank",
+          "UpgradeRace",
           "DrawerRush"
         ]
       },
       {
         "label": "周四",
         "acts": [
-          "birdToFly",
+          "GymSprint",
+          "BigdayRush",
           "SurpriseBox"
         ]
       },
       {
         "label": "周五",
         "acts": [
-          "Burger"
+          "bumperCar",
+          "BigdayRush"
         ]
       },
       {
         "label": "周六",
         "acts": [
-          "Burger",
+          "bumperCar",
+          "BigdayRush",
           "DoubleCardPack"
         ]
       },
       {
         "label": "周日",
         "acts": [
-          "Burger",
+          "bumperCar",
           "ClimbTower"
         ]
       }
     ],
-    "weekStart": "2026-12-07"
+    "weekStart": "2026-12-14"
   },
   "thanks": {
     "list": [
@@ -307,5 +312,5 @@
     "mode": "auto",
     "probeTimeoutMs": 3000
   },
-  "updatedAt": "2026-12-11T17:46:28.935Z"
+  "updatedAt": "2026-12-14T02:01:12.773Z"
 }
