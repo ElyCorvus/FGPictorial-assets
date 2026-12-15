@@ -179,6 +179,10 @@
         "amount": 16.66
       },
       {
+        "name": "Puffkten",
+        "amount": 10.4
+      },
+      {
         "name": "Sssn",
         "amount": 10
       },
@@ -200,10 +204,6 @@
       },
       {
         "name": "灯泡ovo",
-        "amount": 5.2
-      },
-      {
-        "name": "Puffkten",
         "amount": 5.2
       },
       {
@@ -312,5 +312,5 @@
     "mode": "auto",
     "probeTimeoutMs": 3000
   },
-  "updatedAt": "2026-12-14T06:48:51.790Z"
+  "updatedAt": "2026-12-15T17:29:17.233Z"
 }
