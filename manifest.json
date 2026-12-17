@@ -1,8 +1,8 @@
 {
-  "releaseId": "v20261215",
-  "generatedAt": "2026-12-14T18:14:42.827Z",
+  "releaseId": "v20261218",
+  "generatedAt": "2026-12-17T16:11:27.679Z",
   "keyId": "bd9d63884be6",
-  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261215/",
+  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261218/",
   "assetBase": "https://cdn.jsdelivr.net/gh/ElyCorvus/FGPictorial-assets@main",
   "tables": {
     "main": {
@@ -56,11 +56,11 @@
       "src": "jsd"
     },
     "activity": {
-      "hash": "6302ef8f87b63589e0e2bf4417340ec00b3e6a5463cc1b8da8923cc1228abe10",
+      "hash": "9864be3a9a17c01b25c1abebd9ada9b4f302ebfef660c6e326a6fa6b80ee892d",
       "count": 18,
       "file": "data/activity.enc",
-      "bytes": 76580,
-      "plainBytes": 57417,
+      "bytes": 76588,
+      "plainBytes": 57423,
       "fileZ": "data/activity.z.enc",
       "bytesZ": 9128,
       "src": "jsd"
@@ -96,13 +96,13 @@
       "src": "jsd"
     },
     "chess2": {
-      "hash": "81e9a0b3356c8873e859eb0854597af6132237c21db8df75b478cb0d45493c2d",
+      "hash": "1735e9ade5acacb3875c0c7ae4b3dc6b68d861e0c99533883e2f0e0fae976765",
       "count": 6,
       "file": "data/chess2.enc",
-      "bytes": 105292,
-      "plainBytes": 78952,
+      "bytes": 108556,
+      "plainBytes": 81400,
       "fileZ": "data/chess2.z.enc",
-      "bytesZ": 15548,
+      "bytesZ": 16016,
       "src": "jsd"
     },
     "cardSeasons": {
@@ -137,6 +137,7 @@
     }
   },
   "banners": [
+    "banner/10cc7b040246.png",
     "banner/15e7eee950cb.png",
     "banner/1e550f0521de.png",
     "banner/4d13af83d0ed.png",
@@ -153,15 +154,15 @@
     "banner/e357d8cbb1ff.png",
     "banner/f1ddf98255ba.png"
   ],
-  "assetTotalBytes": 16142907,
+  "assetTotalBytes": 16193446,
   "bundle": {
     "file": "data/all.enc",
-    "bytes": 1012500,
+    "bytes": 1015772,
     "src": "jsd"
   },
   "bundleZ": {
     "file": "data/all.z.enc",
-    "bytes": 190116,
+    "bytes": 190584,
     "src": "jsd"
   }
 }
