@@ -1,8 +1,8 @@
 {
-  "releaseId": "v20261218",
-  "generatedAt": "2026-12-17T16:11:27.679Z",
+  "releaseId": "v20261218-2",
+  "generatedAt": "2026-12-18T09:21:40.313Z",
   "keyId": "bd9d63884be6",
-  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261218/",
+  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261218-2/",
   "assetBase": "https://cdn.jsdelivr.net/gh/ElyCorvus/FGPictorial-assets@main",
   "tables": {
     "main": {
@@ -56,13 +56,13 @@
       "src": "jsd"
     },
     "activity": {
-      "hash": "9864be3a9a17c01b25c1abebd9ada9b4f302ebfef660c6e326a6fa6b80ee892d",
+      "hash": "63be55819978eb0237bfba29b69e7ff3c317e7a0326693f75e615d28fa9115e2",
       "count": 18,
       "file": "data/activity.enc",
-      "bytes": 76588,
-      "plainBytes": 57423,
+      "bytes": 76836,
+      "plainBytes": 57610,
       "fileZ": "data/activity.z.enc",
-      "bytesZ": 9128,
+      "bytesZ": 9288,
       "src": "jsd"
     },
     "announcement": {
@@ -157,12 +157,12 @@
   "assetTotalBytes": 16193446,
   "bundle": {
     "file": "data/all.enc",
-    "bytes": 1015772,
+    "bytes": 1016020,
     "src": "jsd"
   },
   "bundleZ": {
     "file": "data/all.z.enc",
-    "bytes": 190584,
+    "bytes": 190744,
     "src": "jsd"
   }
 }
