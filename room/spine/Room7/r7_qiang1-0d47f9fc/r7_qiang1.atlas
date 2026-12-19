@@ -1,0 +1,167 @@
+
+r7_qiang1.png
+size: 1169,1732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bangsheng1
+  rotate: true
+  xy: 1144, 1698
+  size: 32, 16
+  orig: 34, 18
+  offset: 1, 1
+  index: -1
+bangsheng2
+  rotate: true
+  xy: 1144, 1698
+  size: 32, 16
+  orig: 34, 18
+  offset: 1, 1
+  index: -1
+denglong1
+  rotate: true
+  xy: 868, 693
+  size: 68, 92
+  orig: 70, 94
+  offset: 1, 1
+  index: -1
+denglong1guang
+  rotate: true
+  xy: 1115, 1009
+  size: 56, 48
+  orig: 65, 56
+  offset: 5, 4
+  index: -1
+denglong2
+  rotate: true
+  xy: 962, 693
+  size: 68, 91
+  orig: 70, 93
+  offset: 1, 1
+  index: -1
+denglong2guang
+  rotate: true
+  xy: 1115, 951
+  size: 56, 47
+  orig: 65, 55
+  offset: 5, 4
+  index: -1
+gan
+  rotate: false
+  xy: 780, 679
+  size: 27, 487
+  orig: 29, 489
+  offset: 1, 1
+  index: -1
+hongyu
+  rotate: true
+  xy: 809, 763
+  size: 186, 92
+  orig: 186, 93
+  offset: 0, 1
+  index: -1
+hongyuxian
+  rotate: true
+  xy: 780, 1168
+  size: 55, 28
+  orig: 57, 30
+  offset: 1, 1
+  index: -1
+lanyuxian
+  rotate: true
+  xy: 780, 1168
+  size: 55, 28
+  orig: 57, 30
+  offset: 1, 1
+  index: -1
+hua1
+  rotate: true
+  xy: 1055, 873
+  size: 60, 61
+  orig: 62, 65
+  offset: 1, 2
+  index: -1
+hua2
+  rotate: false
+  xy: 1055, 935
+  size: 54, 46
+  orig: 57, 49
+  offset: 1, 1
+  index: -1
+hua3
+  rotate: true
+  xy: 1115, 1067
+  size: 65, 49
+  orig: 68, 51
+  offset: 2, 1
+  index: -1
+hua4
+  rotate: true
+  xy: 1115, 1134
+  size: 47, 51
+  orig: 49, 53
+  offset: 1, 1
+  index: -1
+hua5
+  rotate: true
+  xy: 1115, 1225
+  size: 51, 52
+  orig: 53, 55
+  offset: 1, 2
+  index: -1
+lanyu
+  rotate: true
+  xy: 903, 763
+  size: 186, 91
+  orig: 187, 92
+  offset: 0, 0
+  index: -1
+mugun
+  rotate: true
+  xy: 809, 685
+  size: 76, 57
+  orig: 78, 59
+  offset: 1, 1
+  index: -1
+room7_wall_01
+  rotate: true
+  xy: 2, 2
+  size: 1221, 776
+  orig: 1223, 778
+  offset: 1, 1
+  index: -1
+shu1
+  rotate: true
+  xy: 812, 1278
+  size: 452, 330
+  orig: 454, 332
+  offset: 1, 1
+  index: -1
+shu2
+  rotate: true
+  xy: 780, 61
+  size: 616, 378
+  orig: 618, 380
+  offset: 1, 1
+  index: -1
+shu3
+  rotate: false
+  xy: 812, 983
+  size: 301, 293
+  orig: 303, 295
+  offset: 1, 1
+  index: -1
+shu4
+  rotate: false
+  xy: 2, 1225
+  size: 808, 505
+  orig: 810, 507
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 1115, 1183
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

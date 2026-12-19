@@ -1,0 +1,69 @@
+
+r7_men1.png
+size: 858,858
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_houhuayuan
+  rotate: true
+  xy: 2, 2
+  size: 297, 512
+  orig: 316, 514
+  offset: 4, 1
+  index: -1
+1_men
+  rotate: false
+  xy: 328, 362
+  size: 273, 494
+  orig: 275, 496
+  offset: 1, 1
+  index: -1
+1_menkuang
+  rotate: false
+  xy: 2, 301
+  size: 324, 555
+  orig: 328, 557
+  offset: 1, 1
+  index: -1
+1_menliang
+  rotate: true
+  xy: 516, 11
+  size: 349, 216
+  orig: 351, 218
+  offset: 1, 1
+  index: -1
+3_denglong
+  rotate: true
+  xy: 603, 546
+  size: 72, 107
+  orig: 74, 109
+  offset: 1, 1
+  index: -1
+3_denglongguang
+  rotate: false
+  xy: 603, 620
+  size: 79, 84
+  orig: 89, 94
+  offset: 5, 5
+  index: -1
+3_denglongzuo
+  rotate: true
+  xy: 328, 306
+  size: 54, 62
+  orig: 56, 64
+  offset: 1, 1
+  index: -1
+3_xiangkuang
+  rotate: false
+  xy: 603, 706
+  size: 121, 150
+  orig: 123, 152
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 392, 320
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

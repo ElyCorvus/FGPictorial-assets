@@ -1,0 +1,34 @@
+
+r18_diban1.png
+size: 1922,904
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_shedeng1
+  rotate: false
+  xy: 1391, 423
+  size: 511, 479
+  orig: 523, 487
+  offset: 8, 5
+  index: -1
+1_shedeng2
+  rotate: false
+  xy: 1391, 2
+  size: 529, 419
+  orig: 544, 430
+  offset: 7, 7
+  index: -1
+room18_floor_00
+  rotate: false
+  xy: 2, 94
+  size: 1387, 808
+  orig: 1387, 808
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 2, 40
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,69 @@
+
+r14_xiaohuatan1.png
+size: 364,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_huatan
+  rotate: false
+  xy: 2, 180
+  size: 261, 182
+  orig: 263, 184
+  offset: 1, 1
+  index: -1
+2_caocong
+  rotate: false
+  xy: 2, 2
+  size: 261, 176
+  orig: 261, 176
+  offset: 0, 0
+  index: -1
+2_hua1
+  rotate: false
+  xy: 265, 52
+  size: 38, 35
+  orig: 40, 38
+  offset: 1, 1
+  index: -1
+2_hua2
+  rotate: false
+  xy: 265, 168
+  size: 37, 42
+  orig: 39, 44
+  offset: 1, 1
+  index: -1
+2_hua3
+  rotate: true
+  xy: 265, 212
+  size: 40, 39
+  orig: 44, 41
+  offset: 2, 1
+  index: -1
+2_hua4
+  rotate: true
+  xy: 265, 128
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1
+2_hua5
+  rotate: false
+  xy: 265, 308
+  size: 54, 54
+  orig: 57, 56
+  offset: 2, 1
+  index: -1
+2_hua6
+  rotate: false
+  xy: 265, 89
+  size: 36, 37
+  orig: 38, 40
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: false
+  xy: 265, 254
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

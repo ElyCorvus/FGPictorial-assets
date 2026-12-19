@@ -1,0 +1,202 @@
+
+r13_xiaoxiangyizi1.png
+size: 554,554
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dianzi1
+  rotate: false
+  xy: 2, 158
+  size: 163, 109
+  orig: 165, 111
+  offset: 1, 1
+  index: -1
+1_dianzi2
+  rotate: false
+  xy: 167, 158
+  size: 160, 109
+  orig: 163, 111
+  offset: 1, 1
+  index: -1
+1_dianzi3
+  rotate: false
+  xy: 2, 52
+  size: 149, 104
+  orig: 152, 106
+  offset: 1, 1
+  index: -1
+1_dianzi4
+  rotate: false
+  xy: 329, 82
+  size: 154, 105
+  orig: 157, 107
+  offset: 1, 1
+  index: -1
+1_dizuo
+  rotate: false
+  xy: 2, 269
+  size: 456, 283
+  orig: 458, 287
+  offset: 1, 2
+  index: -1
+2_xiang1
+  rotate: false
+  xy: 329, 200
+  size: 97, 67
+  orig: 99, 70
+  offset: 1, 2
+  index: -1
+2_xiang2
+  rotate: true
+  xy: 460, 361
+  size: 96, 88
+  orig: 98, 90
+  offset: 1, 1
+  index: -1
+2_xiang3
+  rotate: false
+  xy: 460, 459
+  size: 91, 93
+  orig: 93, 96
+  offset: 1, 2
+  index: -1
+aimaoe_zerzhao1
+  rotate: true
+  xy: 249, 90
+  size: 66, 54
+  orig: 68, 56
+  offset: 1, 1
+  index: -1
+aimaoe_zerzhao2
+  rotate: true
+  xy: 2, 6
+  size: 44, 48
+  orig: 46, 50
+  offset: 1, 1
+  index: -1
+aimaoe_zlalian
+  rotate: false
+  xy: 407, 63
+  size: 16, 17
+  orig: 18, 19
+  offset: 1, 1
+  index: -1
+aimaoe_zlian
+  rotate: false
+  xy: 146, 7
+  size: 65, 33
+  orig: 65, 33
+  offset: 0, 0
+  index: -1
+aimaoe_zlingzi
+  rotate: false
+  xy: 153, 42
+  size: 93, 33
+  orig: 93, 33
+  offset: 0, 0
+  index: -1
+aimaoe_zliuhai1
+  rotate: false
+  xy: 305, 95
+  size: 17, 33
+  orig: 17, 33
+  offset: 0, 0
+  index: -1
+aimaoe_zliuhai2
+  rotate: false
+  xy: 302, 59
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1
+aimaoe_zqunzi
+  rotate: false
+  xy: 52, 14
+  size: 92, 36
+  orig: 93, 39
+  offset: 1, 2
+  index: -1
+aimaoe_zshenti
+  rotate: false
+  xy: 153, 77
+  size: 94, 79
+  orig: 96, 81
+  offset: 1, 1
+  index: -1
+aimaoe_ztou
+  rotate: true
+  xy: 485, 111
+  size: 76, 67
+  orig: 78, 69
+  offset: 1, 1
+  index: -1
+aimaoe_ztoufa
+  rotate: true
+  xy: 249, 15
+  size: 73, 51
+  orig: 73, 51
+  offset: 0, 0
+  index: -1
+aimaoe_zwanzitou
+  rotate: false
+  xy: 428, 205
+  size: 29, 29
+  orig: 31, 31
+  offset: 1, 1
+  index: -1
+aimaoe_zwuguan
+  rotate: true
+  xy: 376, 54
+  size: 26, 29
+  orig: 28, 31
+  offset: 1, 1
+  index: -1
+aimaoe_zyifu
+  rotate: true
+  xy: 485, 9
+  size: 100, 64
+  orig: 100, 64
+  offset: 0, 0
+  index: -1
+aimaoe_zyoujiao
+  rotate: false
+  xy: 305, 130
+  size: 18, 26
+  orig: 20, 28
+  offset: 1, 1
+  index: -1
+aimaoe_zyoushou
+  rotate: false
+  xy: 213, 10
+  size: 28, 30
+  orig: 30, 32
+  offset: 1, 1
+  index: -1
+aimaoe_zzuojiao
+  rotate: false
+  xy: 302, 30
+  size: 17, 27
+  orig: 19, 29
+  offset: 1, 1
+  index: -1
+aimaoe_zzuoshou
+  rotate: true
+  xy: 428, 236
+  size: 31, 30
+  orig: 34, 32
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 322, 40
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: true
+  xy: 460, 189
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

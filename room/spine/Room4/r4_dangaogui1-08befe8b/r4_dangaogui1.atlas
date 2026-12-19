@@ -1,0 +1,153 @@
+
+r4_dangaogui1.png
+size: 752,752
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biaoqian
+  rotate: true
+  xy: 665, 454
+  size: 54, 65
+  orig: 56, 67
+  offset: 1, 1
+  index: -1
+bili1
+  rotate: false
+  xy: 360, 461
+  size: 303, 289
+  orig: 305, 291
+  offset: 1, 1
+  index: -1
+boli2
+  rotate: false
+  xy: 2, 2
+  size: 286, 179
+  orig: 288, 182
+  offset: 1, 1
+  index: -1
+boli3
+  rotate: false
+  xy: 2, 183
+  size: 298, 279
+  orig: 302, 283
+  offset: 2, 3
+  index: -1
+dadangan2
+  rotate: false
+  xy: 665, 584
+  size: 80, 72
+  orig: 82, 74
+  offset: 1, 1
+  index: -1
+dadangao1
+  rotate: false
+  xy: 665, 510
+  size: 80, 72
+  orig: 82, 74
+  offset: 1, 1
+  index: -1
+dadangao3
+  rotate: true
+  xy: 665, 658
+  size: 92, 81
+  orig: 94, 83
+  offset: 1, 1
+  index: -1
+jieshaopai
+  rotate: false
+  xy: 589, 257
+  size: 107, 101
+  orig: 109, 104
+  offset: 1, 1
+  index: -1
+lvchadangao1
+  rotate: true
+  xy: 290, 101
+  size: 42, 46
+  orig: 44, 48
+  offset: 1, 1
+  index: -1
+paizi
+  rotate: false
+  xy: 356, 131
+  size: 231, 328
+  orig: 233, 330
+  offset: 1, 1
+  index: -1
+paizi1
+  rotate: false
+  xy: 302, 357
+  size: 28, 24
+  orig: 30, 27
+  offset: 1, 1
+  index: -1
+paizi2
+  rotate: false
+  xy: 302, 357
+  size: 28, 24
+  orig: 30, 27
+  offset: 1, 1
+  index: -1
+paizi3
+  rotate: false
+  xy: 302, 357
+  size: 28, 24
+  orig: 30, 27
+  offset: 1, 1
+  index: -1
+qianbiqiang
+  rotate: false
+  xy: 430, 15
+  size: 170, 114
+  orig: 174, 116
+  offset: 2, 1
+  index: -1
+qiaokelidangao1
+  rotate: true
+  xy: 302, 383
+  size: 37, 49
+  orig: 39, 51
+  offset: 1, 1
+  index: -1
+regou1
+  rotate: true
+  xy: 290, 145
+  size: 36, 54
+  orig: 38, 56
+  offset: 1, 1
+  index: -1
+tuopan1
+  rotate: false
+  xy: 290, 7
+  size: 138, 92
+  orig: 142, 94
+  offset: 2, 1
+  index: -1
+tuopan2
+  rotate: false
+  xy: 589, 360
+  size: 138, 92
+  orig: 142, 94
+  offset: 2, 1
+  index: -1
+tuopan3
+  rotate: true
+  xy: 589, 145
+  size: 110, 88
+  orig: 112, 90
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 302, 422
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhuozi
+  rotate: false
+  xy: 2, 464
+  size: 356, 286
+  orig: 358, 288
+  offset: 1, 1
+  index: -1

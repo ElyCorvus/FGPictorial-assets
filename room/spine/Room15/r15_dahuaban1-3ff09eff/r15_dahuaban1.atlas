@@ -1,0 +1,314 @@
+
+r15_dahuaban1.png
+size: 745,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dayeshuiwen1
+  rotate: true
+  xy: 690, 191
+  size: 57, 29
+  orig: 59, 31
+  offset: 1, 1
+  index: -1
+1_dayeshuiwen2
+  rotate: true
+  xy: 636, 36
+  size: 60, 13
+  orig: 63, 15
+  offset: 2, 1
+  index: -1
+1_dayeshuiwen3
+  rotate: true
+  xy: 646, 121
+  size: 71, 21
+  orig: 73, 24
+  offset: 1, 1
+  index: -1
+1_dayeshuiwen4
+  rotate: false
+  xy: 669, 153
+  size: 44, 36
+  orig: 46, 38
+  offset: 1, 1
+  index: -1
+1_dayeshuiwen5
+  rotate: false
+  xy: 455, 2
+  size: 31, 16
+  orig: 33, 18
+  offset: 1, 1
+  index: -1
+1_dayezi
+  rotate: true
+  xy: 119, 4
+  size: 314, 204
+  orig: 316, 206
+  offset: 1, 1
+  index: -1
+1_dayezishui
+  rotate: false
+  xy: 325, 194
+  size: 299, 103
+  orig: 302, 105
+  offset: 2, 1
+  index: -1
+1_dayeziyingzi
+  rotate: false
+  xy: 2, 320
+  size: 324, 201
+  orig: 327, 203
+  offset: 2, 1
+  index: -1
+2_hua
+  rotate: true
+  xy: 328, 299
+  size: 222, 230
+  orig: 224, 232
+  offset: 1, 1
+  index: -1
+2_jing
+  rotate: false
+  xy: 2, 2
+  size: 115, 316
+  orig: 115, 317
+  offset: 0, 0
+  index: -1
+2_yezi1
+  rotate: false
+  xy: 325, 46
+  size: 155, 146
+  orig: 155, 148
+  offset: 0, 1
+  index: -1
+2_yezi2
+  rotate: false
+  xy: 560, 373
+  size: 172, 148
+  orig: 172, 148
+  offset: 0, 0
+  index: -1
+3_boluo
+  rotate: false
+  xy: 685, 84
+  size: 38, 35
+  orig: 40, 37
+  offset: 1, 1
+  index: -1
+3_dengzi
+  rotate: false
+  xy: 567, 29
+  size: 67, 67
+  orig: 69, 69
+  offset: 1, 1
+  index: -1
+3_fantuan
+  rotate: false
+  xy: 455, 20
+  size: 25, 24
+  orig: 27, 26
+  offset: 1, 1
+  index: -1
+3_hehua
+  rotate: true
+  xy: 684, 304
+  size: 67, 59
+  orig: 69, 62
+  offset: 1, 2
+  index: -1
+3_hehuashuiwen1
+  rotate: true
+  xy: 517, 2
+  size: 18, 21
+  orig: 21, 24
+  offset: 2, 2
+  index: -1
+3_hehuashuiwen2
+  rotate: true
+  xy: 721, 203
+  size: 36, 10
+  orig: 38, 12
+  offset: 1, 1
+  index: -1
+3_hehuashuiwen3
+  rotate: true
+  xy: 540, 3
+  size: 17, 25
+  orig: 19, 27
+  offset: 1, 1
+  index: -1
+3_hehuayingzi
+  rotate: true
+  xy: 560, 299
+  size: 72, 45
+  orig: 74, 47
+  offset: 1, 1
+  index: -1
+3_panzi
+  rotate: false
+  xy: 395, 6
+  size: 58, 38
+  orig: 60, 40
+  offset: 1, 1
+  index: -1
+3_xiaoshao
+  rotate: true
+  xy: 488, 2
+  size: 18, 27
+  orig: 20, 29
+  offset: 1, 1
+  index: -1
+3_yezi1
+  rotate: true
+  xy: 646, 99
+  size: 20, 37
+  orig: 22, 39
+  offset: 1, 1
+  index: -1
+3_yezi2
+  rotate: false
+  xy: 636, 2
+  size: 27, 32
+  orig: 29, 34
+  offset: 1, 1
+  index: -1
+3_yinliao
+  rotate: false
+  xy: 656, 199
+  size: 32, 46
+  orig: 34, 48
+  offset: 1, 1
+  index: -1
+tge_zhuatong
+  rotate: true
+  xy: 567, 4
+  size: 23, 41
+  orig: 25, 44
+  offset: 1, 1
+  index: -1
+tge_zyinf1
+  rotate: false
+  xy: 724, 281
+  size: 19, 21
+  orig: 22, 23
+  offset: 1, 1
+  index: -1
+tge_zyinf2
+  rotate: false
+  xy: 724, 258
+  size: 19, 21
+  orig: 22, 23
+  offset: 1, 1
+  index: -1
+tge_zyinf3
+  rotate: true
+  xy: 724, 241
+  size: 15, 19
+  orig: 17, 22
+  offset: 1, 1
+  index: -1
+tinggee_zbiaoqing
+  rotate: true
+  xy: 669, 121
+  size: 30, 41
+  orig: 32, 43
+  offset: 1, 1
+  index: -1
+tinggee_zerjishang
+  rotate: true
+  xy: 325, 3
+  size: 41, 68
+  orig: 41, 68
+  offset: 0, 0
+  index: -1
+tinggee_zerjixia
+  rotate: true
+  xy: 626, 247
+  size: 59, 54
+  orig: 59, 54
+  offset: 0, 0
+  index: -1
+tinggee_zshenti
+  rotate: true
+  xy: 567, 98
+  size: 94, 77
+  orig: 96, 79
+  offset: 1, 1
+  index: -1
+tinggee_ztou
+  rotate: false
+  xy: 607, 308
+  size: 75, 63
+  orig: 77, 65
+  offset: 1, 1
+  index: -1
+tinggee_zxian1
+  rotate: false
+  xy: 651, 51
+  size: 26, 46
+  orig: 26, 46
+  offset: 0, 0
+  index: -1
+tinggee_zxian2
+  rotate: true
+  xy: 626, 194
+  size: 51, 28
+  orig: 51, 28
+  offset: 0, 0
+  index: -1
+tinggee_zxian3
+  rotate: true
+  xy: 715, 160
+  size: 29, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+tinggee_zxian4
+  rotate: true
+  xy: 651, 36
+  size: 13, 16
+  orig: 13, 17
+  offset: 0, 1
+  index: -1
+tinggee_zyoujiao
+  rotate: false
+  xy: 710, 56
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+tinggee_zyoushou
+  rotate: true
+  xy: 715, 134
+  size: 24, 28
+  orig: 26, 30
+  offset: 1, 1
+  index: -1
+tinggee_zzuojiao
+  rotate: false
+  xy: 725, 106
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+tinggee_zzuoshou
+  rotate: false
+  xy: 679, 52
+  size: 29, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 682, 250
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: true
+  xy: 482, 22
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

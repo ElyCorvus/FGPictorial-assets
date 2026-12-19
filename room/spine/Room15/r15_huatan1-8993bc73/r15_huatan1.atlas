@@ -1,0 +1,83 @@
+
+r15_huatan1.png
+size: 285,289
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_huapen
+  rotate: false
+  xy: 2, 142
+  size: 209, 145
+  orig: 211, 147
+  offset: 1, 1
+  index: -1
+2_hua1
+  rotate: true
+  xy: 237, 81
+  size: 46, 43
+  orig: 49, 45
+  offset: 2, 1
+  index: -1
+2_hua2
+  rotate: false
+  xy: 154, 20
+  size: 51, 40
+  orig: 54, 42
+  offset: 1, 1
+  index: -1
+2_yezi1
+  rotate: true
+  xy: 158, 62
+  size: 65, 77
+  orig: 67, 77
+  offset: 1, 0
+  index: -1
+2_yezi2
+  rotate: false
+  xy: 2, 2
+  size: 73, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+2_yezi3
+  rotate: false
+  xy: 77, 5
+  size: 75, 64
+  orig: 75, 66
+  offset: 0, 1
+  index: -1
+2_yezi4
+  rotate: false
+  xy: 213, 209
+  size: 70, 78
+  orig: 70, 80
+  offset: 0, 1
+  index: -1
+2_yezi5
+  rotate: true
+  xy: 213, 129
+  size: 78, 70
+  orig: 79, 70
+  offset: 1, 0
+  index: -1
+2_yezi6
+  rotate: false
+  xy: 2, 71
+  size: 84, 69
+  orig: 85, 69
+  offset: 0, 0
+  index: -1
+2_yezi7
+  rotate: false
+  xy: 88, 71
+  size: 68, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 237, 27
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

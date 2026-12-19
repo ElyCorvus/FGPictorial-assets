@@ -1,0 +1,20 @@
+
+r19_houditan1.png
+size: 616,616
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+houditan
+  rotate: false
+  xy: 2, 281
+  size: 570, 333
+  orig: 570, 333
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 574, 562
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

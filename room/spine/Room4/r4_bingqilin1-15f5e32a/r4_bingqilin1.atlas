@@ -1,0 +1,83 @@
+
+r4_bingqilin1.png
+size: 363,363
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bingjilin
+  rotate: false
+  xy: 2, 165
+  size: 213, 196
+  orig: 215, 199
+  offset: 1, 1
+  index: -1
+bingjilintong
+  rotate: true
+  xy: 2, 9
+  size: 154, 168
+  orig: 156, 171
+  offset: 1, 1
+  index: -1
+dizuonaiyou
+  rotate: true
+  xy: 172, 16
+  size: 147, 103
+  orig: 149, 105
+  offset: 1, 1
+  index: -1
+fendeng
+  rotate: false
+  xy: 271, 228
+  size: 19, 19
+  orig: 21, 21
+  offset: 1, 1
+  index: -1
+huangdeng
+  rotate: false
+  xy: 292, 228
+  size: 19, 19
+  orig: 21, 21
+  offset: 1, 1
+  index: -1
+miedeng
+  rotate: true
+  xy: 172, 2
+  size: 12, 11
+  orig: 14, 14
+  offset: 1, 2
+  index: -1
+naiyou
+  rotate: false
+  xy: 289, 317
+  size: 38, 44
+  orig: 40, 47
+  offset: 1, 2
+  index: -1
+qiaokeli1
+  rotate: true
+  xy: 217, 303
+  size: 58, 70
+  orig: 60, 72
+  offset: 1, 1
+  index: -1
+qiaokeli2
+  rotate: true
+  xy: 217, 181
+  size: 42, 80
+  orig: 45, 84
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: false
+  xy: 271, 249
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingtao
+  rotate: false
+  xy: 217, 225
+  size: 52, 76
+  orig: 55, 78
+  offset: 1, 1
+  index: -1

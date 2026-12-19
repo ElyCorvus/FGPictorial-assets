@@ -1,0 +1,27 @@
+
+r12_OutButton1.png
+size: 211,211
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiantou
+  rotate: true
+  xy: 123, 2
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1
+zhongshi
+  rotate: false
+  xy: 2, 7
+  size: 119, 80
+  orig: 162, 109
+  offset: 22, 20
+  index: -1
+zhuantou
+  rotate: false
+  xy: 2, 89
+  size: 152, 120
+  orig: 152, 121
+  offset: 0, 1
+  index: -1

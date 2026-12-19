@@ -1,0 +1,20 @@
+
+r4_ditan1.png
+size: 734,734
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+weizhi
+  rotate: false
+  xy: 2, 320
+  size: 688, 412
+  orig: 697, 416
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 692, 680
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

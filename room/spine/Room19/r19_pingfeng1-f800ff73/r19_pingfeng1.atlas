@@ -1,0 +1,41 @@
+
+r19_pingfeng1.png
+size: 250,250
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_pingfeng1
+  rotate: false
+  xy: 113, 77
+  size: 133, 171
+  orig: 135, 173
+  offset: 1, 1
+  index: -1
+1_pingfeng2
+  rotate: true
+  xy: 2, 2
+  size: 48, 204
+  orig: 50, 206
+  offset: 1, 1
+  index: -1
+1_pingfeng3
+  rotate: false
+  xy: 2, 52
+  size: 109, 196
+  orig: 111, 198
+  offset: 1, 1
+  index: -1
+1_pingfeng4
+  rotate: false
+  xy: 2, 52
+  size: 109, 196
+  orig: 111, 198
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 208, 23
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

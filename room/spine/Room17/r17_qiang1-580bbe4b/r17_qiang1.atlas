@@ -1,0 +1,62 @@
+
+r17_qiang1.png
+size: 1982,579
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuang1
+  rotate: true
+  xy: 1284, 68
+  size: 509, 299
+  orig: 513, 302
+  offset: 1, 2
+  index: -1
+kuang2
+  rotate: false
+  xy: 1585, 14
+  size: 395, 232
+  orig: 407, 240
+  offset: 11, 1
+  index: -1
+liang1
+  rotate: true
+  xy: 868, 13
+  size: 564, 414
+  orig: 566, 416
+  offset: 1, 1
+  index: -1
+liang2
+  rotate: false
+  xy: 1585, 248
+  size: 387, 329
+  orig: 389, 336
+  offset: 1, 1
+  index: -1
+qiang
+  rotate: false
+  xy: 2, 47
+  size: 864, 530
+  orig: 866, 532
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 535, 5
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhu1
+  rotate: true
+  xy: 2, 2
+  size: 43, 264
+  orig: 45, 267
+  offset: 1, 2
+  index: -1
+zhu2
+  rotate: true
+  xy: 268, 10
+  size: 35, 265
+  orig: 37, 276
+  offset: 1, 10
+  index: -1

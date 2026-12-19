@@ -1,0 +1,41 @@
+
+r16_shafa1_2.png
+size: 391,391
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_shafa1
+  rotate: false
+  xy: 2, 231
+  size: 248, 158
+  orig: 248, 158
+  offset: 0, 0
+  index: -1
+1_shafa2
+  rotate: false
+  xy: 2, 92
+  size: 136, 137
+  orig: 136, 137
+  offset: 0, 0
+  index: -1
+1_shafa3
+  rotate: true
+  xy: 252, 199
+  size: 190, 137
+  orig: 190, 138
+  offset: 0, 1
+  index: -1
+1_shafa4
+  rotate: false
+  xy: 140, 107
+  size: 108, 122
+  orig: 108, 122
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 250, 145
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

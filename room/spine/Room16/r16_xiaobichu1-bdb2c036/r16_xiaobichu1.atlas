@@ -1,0 +1,111 @@
+
+r16_xiaobichu1.png
+size: 1041,1041
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chuchuang1
+  rotate: false
+  xy: 2, 291
+  size: 157, 373
+  orig: 158, 373
+  offset: 0, 0
+  index: -1
+1_chuchuang2
+  rotate: false
+  xy: 2, 666
+  size: 171, 373
+  orig: 171, 373
+  offset: 0, 0
+  index: -1
+1_muban1
+  rotate: true
+  xy: 2, 143
+  size: 146, 91
+  orig: 148, 91
+  offset: 1, 0
+  index: -1
+1_muban2
+  rotate: true
+  xy: 2, 143
+  size: 146, 91
+  orig: 148, 91
+  offset: 1, 0
+  index: -1
+2_canju1
+  rotate: false
+  xy: 73, 95
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+2_canju2
+  rotate: true
+  xy: 95, 184
+  size: 51, 40
+  orig: 51, 41
+  offset: 0, 1
+  index: -1
+2_hu1
+  rotate: false
+  xy: 2, 2
+  size: 65, 66
+  orig: 66, 67
+  offset: 1, 0
+  index: -1
+2_kuang1
+  rotate: true
+  xy: 2, 70
+  size: 71, 69
+  orig: 71, 69
+  offset: 0, 0
+  index: -1
+2_kuang2
+  rotate: true
+  xy: 69, 8
+  size: 60, 68
+  orig: 60, 68
+  offset: 0, 0
+  index: -1
+2_pen1
+  rotate: false
+  xy: 121, 105
+  size: 41, 45
+  orig: 41, 45
+  offset: 0, 0
+  index: -1
+2_penzai1
+  rotate: true
+  xy: 139, 30
+  size: 41, 35
+  orig: 43, 35
+  offset: 1, 0
+  index: -1
+2_pingzi1
+  rotate: false
+  xy: 137, 250
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+2_pingzi2
+  rotate: true
+  xy: 121, 73
+  size: 30, 45
+  orig: 30, 45
+  offset: 0, 0
+  index: -1
+2_pingzi3
+  rotate: true
+  xy: 95, 152
+  size: 30, 59
+  orig: 30, 59
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 95, 237
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

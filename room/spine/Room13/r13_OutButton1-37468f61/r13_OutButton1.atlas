@@ -1,0 +1,27 @@
+
+r13_OutButton1.png
+size: 444,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiantou
+  rotate: false
+  xy: 2, 363
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1
+liulian
+  rotate: false
+  xy: 254, 324
+  size: 188, 118
+  orig: 188, 118
+  offset: 0, 0
+  index: -1
+taijie
+  rotate: false
+  xy: 89, 325
+  size: 163, 117
+  orig: 163, 117
+  offset: 0, 0
+  index: -1

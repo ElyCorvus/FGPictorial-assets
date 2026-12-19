@@ -1,0 +1,188 @@
+
+r12_yingbinmao1.png
+size: 507,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7_mao1
+  rotate: false
+  xy: 172, 4
+  size: 24, 19
+  orig: 27, 21
+  offset: 3, 0
+  index: -1
+7_mao2
+  rotate: false
+  xy: 58, 5
+  size: 57, 15
+  orig: 57, 16
+  offset: 0, 0
+  index: -1
+7_mao4
+  rotate: false
+  xy: 367, 73
+  size: 73, 67
+  orig: 73, 67
+  offset: 0, 0
+  index: -1
+7_mao5
+  rotate: false
+  xy: 258, 12
+  size: 43, 49
+  orig: 43, 49
+  offset: 0, 0
+  index: -1
+7_mao6
+  rotate: false
+  xy: 199, 31
+  size: 28, 30
+  orig: 29, 30
+  offset: 1, 0
+  index: -1
+7_mao7
+  rotate: false
+  xy: 199, 31
+  size: 28, 30
+  orig: 29, 30
+  offset: 1, 0
+  index: -1
+7_mao9
+  rotate: false
+  xy: 303, 7
+  size: 82, 64
+  orig: 82, 64
+  offset: 0, 0
+  index: -1
+shuishou_zbaobao
+  rotate: false
+  xy: 2, 7
+  size: 54, 48
+  orig: 56, 50
+  offset: 1, 1
+  index: -1
+shuishou_zbaodaishang
+  rotate: false
+  xy: 229, 33
+  size: 27, 28
+  orig: 29, 30
+  offset: 1, 1
+  index: -1
+shuishou_zbaodaixia
+  rotate: false
+  xy: 473, 81
+  size: 16, 17
+  orig: 18, 19
+  offset: 1, 1
+  index: -1
+shuishou_zbiaoqing
+  rotate: true
+  xy: 226, 3
+  size: 26, 30
+  orig: 28, 32
+  offset: 1, 1
+  index: -1
+shuishou_zguajiashang
+  rotate: false
+  xy: 442, 75
+  size: 29, 23
+  orig: 31, 25
+  offset: 1, 1
+  index: -1
+shuishou_zguajiaxia
+  rotate: true
+  xy: 492, 10
+  size: 18, 11
+  orig: 20, 13
+  offset: 1, 1
+  index: -1
+shuishou_zhudiejie
+  rotate: false
+  xy: 145, 2
+  size: 25, 20
+  orig: 27, 22
+  offset: 1, 1
+  index: -1
+shuishou_zliandan
+  rotate: false
+  xy: 58, 22
+  size: 64, 33
+  orig: 64, 33
+  offset: 0, 0
+  index: -1
+shuishou_zmaojie
+  rotate: false
+  xy: 464, 2
+  size: 26, 26
+  orig: 28, 28
+  offset: 1, 1
+  index: -1
+shuishou_zmaozi
+  rotate: false
+  xy: 464, 30
+  size: 41, 43
+  orig: 43, 45
+  offset: 1, 1
+  index: -1
+shuishou_zshenti
+  rotate: false
+  xy: 174, 63
+  size: 94, 77
+  orig: 96, 79
+  offset: 1, 1
+  index: -1
+shuishou_ztou
+  rotate: false
+  xy: 387, 8
+  size: 75, 63
+  orig: 77, 65
+  offset: 1, 1
+  index: -1
+shuishou_zyifu
+  rotate: false
+  xy: 270, 73
+  size: 95, 67
+  orig: 97, 69
+  offset: 1, 1
+  index: -1
+shuishou_zyoujiao
+  rotate: true
+  xy: 198, 6
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+shuishou_zyoushou
+  rotate: true
+  xy: 164, 25
+  size: 30, 33
+  orig: 32, 35
+  offset: 1, 1
+  index: -1
+shuishou_zzuojiao
+  rotate: true
+  xy: 117, 2
+  size: 18, 26
+  orig: 20, 28
+  offset: 1, 1
+  index: -1
+shuishou_zzuoshou
+  rotate: true
+  xy: 124, 24
+  size: 31, 38
+  orig: 33, 40
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 442, 100
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 57
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,188 @@
+
+r2_chitang1.png
+size: 715,715
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caishene
+  rotate: false
+  xy: 243, 9
+  size: 161, 171
+  orig: 163, 175
+  offset: 1, 3
+  index: -1
+chityyangshui
+  rotate: false
+  xy: 320, 513
+  size: 332, 200
+  orig: 334, 202
+  offset: 1, 1
+  index: -1
+chizishitou
+  rotate: true
+  xy: 2, 9
+  size: 374, 239
+  orig: 376, 242
+  offset: 1, 2
+  index: -1
+dashitai
+  rotate: true
+  xy: 620, 203
+  size: 106, 77
+  orig: 108, 84
+  offset: 1, 6
+  index: -1
+hehua
+  rotate: true
+  xy: 654, 424
+  size: 66, 49
+  orig: 68, 51
+  offset: 1, 1
+  index: -1
+hehuaye
+  rotate: true
+  xy: 654, 562
+  size: 75, 40
+  orig: 77, 42
+  offset: 1, 1
+  index: -1
+lvzhi1
+  rotate: false
+  xy: 519, 188
+  size: 99, 121
+  orig: 101, 123
+  offset: 1, 1
+  index: -1
+lvzhi2
+  rotate: true
+  xy: 531, 74
+  size: 112, 96
+  orig: 114, 98
+  offset: 1, 1
+  index: -1
+lvzhi3
+  rotate: false
+  xy: 243, 311
+  size: 74, 72
+  orig: 76, 74
+  offset: 1, 1
+  index: -1
+lvzhi4
+  rotate: false
+  xy: 406, 34
+  size: 123, 146
+  orig: 125, 148
+  offset: 1, 1
+  index: -1
+lvzhi5
+  rotate: false
+  xy: 243, 182
+  size: 274, 127
+  orig: 276, 141
+  offset: 1, 2
+  index: -1
+pingfeng
+  rotate: false
+  xy: 2, 385
+  size: 316, 328
+  orig: 318, 330
+  offset: 1, 1
+  index: -1
+shinidi
+  rotate: false
+  xy: 320, 311
+  size: 332, 200
+  orig: 334, 202
+  offset: 1, 1
+  index: -1
+shitaidi
+  rotate: true
+  xy: 654, 639
+  size: 74, 46
+  orig: 76, 49
+  offset: 1, 1
+  index: -1
+shuihua1
+  rotate: false
+  xy: 654, 311
+  size: 24, 9
+  orig: 26, 11
+  offset: 1, 1
+  index: -1
+shuihua2
+  rotate: true
+  xy: 696, 609
+  size: 28, 17
+  orig: 30, 21
+  offset: 1, 2
+  index: -1
+shuihua3
+  rotate: true
+  xy: 629, 111
+  size: 44, 28
+  orig: 46, 30
+  offset: 1, 1
+  index: -1
+shuihua4
+  rotate: false
+  xy: 629, 74
+  size: 18, 35
+  orig: 20, 39
+  offset: 1, 2
+  index: -1
+shuihua5
+  rotate: false
+  xy: 406, 20
+  size: 39, 12
+  orig: 41, 14
+  offset: 1, 1
+  index: -1
+shuihua6
+  rotate: false
+  xy: 654, 376
+  size: 46, 46
+  orig: 48, 48
+  offset: 1, 1
+  index: -1
+shuihua7
+  rotate: true
+  xy: 674, 168
+  size: 33, 18
+  orig: 35, 20
+  offset: 1, 1
+  index: -1
+shuiliu1
+  rotate: false
+  xy: 585, 28
+  size: 43, 44
+  orig: 46, 46
+  offset: 1, 1
+  index: -1
+shuiliu2
+  rotate: false
+  xy: 629, 157
+  size: 43, 44
+  orig: 46, 46
+  offset: 1, 1
+  index: -1
+xiaochishui
+  rotate: true
+  xy: 654, 492
+  size: 68, 42
+  orig: 72, 44
+  offset: 2, 1
+  index: -1
+xiaoshitai
+  rotate: true
+  xy: 654, 322
+  size: 52, 40
+  orig: 58, 43
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: true
+  xy: 531, 32
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

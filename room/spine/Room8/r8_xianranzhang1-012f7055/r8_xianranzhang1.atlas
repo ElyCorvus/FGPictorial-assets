@@ -1,0 +1,174 @@
+
+r8_xianranzhang1.png
+size: 532,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_tu1
+  rotate: false
+  xy: 331, 301
+  size: 82, 35
+  orig: 86, 38
+  offset: 2, 2
+  index: -1
+1_tu2
+  rotate: false
+  xy: 407, 224
+  size: 60, 47
+  orig: 64, 49
+  offset: 2, 1
+  index: -1
+1_tu3
+  rotate: true
+  xy: 500, 347
+  size: 78, 30
+  orig: 81, 34
+  offset: 1, 1
+  index: -1
+1_tui1
+  rotate: false
+  xy: 492, 261
+  size: 38, 55
+  orig: 41, 57
+  offset: 2, 1
+  index: -1
+1_tui2
+  rotate: false
+  xy: 492, 261
+  size: 38, 55
+  orig: 41, 57
+  offset: 2, 1
+  index: -1
+1_tui3
+  rotate: false
+  xy: 492, 261
+  size: 38, 55
+  orig: 41, 57
+  offset: 2, 1
+  index: -1
+1_tui4
+  rotate: false
+  xy: 492, 261
+  size: 38, 55
+  orig: 41, 57
+  offset: 2, 1
+  index: -1
+1_zhuozi1
+  rotate: false
+  xy: 2, 82
+  size: 333, 206
+  orig: 335, 208
+  offset: 1, 1
+  index: -1
+1_zhuozi2
+  rotate: false
+  xy: 2, 290
+  size: 327, 240
+  orig: 330, 242
+  offset: 2, 1
+  index: -1
+2_1duorou
+  rotate: true
+  xy: 337, 162
+  size: 37, 44
+  orig: 39, 47
+  offset: 1, 2
+  index: -1
+2_1xianrenzhang1
+  rotate: false
+  xy: 337, 89
+  size: 37, 34
+  orig: 41, 36
+  offset: 1, 1
+  index: -1
+2_1xianrenzhang2
+  rotate: false
+  xy: 415, 273
+  size: 75, 63
+  orig: 78, 65
+  offset: 2, 1
+  index: -1
+2_2duorou
+  rotate: true
+  xy: 383, 144
+  size: 36, 42
+  orig: 38, 44
+  offset: 1, 1
+  index: -1
+2_2xianrenzhang1
+  rotate: true
+  xy: 500, 318
+  size: 27, 29
+  orig: 29, 31
+  offset: 1, 1
+  index: -1
+2_2xianrenzhang2
+  rotate: false
+  xy: 442, 102
+  size: 84, 107
+  orig: 86, 110
+  offset: 1, 1
+  index: -1
+2_3xianrenzhang1
+  rotate: false
+  xy: 337, 247
+  size: 68, 52
+  orig: 70, 54
+  offset: 1, 1
+  index: -1
+2_3xianrenzhang2
+  rotate: true
+  xy: 331, 401
+  size: 129, 141
+  orig: 132, 144
+  offset: 2, 2
+  index: -1
+2_4xianrenzhang
+  rotate: false
+  xy: 474, 427
+  size: 50, 103
+  orig: 52, 106
+  offset: 1, 2
+  index: -1
+2_5xianrenzhang1
+  rotate: false
+  xy: 337, 125
+  size: 40, 35
+  orig: 42, 37
+  offset: 1, 1
+  index: -1
+2_5xianrenzhang2
+  rotate: false
+  xy: 337, 201
+  size: 49, 44
+  orig: 51, 47
+  offset: 1, 1
+  index: -1
+2_5xianrenzhang3
+  rotate: false
+  xy: 469, 211
+  size: 54, 48
+  orig: 56, 50
+  offset: 1, 1
+  index: -1
+2_5xianrenzhang4
+  rotate: false
+  xy: 379, 110
+  size: 43, 32
+  orig: 45, 34
+  offset: 1, 1
+  index: -1
+2_5xianrenzhang5
+  rotate: true
+  xy: 331, 338
+  size: 61, 167
+  orig: 63, 169
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 388, 182
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

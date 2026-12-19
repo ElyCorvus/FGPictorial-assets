@@ -1,0 +1,20 @@
+
+r2_qiang1.png
+size: 1048,1048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room2_wall_01
+  rotate: false
+  xy: 2, 555
+  size: 1002, 491
+  orig: 1002, 491
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1006, 994
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

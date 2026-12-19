@@ -1,0 +1,20 @@
+
+10040101_env.png
+size: 1141,600
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+weizhi
+  rotate: false
+  xy: 2, 2
+  size: 1095, 596
+  orig: 1095, 597
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 1099, 546
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

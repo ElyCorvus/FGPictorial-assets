@@ -1,0 +1,27 @@
+
+r7_OutButton1.png
+size: 455,455
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiantou
+  rotate: false
+  xy: 2, 374
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1
+menjieti
+  rotate: false
+  xy: 266, 312
+  size: 187, 141
+  orig: 187, 141
+  offset: 0, 0
+  index: -1
+yutan
+  rotate: false
+  xy: 89, 339
+  size: 175, 114
+  orig: 175, 114
+  offset: 0, 0
+  index: -1

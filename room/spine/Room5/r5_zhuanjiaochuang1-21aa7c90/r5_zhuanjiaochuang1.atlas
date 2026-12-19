@@ -1,0 +1,97 @@
+
+r5_zhuanjiaochuang1.png
+size: 377,377
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2_menkoudeng1
+  rotate: false
+  xy: 131, 136
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+2_menkoudeng2
+  rotate: false
+  xy: 151, 136
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+baidian
+  rotate: false
+  xy: 331, 316
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+chabei
+  rotate: true
+  xy: 182, 2
+  size: 36, 40
+  orig: 38, 42
+  offset: 1, 1
+  index: -1
+chuanghu
+  rotate: false
+  xy: 2, 136
+  size: 127, 239
+  orig: 129, 250
+  offset: 1, 10
+  index: -1
+chuanglian1
+  rotate: true
+  xy: 131, 305
+  size: 70, 198
+  orig: 73, 200
+  offset: 1, 1
+  index: -1
+chuanglian2
+  rotate: false
+  xy: 301, 105
+  size: 70, 198
+  orig: 73, 200
+  offset: 2, 1
+  index: -1
+deng
+  rotate: false
+  xy: 256, 105
+  size: 37, 49
+  orig: 39, 51
+  offset: 1, 1
+  index: -1
+guang
+  rotate: true
+  xy: 2, 24
+  size: 110, 178
+  orig: 121, 197
+  offset: 6, 18
+  index: -1
+lihe1
+  rotate: false
+  xy: 256, 31
+  size: 76, 72
+  orig: 78, 74
+  offset: 1, 1
+  index: -1
+lihe2
+  rotate: false
+  xy: 182, 40
+  size: 72, 114
+  orig: 75, 116
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 331, 323
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhuozi
+  rotate: true
+  xy: 131, 156
+  size: 147, 168
+  orig: 149, 170
+  offset: 1, 1
+  index: -1

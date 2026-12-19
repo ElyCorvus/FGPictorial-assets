@@ -1,0 +1,160 @@
+
+r18_wutaibeijin1.png
+size: 1105,1105
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_jiazi1
+  rotate: false
+  xy: 2, 637
+  size: 721, 466
+  orig: 781, 473
+  offset: 58, 1
+  index: -1
+1_jiazi2
+  rotate: false
+  xy: 1000, 238
+  size: 68, 423
+  orig: 71, 426
+  offset: 2, 1
+  index: -1
+1_jiazi3
+  rotate: false
+  xy: 1000, 238
+  size: 68, 423
+  orig: 71, 426
+  offset: 2, 1
+  index: -1
+1_jiazi4
+  rotate: false
+  xy: 1000, 238
+  size: 68, 423
+  orig: 71, 426
+  offset: 2, 1
+  index: -1
+1_jiazi5
+  rotate: false
+  xy: 1000, 238
+  size: 68, 423
+  orig: 71, 426
+  offset: 2, 1
+  index: -1
+2_banzi
+  rotate: true
+  xy: 2, 52
+  size: 583, 695
+  orig: 585, 697
+  offset: 1, 1
+  index: -1
+3_ etou
+  rotate: false
+  xy: 699, 73
+  size: 249, 202
+  orig: 251, 205
+  offset: 1, 1
+  index: -1
+3_xx1
+  rotate: true
+  xy: 699, 14
+  size: 57, 58
+  orig: 59, 60
+  offset: 1, 1
+  index: -1
+3_xx2
+  rotate: true
+  xy: 699, 14
+  size: 57, 58
+  orig: 59, 60
+  offset: 1, 1
+  index: -1
+3_xx3
+  rotate: true
+  xy: 699, 14
+  size: 57, 58
+  orig: 59, 60
+  offset: 1, 1
+  index: -1
+3_yf1
+  rotate: true
+  xy: 759, 19
+  size: 52, 79
+  orig: 54, 82
+  offset: 1, 1
+  index: -1
+3_yf2
+  rotate: true
+  xy: 950, 3
+  size: 82, 104
+  orig: 85, 106
+  offset: 2, 1
+  index: -1
+3_yf3
+  rotate: false
+  xy: 950, 87
+  size: 127, 149
+  orig: 129, 151
+  offset: 1, 1
+  index: -1
+3_yf4
+  rotate: true
+  xy: 965, 663
+  size: 84, 128
+  orig: 87, 130
+  offset: 1, 1
+  index: -1
+3_youpaizi
+  rotate: false
+  xy: 699, 277
+  size: 299, 358
+  orig: 302, 360
+  offset: 2, 1
+  index: -1
+3_zpaizi
+  rotate: false
+  xy: 725, 641
+  size: 238, 462
+  orig: 240, 464
+  offset: 1, 1
+  index: -1
+4_deng1
+  rotate: true
+  xy: 1056, 34
+  size: 51, 44
+  orig: 53, 46
+  offset: 1, 1
+  index: -1
+4_deng2
+  rotate: true
+  xy: 894, 22
+  size: 49, 40
+  orig: 51, 42
+  offset: 1, 1
+  index: -1
+4_deng3
+  rotate: true
+  xy: 50, 14
+  size: 36, 49
+  orig: 40, 51
+  offset: 2, 1
+  index: -1
+4_deng4
+  rotate: true
+  xy: 2, 10
+  size: 40, 46
+  orig: 43, 48
+  offset: 2, 1
+  index: -1
+4_dengtiao1
+  rotate: false
+  xy: 965, 749
+  size: 138, 354
+  orig: 165, 389
+  offset: 13, 27
+  index: -1
+xingxing
+  rotate: true
+  xy: 840, 31
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

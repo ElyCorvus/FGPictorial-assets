@@ -1,0 +1,104 @@
+
+r14_men1.png
+size: 288,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gan
+  rotate: true
+  xy: 2, 2
+  size: 193, 128
+  orig: 195, 130
+  offset: 1, 1
+  index: -1
+kou1
+  rotate: true
+  xy: 132, 112
+  size: 41, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+kou1xia
+  rotate: true
+  xy: 254, 131
+  size: 25, 26
+  orig: 27, 28
+  offset: 1, 1
+  index: -1
+kou2xia
+  rotate: true
+  xy: 254, 131
+  size: 25, 26
+  orig: 27, 28
+  offset: 1, 1
+  index: -1
+kou3xia
+  rotate: true
+  xy: 254, 131
+  size: 25, 26
+  orig: 27, 28
+  offset: 1, 1
+  index: -1
+kou4xia
+  rotate: true
+  xy: 254, 131
+  size: 25, 26
+  orig: 27, 28
+  offset: 1, 1
+  index: -1
+kou2
+  rotate: true
+  xy: 132, 69
+  size: 41, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+kou3
+  rotate: true
+  xy: 132, 26
+  size: 41, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+kou4
+  rotate: false
+  xy: 176, 4
+  size: 41, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+lianzi
+  rotate: false
+  xy: 2, 197
+  size: 185, 175
+  orig: 185, 176
+  offset: 0, 1
+  index: -1
+menkuang
+  rotate: true
+  xy: 2, 374
+  size: 146, 276
+  orig: 148, 279
+  offset: 1, 2
+  index: -1
+menkuangxia
+  rotate: true
+  xy: 186, 48
+  size: 108, 66
+  orig: 110, 69
+  offset: 1, 1
+  index: -1
+wuli
+  rotate: false
+  xy: 189, 158
+  size: 97, 214
+  orig: 99, 217
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: true
+  xy: 132, 155
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

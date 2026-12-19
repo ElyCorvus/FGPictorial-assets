@@ -1,0 +1,55 @@
+
+r17_chonglangban1_1.png
+size: 274,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_mujia1
+  rotate: false
+  xy: 228, 56
+  size: 42, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+1_mujia2
+  rotate: true
+  xy: 228, 14
+  size: 40, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+1_mujia4
+  rotate: false
+  xy: 193, 155
+  size: 79, 117
+  orig: 81, 118
+  offset: 1, 1
+  index: -1
+1_mujia5
+  rotate: false
+  xy: 2, 29
+  size: 146, 101
+  orig: 159, 102
+  offset: 0, 1
+  index: -1
+1_mujia6
+  rotate: false
+  xy: 150, 17
+  size: 76, 113
+  orig: 77, 113
+  offset: 0, 0
+  index: -1
+2_chonglangban
+  rotate: false
+  xy: 2, 132
+  size: 189, 140
+  orig: 190, 140
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 228, 101
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

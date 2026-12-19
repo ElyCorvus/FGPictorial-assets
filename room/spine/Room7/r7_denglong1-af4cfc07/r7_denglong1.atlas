@@ -1,0 +1,55 @@
+
+r7_denglong1.png
+size: 248,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+denglong
+  rotate: false
+  xy: 84, 58
+  size: 72, 92
+  orig: 74, 94
+  offset: 1, 1
+  index: -1
+denglongguang
+  rotate: false
+  xy: 158, 71
+  size: 71, 79
+  orig: 81, 89
+  offset: 5, 5
+  index: -1
+fangding
+  rotate: false
+  xy: 84, 152
+  size: 112, 94
+  orig: 114, 97
+  offset: 1, 1
+  index: -1
+gan
+  rotate: false
+  xy: 2, 10
+  size: 80, 236
+  orig: 82, 239
+  offset: 1, 2
+  index: -1
+shengzi
+  rotate: true
+  xy: 84, 2
+  size: 12, 38
+  orig: 14, 40
+  offset: 1, 1
+  index: -1
+sui
+  rotate: false
+  xy: 198, 217
+  size: 23, 29
+  orig: 25, 31
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 84, 16
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

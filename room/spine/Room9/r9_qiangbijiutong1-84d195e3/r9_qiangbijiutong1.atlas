@@ -1,0 +1,251 @@
+
+r9_qiangbijiutong1.png
+size: 244,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_deng
+  rotate: false
+  xy: 144, 179
+  size: 59, 63
+  orig: 61, 65
+  offset: 1, 1
+  index: -1
+1_dengguang
+  rotate: false
+  xy: 2, 30
+  size: 70, 212
+  orig: 76, 233
+  offset: 3, 20
+  index: -1
+1_dengpao1
+  rotate: false
+  xy: 128, 19
+  size: 24, 24
+  orig: 26, 27
+  offset: 1, 2
+  index: -1
+1_dengpao2
+  rotate: false
+  xy: 154, 19
+  size: 24, 24
+  orig: 26, 27
+  offset: 1, 2
+  index: -1
+ping1
+  rotate: false
+  xy: 194, 130
+  size: 26, 47
+  orig: 28, 49
+  offset: 1, 1
+  index: -1
+ping11
+  rotate: true
+  xy: 128, 45
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping12
+  rotate: true
+  xy: 128, 45
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping2
+  rotate: true
+  xy: 2, 2
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping3
+  rotate: true
+  xy: 52, 2
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping4
+  rotate: false
+  xy: 205, 194
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping5
+  rotate: false
+  xy: 194, 81
+  size: 26, 47
+  orig: 28, 49
+  offset: 1, 1
+  index: -1
+ping6
+  rotate: true
+  xy: 144, 151
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping7
+  rotate: false
+  xy: 138, 101
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping8
+  rotate: false
+  xy: 166, 101
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping9
+  rotate: true
+  xy: 138, 73
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+ping10
+  rotate: true
+  xy: 138, 73
+  size: 26, 48
+  orig: 28, 50
+  offset: 1, 1
+  index: -1
+tong1biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong2biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong3biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong4biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong5biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong6biaoqian
+  rotate: false
+  xy: 102, 13
+  size: 24, 26
+  orig: 26, 28
+  offset: 1, 1
+  index: -1
+tong1shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong2shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong3shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong4shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong5shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong6shang
+  rotate: false
+  xy: 74, 161
+  size: 68, 81
+  orig: 71, 83
+  offset: 2, 1
+  index: -1
+tong1xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+tong2xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+tong3xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+tong4xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+tong5xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+tong6xia
+  rotate: false
+  xy: 74, 83
+  size: 62, 76
+  orig: 64, 79
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 74, 41
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

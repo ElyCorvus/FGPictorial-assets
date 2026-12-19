@@ -1,0 +1,83 @@
+
+r15_denglong1.png
+size: 399,399
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dengzhao
+  rotate: false
+  xy: 2, 232
+  size: 217, 165
+  orig: 219, 167
+  offset: 1, 1
+  index: -1
+1_mugun
+  rotate: true
+  xy: 128, 8
+  size: 114, 82
+  orig: 116, 84
+  offset: 1, 1
+  index: -1
+1_sheng
+  rotate: true
+  xy: 2, 54
+  size: 30, 101
+  orig: 32, 103
+  offset: 1, 1
+  index: -1
+2_deng1
+  rotate: true
+  xy: 221, 193
+  size: 204, 176
+  orig: 207, 178
+  offset: 2, 1
+  index: -1
+2_deng1guang
+  rotate: false
+  xy: 214, 49
+  size: 113, 142
+  orig: 121, 151
+  offset: 4, 4
+  index: -1
+2_deng2
+  rotate: true
+  xy: 2, 86
+  size: 144, 124
+  orig: 146, 126
+  offset: 1, 1
+  index: -1
+2_deng2guang
+  rotate: false
+  xy: 128, 124
+  size: 84, 106
+  orig: 94, 115
+  offset: 5, 5
+  index: -1
+2_lianjie1
+  rotate: true
+  xy: 212, 11
+  size: 36, 37
+  orig: 40, 40
+  offset: 2, 1
+  index: -1
+2_lianjie2
+  rotate: false
+  xy: 251, 18
+  size: 29, 29
+  orig: 31, 31
+  offset: 1, 1
+  index: -1
+2_sui
+  rotate: true
+  xy: 2, 11
+  size: 41, 63
+  orig: 41, 64
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 67, 12
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

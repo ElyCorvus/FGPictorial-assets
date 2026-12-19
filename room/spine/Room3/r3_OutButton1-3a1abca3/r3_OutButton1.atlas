@@ -1,0 +1,20 @@
+
+r3_OutButton1.png
+size: 345,345
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiantou
+  rotate: true
+  xy: 264, 258
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1
+shizi
+  rotate: false
+  xy: 2, 151
+  size: 260, 192
+  orig: 261, 192
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+r12_diban_env.png
+size: 1050,1050
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daqi_dai1
+  rotate: true
+  xy: 943, 837
+  size: 84, 104
+  orig: 86, 106
+  offset: 1, 1
+  index: -1
+daqi_dai2
+  rotate: true
+  xy: 943, 752
+  size: 83, 97
+  orig: 85, 99
+  offset: 1, 1
+  index: -1
+daqi_dai3
+  rotate: true
+  xy: 564, 347
+  size: 119, 142
+  orig: 121, 144
+  offset: 1, 1
+  index: -1
+daqi_dizuo
+  rotate: false
+  xy: 596, 468
+  size: 248, 235
+  orig: 250, 237
+  offset: 1, 1
+  index: -1
+daqi_qigan
+  rotate: false
+  xy: 933, 475
+  size: 115, 200
+  orig: 117, 202
+  offset: 1, 1
+  index: -1
+daqi_qizi
+  rotate: true
+  xy: 943, 923
+  size: 125, 96
+  orig: 126, 105
+  offset: 1, 1
+  index: -1
+daqi_sheng1
+  rotate: false
+  xy: 897, 428
+  size: 30, 100
+  orig: 30, 100
+  offset: 0, 0
+  index: -1
+daqi_sheng2
+  rotate: false
+  xy: 846, 532
+  size: 49, 99
+  orig: 49, 99
+  offset: 0, 0
+  index: -1
+daqi_sheng3
+  rotate: false
+  xy: 513, 377
+  size: 49, 98
+  orig: 49, 98
+  offset: 0, 0
+  index: -1
+daqiqiu
+  rotate: false
+  xy: 2, 477
+  size: 592, 571
+  orig: 594, 573
+  offset: 1, 1
+  index: -1
+xiaoqiqiu1
+  rotate: false
+  xy: 929, 322
+  size: 113, 151
+  orig: 115, 153
+  offset: 1, 1
+  index: -1
+xiaoqiqiu2
+  rotate: false
+  xy: 2, 264
+  size: 154, 211
+  orig: 158, 213
+  offset: 2, 1
+  index: -1
+xiaoqiqiu3
+  rotate: true
+  xy: 158, 328
+  size: 147, 210
+  orig: 149, 213
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: true
+  xy: 370, 300
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhongqi_dai1
+  rotate: true
+  xy: 846, 633
+  size: 70, 85
+  orig: 72, 91
+  offset: 1, 4
+  index: -1
+zhongqi_dai2
+  rotate: true
+  xy: 943, 677
+  size: 73, 85
+  orig: 75, 87
+  offset: 1, 1
+  index: -1
+zhongqi_sheng1
+  rotate: false
+  xy: 897, 530
+  size: 33, 101
+  orig: 33, 101
+  offset: 0, 0
+  index: -1
+zhongqi_sheng2
+  rotate: false
+  xy: 846, 431
+  size: 49, 99
+  orig: 49, 99
+  offset: 0, 0
+  index: -1
+zhongqi_sheng3
+  rotate: false
+  xy: 513, 277
+  size: 49, 98
+  orig: 49, 98
+  offset: 0, 0
+  index: -1
+zhongqi_zuo
+  rotate: false
+  xy: 370, 342
+  size: 141, 133
+  orig: 143, 135
+  offset: 1, 1
+  index: -1
+zhongqiqiu
+  rotate: true
+  xy: 596, 705
+  size: 343, 345
+  orig: 345, 347
+  offset: 1, 1
+  index: -1

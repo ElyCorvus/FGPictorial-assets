@@ -1,0 +1,27 @@
+
+r12_maowanditan1.png
+size: 434,533
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_ditan1
+  rotate: false
+  xy: 2, 2
+  size: 430, 231
+  orig: 430, 231
+  offset: 0, 0
+  index: -1
+2_ditan1
+  rotate: false
+  xy: 2, 235
+  size: 370, 296
+  orig: 370, 296
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 374, 479
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

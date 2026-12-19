@@ -1,0 +1,97 @@
+
+r12_xiaoguizi1.png
+size: 387,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_daiz1
+  rotate: false
+  xy: 121, 5
+  size: 51, 53
+  orig: 51, 53
+  offset: 0, 0
+  index: -1
+1_daiz2
+  rotate: true
+  xy: 58, 6
+  size: 52, 61
+  orig: 53, 62
+  offset: 1, 1
+  index: -1
+1_lvye1
+  rotate: false
+  xy: 308, 2
+  size: 35, 37
+  orig: 35, 37
+  offset: 0, 0
+  index: -1
+1_lvye2
+  rotate: false
+  xy: 266, 2
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+1_lvye3
+  rotate: false
+  xy: 345, 7
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+1_lvye4
+  rotate: false
+  xy: 274, 42
+  size: 45, 31
+  orig: 45, 31
+  offset: 0, 0
+  index: -1
+1_lvye5
+  rotate: false
+  xy: 216, 26
+  size: 48, 35
+  orig: 48, 35
+  offset: 0, 0
+  index: -1
+1_lvye6
+  rotate: true
+  xy: 321, 41
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+1_muban1
+  rotate: false
+  xy: 274, 75
+  size: 110, 79
+  orig: 110, 79
+  offset: 0, 0
+  index: -1
+1_muban2
+  rotate: true
+  xy: 138, 63
+  size: 91, 134
+  orig: 91, 136
+  offset: 0, 0
+  index: -1
+1_muban3
+  rotate: false
+  xy: 2, 60
+  size: 134, 94
+  orig: 134, 94
+  offset: 0, 0
+  index: -1
+1_pen1
+  rotate: true
+  xy: 2, 2
+  size: 56, 54
+  orig: 56, 56
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 174, 9
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

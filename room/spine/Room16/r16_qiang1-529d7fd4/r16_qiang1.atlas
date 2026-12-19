@@ -1,0 +1,20 @@
+
+r16_qiang1.png
+size: 1129,1129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+weizhi
+  rotate: false
+  xy: 2, 363
+  size: 1083, 764
+  orig: 1100, 770
+  offset: 17, 4
+  index: -1
+xingxing
+  rotate: false
+  xy: 1087, 1075
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,55 @@
+
+r12_penzai1.png
+size: 317,158
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_lvye1
+  rotate: false
+  xy: 244, 75
+  size: 71, 81
+  orig: 71, 81
+  offset: 0, 0
+  index: -1
+1_lvye2
+  rotate: true
+  xy: 94, 2
+  size: 79, 105
+  orig: 79, 105
+  offset: 0, 0
+  index: -1
+1_lvye3
+  rotate: true
+  xy: 2, 20
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+1_lvye4
+  rotate: true
+  xy: 201, 3
+  size: 70, 92
+  orig: 70, 92
+  offset: 0, 0
+  index: -1
+1_lvye5
+  rotate: true
+  xy: 94, 83
+  size: 73, 148
+  orig: 73, 148
+  offset: 0, 0
+  index: -1
+1_pen1
+  rotate: true
+  xy: 2, 69
+  size: 87, 90
+  orig: 87, 90
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 52, 15
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

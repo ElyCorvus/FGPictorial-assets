@@ -1,0 +1,69 @@
+
+r13_lvzhi1.png
+size: 247,247
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huapen
+  rotate: false
+  xy: 161, 158
+  size: 75, 87
+  orig: 77, 89
+  offset: 1, 1
+  index: -1
+jing1
+  rotate: false
+  xy: 198, 41
+  size: 22, 61
+  orig: 24, 63
+  offset: 1, 1
+  index: -1
+jing2
+  rotate: true
+  xy: 169, 7
+  size: 27, 67
+  orig: 29, 69
+  offset: 1, 1
+  index: -1
+jing3
+  rotate: false
+  xy: 2, 123
+  size: 36, 122
+  orig: 38, 124
+  offset: 1, 1
+  index: -1
+tu
+  rotate: false
+  xy: 117, 2
+  size: 50, 32
+  orig: 53, 35
+  offset: 2, 2
+  index: -1
+xingxing
+  rotate: false
+  xy: 198, 104
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+ye1
+  rotate: true
+  xy: 40, 135
+  size: 110, 119
+  orig: 110, 119
+  offset: 0, 0
+  index: -1
+ye2
+  rotate: true
+  xy: 2, 10
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+ye3
+  rotate: true
+  xy: 117, 36
+  size: 97, 79
+  orig: 98, 80
+  offset: 1, 1
+  index: -1

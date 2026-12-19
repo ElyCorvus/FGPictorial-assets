@@ -1,0 +1,90 @@
+
+r18_taideng1.png
+size: 206,461
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chazi
+  rotate: false
+  xy: 95, 46
+  size: 32, 38
+  orig: 34, 40
+  offset: 1, 1
+  index: -1
+1_dengguang
+  rotate: true
+  xy: 2, 2
+  size: 82, 91
+  orig: 96, 103
+  offset: 7, 6
+  index: -1
+1_dengzhao
+  rotate: false
+  xy: 131, 70
+  size: 66, 77
+  orig: 68, 81
+  offset: 1, 2
+  index: -1
+1_dengzuo
+  rotate: true
+  xy: 148, 149
+  size: 35, 43
+  orig: 37, 45
+  offset: 1, 1
+  index: -1
+1_langan
+  rotate: false
+  xy: 2, 269
+  size: 202, 190
+  orig: 204, 193
+  offset: 1, 1
+  index: -1
+1_nailao
+  rotate: false
+  xy: 148, 186
+  size: 47, 39
+  orig: 50, 41
+  offset: 1, 1
+  index: -1
+1_panzi
+  rotate: false
+  xy: 129, 6
+  size: 59, 41
+  orig: 62, 44
+  offset: 1, 1
+  index: -1
+1_zhuodi
+  rotate: false
+  xy: 2, 86
+  size: 127, 84
+  orig: 129, 86
+  offset: 1, 1
+  index: -1
+1_zhuomian
+  rotate: false
+  xy: 2, 172
+  size: 144, 95
+  orig: 146, 97
+  offset: 1, 1
+  index: -1
+1_zhuotui1
+  rotate: true
+  xy: 129, 49
+  size: 19, 61
+  orig: 21, 63
+  offset: 1, 1
+  index: -1
+1_zhuotui2
+  rotate: true
+  xy: 129, 49
+  size: 19, 61
+  orig: 21, 63
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 148, 227
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

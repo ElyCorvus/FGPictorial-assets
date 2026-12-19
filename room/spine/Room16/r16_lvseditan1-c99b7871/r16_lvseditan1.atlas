@@ -1,0 +1,20 @@
+
+r16_lvseditan1.png
+size: 615,615
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_ditan1
+  rotate: false
+  xy: 2, 260
+  size: 569, 353
+  orig: 569, 353
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 573, 561
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

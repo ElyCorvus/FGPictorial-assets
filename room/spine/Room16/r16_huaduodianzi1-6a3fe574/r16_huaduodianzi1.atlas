@@ -1,0 +1,27 @@
+
+r16_huaduodianzi1.png
+size: 155,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dianz2
+  rotate: false
+  xy: 56, 90
+  size: 83, 63
+  orig: 83, 63
+  offset: 0, 0
+  index: -1
+1_dianzi1
+  rotate: false
+  xy: 2, 2
+  size: 109, 86
+  orig: 109, 86
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 113
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,20 @@
+
+r10_OutButton1.png
+size: 250,250
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 137
+  size: 165, 111
+  orig: 166, 111
+  offset: 0, 0
+  index: -1
+jiantou
+  rotate: true
+  xy: 169, 163
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

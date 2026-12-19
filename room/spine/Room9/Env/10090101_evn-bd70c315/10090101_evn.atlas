@@ -1,0 +1,41 @@
+
+10090101_evn.png
+size: 1029,1029
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gun
+  rotate: true
+  xy: 2, 2
+  size: 126, 72
+  orig: 128, 74
+  offset: 1, 1
+  index: -1
+mozi2
+  rotate: false
+  xy: 2, 262
+  size: 156, 244
+  orig: 158, 246
+  offset: 1, 1
+  index: -1
+paizi
+  rotate: false
+  xy: 2, 130
+  size: 106, 130
+  orig: 115, 156
+  offset: 8, 25
+  index: -1
+qiang3
+  rotate: false
+  xy: 2, 508
+  size: 153, 519
+  orig: 155, 521
+  offset: 1, 1
+  index: -1
+sheng
+  rotate: false
+  xy: 76, 65
+  size: 54, 63
+  orig: 56, 65
+  offset: 1, 1
+  index: -1

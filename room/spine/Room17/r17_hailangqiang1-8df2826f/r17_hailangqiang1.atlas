@@ -1,0 +1,48 @@
+
+r17_hailangqiang1.png
+size: 583,583
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_haigui
+  rotate: true
+  xy: 215, 497
+  size: 84, 105
+  orig: 84, 105
+  offset: 0, 0
+  index: -1
+1_hailangban
+  rotate: true
+  xy: 2, 101
+  size: 388, 579
+  orig: 389, 580
+  offset: 0, 1
+  index: -1
+1_xiaoyu1
+  rotate: false
+  xy: 121, 509
+  size: 92, 72
+  orig: 93, 72
+  offset: 0, 0
+  index: -1
+1_xiaoyu2
+  rotate: true
+  xy: 322, 491
+  size: 90, 99
+  orig: 90, 99
+  offset: 0, 0
+  index: -1
+1_xiaoyu3
+  rotate: false
+  xy: 56, 540
+  size: 63, 41
+  orig: 63, 41
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 541
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,76 @@
+
+r13_caodi1.png
+size: 869,869
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caodi
+  rotate: false
+  xy: 2, 100
+  size: 809, 767
+  orig: 809, 767
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 813, 587
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhuantou1
+  rotate: false
+  xy: 813, 746
+  size: 47, 57
+  orig: 50, 60
+  offset: 1, 1
+  index: -1
+zhuantou2
+  rotate: true
+  xy: 813, 805
+  size: 62, 54
+  orig: 65, 57
+  offset: 1, 2
+  index: -1
+zhuantou3
+  rotate: true
+  xy: 813, 527
+  size: 58, 37
+  orig: 60, 40
+  offset: 1, 1
+  index: -1
+zhuantou4
+  rotate: true
+  xy: 813, 424
+  size: 55, 35
+  orig: 57, 37
+  offset: 1, 1
+  index: -1
+zhuantou5
+  rotate: true
+  xy: 813, 367
+  size: 55, 33
+  orig: 57, 35
+  offset: 1, 1
+  index: -1
+zhuantou6
+  rotate: true
+  xy: 813, 641
+  size: 54, 42
+  orig: 57, 45
+  offset: 2, 2
+  index: -1
+zhuantou7
+  rotate: false
+  xy: 813, 481
+  size: 37, 44
+  orig: 39, 46
+  offset: 1, 1
+  index: -1
+zhuantou8
+  rotate: false
+  xy: 813, 697
+  size: 45, 47
+  orig: 47, 49
+  offset: 1, 1
+  index: -1

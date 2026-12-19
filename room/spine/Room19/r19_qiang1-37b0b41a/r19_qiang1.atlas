@@ -1,0 +1,48 @@
+
+r19_qiang1.png
+size: 845,1082
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huapen1
+  rotate: false
+  xy: 502, 2
+  size: 189, 133
+  orig: 191, 135
+  offset: 1, 1
+  index: -1
+huapen2
+  rotate: true
+  xy: 502, 137
+  size: 234, 176
+  orig: 236, 178
+  offset: 1, 1
+  index: -1
+qiang1
+  rotate: true
+  xy: 2, 311
+  size: 769, 463
+  orig: 771, 465
+  offset: 1, 1
+  index: -1
+qiang2
+  rotate: false
+  xy: 467, 615
+  size: 376, 465
+  orig: 378, 467
+  offset: 1, 1
+  index: -1
+shu1
+  rotate: true
+  xy: 467, 373
+  size: 240, 309
+  orig: 293, 366
+  offset: 1, 56
+  index: -1
+shu2
+  rotate: true
+  xy: 2, 14
+  size: 295, 498
+  orig: 297, 500
+  offset: 1, 1
+  index: -1

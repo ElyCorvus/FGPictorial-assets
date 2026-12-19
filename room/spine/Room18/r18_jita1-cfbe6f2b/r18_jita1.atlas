@@ -1,0 +1,41 @@
+
+r18_jita1.png
+size: 195,195
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jt1
+  rotate: false
+  xy: 65, 69
+  size: 59, 124
+  orig: 61, 127
+  offset: 1, 1
+  index: -1
+jt2
+  rotate: true
+  xy: 34, 3
+  size: 61, 42
+  orig: 63, 44
+  offset: 1, 1
+  index: -1
+jt3
+  rotate: false
+  xy: 2, 66
+  size: 61, 127
+  orig: 63, 129
+  offset: 1, 1
+  index: -1
+jt4
+  rotate: true
+  xy: 2, 2
+  size: 62, 30
+  orig: 64, 33
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 78, 15
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

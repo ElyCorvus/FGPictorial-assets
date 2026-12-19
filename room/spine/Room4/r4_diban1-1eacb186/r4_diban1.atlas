@@ -1,0 +1,20 @@
+
+r4_diban1.png
+size: 1050,584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room4_floor_01
+  rotate: false
+  xy: 2, 2
+  size: 1004, 580
+  orig: 1006, 582
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 1008, 530
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

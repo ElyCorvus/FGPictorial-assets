@@ -1,0 +1,125 @@
+
+r5_dadengpai1.png
+size: 363,363
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chaotiaoyuan
+  rotate: false
+  xy: 308, 206
+  size: 35, 155
+  orig: 37, 157
+  offset: 1, 1
+  index: -1
+1_fanglan1
+  rotate: false
+  xy: 149, 13
+  size: 98, 75
+  orig: 100, 77
+  offset: 1, 1
+  index: -1
+1_fanglan2
+  rotate: false
+  xy: 249, 17
+  size: 97, 74
+  orig: 99, 76
+  offset: 1, 1
+  index: -1
+1_lingxinghuang
+  rotate: false
+  xy: 218, 198
+  size: 88, 163
+  orig: 90, 166
+  offset: 1, 2
+  index: -1
+2_hongpai
+  rotate: false
+  xy: 2, 79
+  size: 145, 143
+  orig: 147, 146
+  offset: 1, 2
+  index: -1
+2_huangpai
+  rotate: false
+  xy: 149, 90
+  size: 95, 106
+  orig: 97, 108
+  offset: 1, 1
+  index: -1
+2_lvpai1
+  rotate: true
+  xy: 2, 4
+  size: 73, 137
+  orig: 75, 139
+  offset: 1, 1
+  index: -1
+2_lvpai2
+  rotate: false
+  xy: 246, 93
+  size: 73, 103
+  orig: 75, 105
+  offset: 1, 1
+  index: -1
+2_lvpai3
+  rotate: false
+  xy: 246, 93
+  size: 73, 103
+  orig: 75, 105
+  offset: 1, 1
+  index: -1
+2_lvzhu1
+  rotate: true
+  xy: 321, 107
+  size: 43, 33
+  orig: 45, 36
+  offset: 1, 2
+  index: -1
+2_lvzhu2
+  rotate: true
+  xy: 321, 107
+  size: 43, 33
+  orig: 45, 36
+  offset: 1, 2
+  index: -1
+2_menkoudeng1
+  rotate: false
+  xy: 171, 204
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+2_menkoudeng2
+  rotate: false
+  xy: 191, 204
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+2_xiaodeng1
+  rotate: false
+  xy: 149, 202
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+2_xiaodeng2
+  rotate: false
+  xy: 321, 93
+  size: 12, 12
+  orig: 14, 14
+  offset: 1, 1
+  index: -1
+dizuo
+  rotate: false
+  xy: 2, 224
+  size: 214, 137
+  orig: 216, 139
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 321, 152
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

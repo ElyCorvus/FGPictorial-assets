@@ -1,0 +1,20 @@
+
+r3_wutaidiban1.png
+size: 1189,675
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wutaidiban
+  rotate: false
+  xy: 2, 2
+  size: 1143, 671
+  orig: 1144, 672
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 1147, 621
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

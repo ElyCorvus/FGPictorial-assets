@@ -1,0 +1,20 @@
+
+r10_ditan1.png
+size: 789,789
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+r10_ditan1
+  rotate: false
+  xy: 2, 345
+  size: 743, 442
+  orig: 743, 442
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 747, 735
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,104 @@
+
+r3_shanhu1.png
+size: 283,283
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dizuo
+  rotate: false
+  xy: 2, 176
+  size: 182, 105
+  orig: 185, 107
+  offset: 2, 1
+  index: -1
+jiao1
+  rotate: true
+  xy: 233, 33
+  size: 18, 14
+  orig: 21, 16
+  offset: 1, 1
+  index: -1
+jiao2
+  rotate: true
+  xy: 233, 33
+  size: 18, 14
+  orig: 21, 16
+  offset: 1, 1
+  index: -1
+jiao3
+  rotate: true
+  xy: 233, 33
+  size: 18, 14
+  orig: 21, 16
+  offset: 1, 1
+  index: -1
+jiao4
+  rotate: false
+  xy: 233, 17
+  size: 18, 14
+  orig: 21, 16
+  offset: 2, 1
+  index: -1
+jiao5
+  rotate: false
+  xy: 233, 17
+  size: 18, 14
+  orig: 21, 16
+  offset: 2, 1
+  index: -1
+jiao6
+  rotate: false
+  xy: 233, 17
+  size: 18, 14
+  orig: 21, 16
+  offset: 2, 1
+  index: -1
+pangxieshen
+  rotate: false
+  xy: 233, 53
+  size: 48, 48
+  orig: 50, 51
+  offset: 1, 1
+  index: -1
+pangxieshou1
+  rotate: true
+  xy: 179, 31
+  size: 28, 25
+  orig: 30, 30
+  offset: 1, 3
+  index: -1
+pangxieshou2
+  rotate: true
+  xy: 206, 31
+  size: 28, 25
+  orig: 30, 28
+  offset: 1, 1
+  index: -1
+shanhu1
+  rotate: false
+  xy: 186, 176
+  size: 94, 105
+  orig: 97, 107
+  offset: 1, 1
+  index: -1
+shanhu2
+  rotate: true
+  xy: 179, 103
+  size: 71, 64
+  orig: 73, 67
+  offset: 1, 1
+  index: -1
+shanhu3
+  rotate: true
+  xy: 2, 15
+  size: 159, 175
+  orig: 161, 177
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 179, 61
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

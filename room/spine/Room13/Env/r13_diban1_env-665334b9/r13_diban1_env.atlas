@@ -1,0 +1,146 @@
+
+r13_diban1_env.png
+size: 194,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dang1
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang2
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang3
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang4
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang5
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang6
+  rotate: false
+  xy: 2, 2
+  size: 95, 85
+  orig: 98, 87
+  offset: 2, 1
+  index: -1
+dang8
+  rotate: false
+  xy: 62, 107
+  size: 95, 85
+  orig: 98, 87
+  offset: 1, 1
+  index: -1
+dang10
+  rotate: false
+  xy: 62, 107
+  size: 95, 85
+  orig: 98, 87
+  offset: 1, 1
+  index: -1
+dang9
+  rotate: false
+  xy: 62, 107
+  size: 95, 85
+  orig: 98, 87
+  offset: 1, 1
+  index: -1
+zhu1
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu2
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu3
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu4
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu5
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu6
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu7
+  rotate: false
+  xy: 2, 89
+  size: 58, 103
+  orig: 61, 106
+  offset: 1, 2
+  index: -1
+zhu8
+  rotate: false
+  xy: 99, 2
+  size: 58, 103
+  orig: 61, 106
+  offset: 2, 2
+  index: -1
+zhu10
+  rotate: false
+  xy: 99, 2
+  size: 58, 103
+  orig: 61, 106
+  offset: 2, 2
+  index: -1
+zhu11
+  rotate: false
+  xy: 99, 2
+  size: 58, 103
+  orig: 61, 106
+  offset: 2, 2
+  index: -1
+zhu9
+  rotate: false
+  xy: 99, 2
+  size: 58, 103
+  orig: 61, 106
+  offset: 2, 2
+  index: -1

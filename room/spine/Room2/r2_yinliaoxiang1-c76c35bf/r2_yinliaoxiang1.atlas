@@ -1,0 +1,118 @@
+
+r2_yinliaoxiang1.png
+size: 357,357
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hongxiang1
+  rotate: true
+  xy: 230, 90
+  size: 123, 94
+  orig: 125, 96
+  offset: 1, 1
+  index: -1
+hongxiang2
+  rotate: true
+  xy: 2, 114
+  size: 117, 106
+  orig: 119, 108
+  offset: 1, 1
+  index: -1
+huangxiang1
+  rotate: false
+  xy: 2, 19
+  size: 123, 93
+  orig: 125, 95
+  offset: 1, 1
+  index: -1
+huangxiang2
+  rotate: false
+  xy: 110, 116
+  size: 118, 97
+  orig: 120, 99
+  offset: 1, 1
+  index: -1
+jingaopai
+  rotate: false
+  xy: 268, 229
+  size: 59, 126
+  orig: 61, 128
+  offset: 1, 1
+  index: -1
+keele1
+  rotate: false
+  xy: 299, 14
+  size: 37, 74
+  orig: 39, 76
+  offset: 1, 1
+  index: -1
+keele2
+  rotate: false
+  xy: 299, 14
+  size: 37, 74
+  orig: 39, 76
+  offset: 1, 1
+  index: -1
+keele3
+  rotate: false
+  xy: 299, 14
+  size: 37, 74
+  orig: 39, 76
+  offset: 1, 1
+  index: -1
+keele4
+  rotate: true
+  xy: 225, 44
+  size: 44, 72
+  orig: 47, 74
+  offset: 2, 1
+  index: -1
+keele5
+  rotate: false
+  xy: 177, 26
+  size: 46, 88
+  orig: 48, 90
+  offset: 1, 1
+  index: -1
+keele6
+  rotate: false
+  xy: 177, 26
+  size: 46, 88
+  orig: 48, 90
+  offset: 1, 1
+  index: -1
+keele7
+  rotate: false
+  xy: 177, 26
+  size: 46, 88
+  orig: 48, 90
+  offset: 1, 1
+  index: -1
+keele8
+  rotate: false
+  xy: 127, 26
+  size: 48, 88
+  orig: 50, 91
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 225, 2
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhengxiang1
+  rotate: false
+  xy: 2, 233
+  size: 140, 122
+  orig: 142, 124
+  offset: 1, 1
+  index: -1
+zhengxiang2
+  rotate: true
+  xy: 144, 215
+  size: 140, 122
+  orig: 142, 124
+  offset: 1, 1
+  index: -1

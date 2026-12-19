@@ -1,0 +1,20 @@
+
+r15_diji1.png
+size: 1199,735
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diji
+  rotate: false
+  xy: 2, 2
+  size: 1175, 731
+  orig: 1177, 733
+  offset: 1, 1
+  index: -1
+yuying1
+  rotate: true
+  xy: 1179, 712
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1

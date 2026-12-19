@@ -1,0 +1,111 @@
+
+r12_xiaocaichuang1.png
+size: 843,273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_kuang1
+  rotate: true
+  xy: 546, 131
+  size: 140, 295
+  orig: 142, 297
+  offset: 1, 1
+  index: -1
+2_huab1
+  rotate: false
+  xy: 354, 145
+  size: 21, 21
+  orig: 23, 23
+  offset: 1, 1
+  index: -1
+2_huab2
+  rotate: false
+  xy: 329, 143
+  size: 23, 23
+  orig: 26, 33
+  offset: 2, 1
+  index: -1
+2_huab3
+  rotate: false
+  xy: 304, 142
+  size: 23, 24
+  orig: 25, 27
+  offset: 1, 1
+  index: -1
+2_lvye1
+  rotate: true
+  xy: 505, 135
+  size: 50, 33
+  orig: 52, 35
+  offset: 1, 1
+  index: -1
+2_lvye2
+  rotate: true
+  xy: 810, 11
+  size: 26, 28
+  orig: 28, 30
+  offset: 1, 1
+  index: -1
+2_lvye3
+  rotate: false
+  xy: 810, 39
+  size: 30, 25
+  orig: 32, 27
+  offset: 1, 1
+  index: -1
+2_muban1
+  rotate: false
+  xy: 304, 168
+  size: 157, 103
+  orig: 159, 105
+  offset: 1, 1
+  index: -1
+2_pen1
+  rotate: false
+  xy: 810, 66
+  size: 31, 63
+  orig: 33, 65
+  offset: 1, 1
+  index: -1
+boli1
+  rotate: true
+  xy: 282, 10
+  size: 110, 262
+  orig: 112, 264
+  offset: 1, 1
+  index: -1
+boli2
+  rotate: true
+  xy: 546, 19
+  size: 110, 262
+  orig: 112, 264
+  offset: 1, 1
+  index: -1
+caoguang1
+  rotate: false
+  xy: 2, 122
+  size: 300, 149
+  orig: 300, 149
+  offset: 0, 0
+  index: -1
+chuangbian
+  rotate: true
+  xy: 2, 2
+  size: 118, 278
+  orig: 120, 280
+  offset: 1, 1
+  index: -1
+e
+  rotate: false
+  xy: 463, 187
+  size: 70, 84
+  orig: 72, 86
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 463, 133
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

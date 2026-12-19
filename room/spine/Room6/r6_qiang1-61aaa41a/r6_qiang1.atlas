@@ -1,0 +1,20 @@
+
+r6_qiang1.png
+size: 1096,703
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room6_wall_01
+  rotate: false
+  xy: 2, 2
+  size: 1050, 699
+  orig: 1050, 701
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 1054, 649
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

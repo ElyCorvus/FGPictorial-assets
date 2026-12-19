@@ -1,0 +1,27 @@
+
+r19_fensexiaodeng1.png
+size: 340,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dengzixia
+  rotate: false
+  xy: 193, 244
+  size: 145, 94
+  orig: 147, 102
+  offset: 1, 1
+  index: -1
+1_dianzi
+  rotate: false
+  xy: 56, 248
+  size: 135, 90
+  orig: 137, 93
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 298
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

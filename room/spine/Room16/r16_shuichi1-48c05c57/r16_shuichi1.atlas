@@ -1,0 +1,153 @@
+
+r16_shuichi1.png
+size: 649,649
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_shuici1
+  rotate: true
+  xy: 340, 291
+  size: 356, 219
+  orig: 356, 219
+  offset: 0, 0
+  index: -1
+1_shuici2
+  rotate: true
+  xy: 312, 350
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+1_shuici3
+  rotate: true
+  xy: 561, 304
+  size: 64, 80
+  orig: 64, 80
+  offset: 0, 0
+  index: -1
+1_shuici4
+  rotate: false
+  xy: 2, 385
+  size: 336, 262
+  orig: 338, 262
+  offset: 2, 0
+  index: -1
+1_shuici5
+  rotate: false
+  xy: 2, 175
+  size: 252, 208
+  orig: 252, 208
+  offset: 0, 0
+  index: -1
+2_canpan1
+  rotate: false
+  xy: 256, 190
+  size: 63, 47
+  orig: 63, 47
+  offset: 0, 0
+  index: -1
+2_canpan2
+  rotate: false
+  xy: 256, 190
+  size: 63, 47
+  orig: 63, 47
+  offset: 0, 0
+  index: -1
+2_canpan3
+  rotate: false
+  xy: 256, 190
+  size: 63, 47
+  orig: 63, 47
+  offset: 0, 0
+  index: -1
+2_canpan4
+  rotate: true
+  xy: 516, 259
+  size: 30, 42
+  orig: 31, 43
+  offset: 0, 1
+  index: -1
+2_canpan5
+  rotate: true
+  xy: 516, 259
+  size: 30, 42
+  orig: 31, 43
+  offset: 0, 1
+  index: -1
+2_canpan6
+  rotate: true
+  xy: 516, 259
+  size: 30, 42
+  orig: 31, 43
+  offset: 0, 1
+  index: -1
+2_dianzi1
+  rotate: false
+  xy: 338, 234
+  size: 72, 55
+  orig: 72, 55
+  offset: 0, 0
+  index: -1
+2_kaiguan1
+  rotate: true
+  xy: 466, 221
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+2_kaiguan2
+  rotate: true
+  xy: 516, 226
+  size: 31, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+2_longtou1
+  rotate: true
+  xy: 256, 239
+  size: 53, 80
+  orig: 53, 82
+  offset: 0, 1
+  index: -1
+2_shoutao1
+  rotate: true
+  xy: 466, 252
+  size: 37, 48
+  orig: 37, 48
+  offset: 0, 0
+  index: -1
+2_shui1
+  rotate: true
+  xy: 256, 294
+  size: 89, 54
+  orig: 89, 54
+  offset: 0, 0
+  index: -1
+2_shuic2
+  rotate: true
+  xy: 561, 506
+  size: 141, 86
+  orig: 141, 86
+  offset: 0, 0
+  index: -1
+2_shuici1
+  rotate: true
+  xy: 561, 370
+  size: 134, 80
+  orig: 134, 80
+  offset: 0, 0
+  index: -1
+2_shuihu1
+  rotate: false
+  xy: 561, 237
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 412, 249
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

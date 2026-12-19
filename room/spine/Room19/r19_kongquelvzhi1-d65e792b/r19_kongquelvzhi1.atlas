@@ -1,0 +1,139 @@
+
+r19_kongquelvzhi1.png
+size: 407,407
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_huapen
+  rotate: false
+  xy: 89, 310
+  size: 82, 95
+  orig: 84, 97
+  offset: 1, 1
+  index: -1
+1_yezi1
+  rotate: false
+  xy: 2, 64
+  size: 82, 91
+  orig: 82, 91
+  offset: 0, 0
+  index: -1
+1_yezi2
+  rotate: true
+  xy: 2, 157
+  size: 96, 93
+  orig: 96, 93
+  offset: 0, 0
+  index: -1
+1_yezi3
+  rotate: false
+  xy: 2, 255
+  size: 85, 150
+  orig: 85, 150
+  offset: 0, 0
+  index: -1
+1_yezi4
+  rotate: true
+  xy: 169, 80
+  size: 49, 46
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+1_yezi5
+  rotate: false
+  xy: 86, 71
+  size: 81, 84
+  orig: 81, 84
+  offset: 0, 0
+  index: -1
+2_dizuo
+  rotate: true
+  xy: 173, 329
+  size: 76, 58
+  orig: 78, 60
+  offset: 1, 1
+  index: -1
+2_gan
+  rotate: false
+  xy: 89, 255
+  size: 57, 53
+  orig: 59, 57
+  offset: 1, 2
+  index: -1
+2_kongquechibang
+  rotate: true
+  xy: 176, 32
+  size: 46, 35
+  orig: 48, 37
+  offset: 1, 1
+  index: -1
+2_kongqueshen
+  rotate: false
+  xy: 2, 2
+  size: 90, 60
+  orig: 93, 62
+  offset: 1, 1
+  index: -1
+2_kongquetou
+  rotate: false
+  xy: 132, 7
+  size: 42, 62
+  orig: 44, 65
+  offset: 1, 1
+  index: -1
+2_weiba1
+  rotate: false
+  xy: 94, 2
+  size: 36, 67
+  orig: 36, 67
+  offset: 0, 0
+  index: -1
+2_weiba2
+  rotate: false
+  xy: 148, 255
+  size: 38, 53
+  orig: 38, 53
+  offset: 0, 0
+  index: -1
+2_weiba3
+  rotate: false
+  xy: 97, 169
+  size: 58, 84
+  orig: 58, 84
+  offset: 0, 0
+  index: -1
+2_weiba4
+  rotate: false
+  xy: 157, 183
+  size: 32, 70
+  orig: 32, 70
+  offset: 0, 0
+  index: -1
+2_weiba5
+  rotate: false
+  xy: 169, 131
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+2_youjiao
+  rotate: true
+  xy: 176, 4
+  size: 26, 31
+  orig: 28, 33
+  offset: 1, 1
+  index: -1
+2_zuojiao
+  rotate: true
+  xy: 176, 4
+  size: 26, 31
+  orig: 28, 33
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 188, 275
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

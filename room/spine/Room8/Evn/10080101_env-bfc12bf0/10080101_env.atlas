@@ -1,0 +1,27 @@
+
+10080101_env.png
+size: 1075,1075
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qianq1
+  rotate: false
+  xy: 523, 438
+  size: 550, 635
+  orig: 552, 637
+  offset: 1, 1
+  index: -1
+qianq2
+  rotate: false
+  xy: 2, 415
+  size: 519, 658
+  orig: 521, 660
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 523, 396
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

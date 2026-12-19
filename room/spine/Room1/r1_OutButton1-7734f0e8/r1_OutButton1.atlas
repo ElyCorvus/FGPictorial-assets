@@ -1,0 +1,20 @@
+
+r1_OutButton1.png
+size: 237,237
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 126
+  size: 152, 109
+  orig: 154, 111
+  offset: 1, 1
+  index: -1
+jiantou
+  rotate: true
+  xy: 156, 150
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

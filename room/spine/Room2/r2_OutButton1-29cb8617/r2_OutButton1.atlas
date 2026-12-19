@@ -1,0 +1,20 @@
+
+r2_OutButton1.png
+size: 307,307
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 165
+  size: 222, 140
+  orig: 222, 142
+  offset: 0, 1
+  index: -1
+jiantou
+  rotate: true
+  xy: 226, 220
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

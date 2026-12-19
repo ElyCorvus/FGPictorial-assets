@@ -1,0 +1,69 @@
+
+r12_shouyintai1.png
+size: 442,226
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_zhuozi
+  rotate: false
+  xy: 2, 2
+  size: 285, 222
+  orig: 285, 223
+  offset: 0, 0
+  index: -1
+2_shouyt1
+  rotate: true
+  xy: 367, 17
+  size: 90, 67
+  orig: 90, 67
+  offset: 0, 0
+  index: -1
+2_shouyt2
+  rotate: true
+  xy: 289, 145
+  size: 79, 94
+  orig: 79, 94
+  offset: 0, 0
+  index: -1
+2_shouyt3
+  rotate: false
+  xy: 367, 109
+  size: 16, 34
+  orig: 16, 35
+  offset: 0, 0
+  index: -1
+2_shouyt4
+  rotate: false
+  xy: 385, 177
+  size: 55, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+3_fap1
+  rotate: true
+  xy: 325, 21
+  size: 25, 38
+  orig: 25, 38
+  offset: 0, 0
+  index: -1
+3_ppji1
+  rotate: true
+  xy: 289, 6
+  size: 40, 34
+  orig: 40, 34
+  offset: 0, 0
+  index: -1
+3_zpu1
+  rotate: true
+  xy: 289, 48
+  size: 95, 76
+  orig: 95, 76
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 385, 135
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

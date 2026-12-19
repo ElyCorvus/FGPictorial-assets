@@ -1,0 +1,48 @@
+
+r17_hailangzhuangshi1.png
+size: 189,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_shuibo1
+  rotate: false
+  xy: 2, 76
+  size: 143, 111
+  orig: 144, 111
+  offset: 0, 0
+  index: -1
+1_shuibo2
+  rotate: false
+  xy: 2, 76
+  size: 143, 111
+  orig: 144, 111
+  offset: 0, 0
+  index: -1
+1_shuibo3
+  rotate: false
+  xy: 2, 76
+  size: 143, 111
+  orig: 144, 111
+  offset: 0, 0
+  index: -1
+1_shuibo4
+  rotate: false
+  xy: 2, 76
+  size: 143, 111
+  orig: 144, 111
+  offset: 0, 0
+  index: -1
+1_shuibo5
+  rotate: false
+  xy: 2, 76
+  size: 143, 111
+  orig: 144, 111
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 147, 135
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

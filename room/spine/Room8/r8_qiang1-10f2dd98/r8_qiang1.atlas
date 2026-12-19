@@ -1,0 +1,76 @@
+
+r8_qiang1.png
+size: 1183,1183
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+boli
+  rotate: true
+  xy: 897, 443
+  size: 98, 136
+  orig: 100, 138
+  offset: 1, 1
+  index: -1
+bolise
+  rotate: true
+  xy: 1035, 443
+  size: 98, 136
+  orig: 100, 138
+  offset: 1, 1
+  index: -1
+chuang
+  rotate: true
+  xy: 731, 409
+  size: 132, 164
+  orig: 145, 166
+  offset: 6, 1
+  index: -1
+men
+  rotate: true
+  xy: 897, 356
+  size: 85, 135
+  orig: 87, 137
+  offset: 1, 1
+  index: -1
+qiang
+  rotate: false
+  xy: 2, 543
+  size: 1179, 638
+  orig: 1181, 640
+  offset: 1, 1
+  index: -1
+qiangboli1
+  rotate: false
+  xy: 2, 244
+  size: 629, 97
+  orig: 631, 100
+  offset: 1, 2
+  index: -1
+qiangboli1se
+  rotate: false
+  xy: 2, 145
+  size: 629, 97
+  orig: 631, 100
+  offset: 1, 2
+  index: -1
+qiangboli2
+  rotate: false
+  xy: 2, 443
+  size: 727, 98
+  orig: 730, 100
+  offset: 2, 1
+  index: -1
+qiangbolise
+  rotate: false
+  xy: 2, 343
+  size: 727, 98
+  orig: 730, 100
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 1034, 401
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

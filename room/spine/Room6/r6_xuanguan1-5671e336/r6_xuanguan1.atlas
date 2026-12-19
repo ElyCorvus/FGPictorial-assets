@@ -1,0 +1,125 @@
+
+r6_xuanguan1.png
+size: 419,419
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chabei1
+  rotate: true
+  xy: 288, 33
+  size: 26, 29
+  orig: 28, 31
+  offset: 1, 1
+  index: -1
+1_chabei2
+  rotate: true
+  xy: 288, 33
+  size: 26, 29
+  orig: 28, 31
+  offset: 1, 1
+  index: -1
+1_dangban
+  rotate: false
+  xy: 362, 85
+  size: 55, 94
+  orig: 57, 97
+  offset: 1, 2
+  index: -1
+1_dizuo
+  rotate: false
+  xy: 2, 262
+  size: 236, 155
+  orig: 238, 157
+  offset: 1, 1
+  index: -1
+1_guizi
+  rotate: true
+  xy: 2, 109
+  size: 151, 148
+  orig: 153, 150
+  offset: 1, 1
+  index: -1
+1_panzi
+  rotate: true
+  xy: 140, 2
+  size: 83, 51
+  orig: 85, 53
+  offset: 1, 1
+  index: -1
+1_zhuozishang
+  rotate: true
+  xy: 240, 181
+  size: 236, 155
+  orig: 238, 157
+  offset: 1, 1
+  index: -1
+2_beizishang
+  rotate: false
+  xy: 247, 33
+  size: 39, 26
+  orig: 41, 28
+  offset: 1, 1
+  index: -1
+2_beizixia
+  rotate: true
+  xy: 217, 228
+  size: 32, 21
+  orig: 34, 23
+  offset: 1, 1
+  index: -1
+2_cha
+  rotate: true
+  xy: 226, 206
+  size: 20, 12
+  orig: 22, 14
+  offset: 1, 1
+  index: -1
+2_chahu
+  rotate: true
+  xy: 152, 87
+  size: 71, 62
+  orig: 73, 64
+  offset: 1, 1
+  index: -1
+2_shuiliu
+  rotate: false
+  xy: 217, 188
+  size: 7, 38
+  orig: 9, 40
+  offset: 1, 1
+  index: -1
+2_taideng
+  rotate: true
+  xy: 2, 2
+  size: 105, 136
+  orig: 107, 138
+  offset: 1, 1
+  index: -1
+2_tuopan
+  rotate: true
+  xy: 152, 160
+  size: 100, 63
+  orig: 102, 65
+  offset: 1, 1
+  index: -1
+2_xiangkuang
+  rotate: false
+  xy: 362, 23
+  size: 52, 60
+  orig: 54, 62
+  offset: 1, 1
+  index: -1
+2_zhuobu
+  rotate: false
+  xy: 217, 61
+  size: 143, 118
+  orig: 144, 118
+  offset: 1, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 193, 19
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

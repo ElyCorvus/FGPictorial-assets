@@ -1,0 +1,27 @@
+
+r17_mudiban1.png
+size: 862,862
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_muban1
+  rotate: false
+  xy: 2, 402
+  size: 768, 458
+  orig: 770, 459
+  offset: 1, 1
+  index: -1
+1_muban2
+  rotate: true
+  xy: 772, 735
+  size: 125, 88
+  orig: 127, 88
+  offset: 1, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 772, 681
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

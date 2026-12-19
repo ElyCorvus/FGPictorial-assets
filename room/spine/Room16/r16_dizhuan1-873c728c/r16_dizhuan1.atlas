@@ -1,0 +1,20 @@
+
+r16_dizhuan1.png
+size: 620,620
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dizhuan1
+  rotate: false
+  xy: 2, 271
+  size: 574, 347
+  orig: 577, 348
+  offset: 1, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 578, 566
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

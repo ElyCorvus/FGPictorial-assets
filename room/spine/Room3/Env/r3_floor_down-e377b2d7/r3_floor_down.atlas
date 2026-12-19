@@ -1,0 +1,48 @@
+
+r3_floor_down.png
+size: 1709,1709
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuan
+  rotate: false
+  xy: 278, 191
+  size: 150, 163
+  orig: 152, 165
+  offset: 1, 1
+  index: -1
+diji
+  rotate: false
+  xy: 2, 726
+  size: 1582, 981
+  orig: 1585, 984
+  offset: 1, 1
+  index: -1
+matou
+  rotate: false
+  xy: 2, 117
+  size: 274, 237
+  orig: 276, 239
+  offset: 1, 1
+  index: -1
+shui1
+  rotate: false
+  xy: 787, 2
+  size: 777, 357
+  orig: 779, 359
+  offset: 1, 1
+  index: -1
+shui2
+  rotate: false
+  xy: 2, 356
+  size: 783, 368
+  orig: 785, 370
+  offset: 1, 1
+  index: -1
+shui3
+  rotate: false
+  xy: 787, 361
+  size: 782, 363
+  orig: 784, 365
+  offset: 1, 1
+  index: -1

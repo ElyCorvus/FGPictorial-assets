@@ -1,0 +1,20 @@
+
+r19_xiaodiban1.png
+size: 364,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caisediban
+  rotate: false
+  xy: 2, 166
+  size: 318, 196
+  orig: 320, 198
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 322, 310
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,104 @@
+
+r11_diban_env.png
+size: 357,357
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sheng1
+  rotate: true
+  xy: 2, 95
+  size: 127, 74
+  orig: 128, 85
+  offset: 0, 0
+  index: -1
+sheng2
+  rotate: true
+  xy: 78, 113
+  size: 119, 86
+  orig: 119, 101
+  offset: 0, 1
+  index: -1
+sheng3
+  rotate: false
+  xy: 2, 4
+  size: 113, 89
+  orig: 114, 101
+  offset: 0, 0
+  index: -1
+sheng4
+  rotate: true
+  xy: 117, 2
+  size: 109, 105
+  orig: 111, 106
+  offset: 1, 1
+  index: -1
+sheng5
+  rotate: false
+  xy: 71, 234
+  size: 88, 121
+  orig: 89, 135
+  offset: 0, 0
+  index: -1
+sheng6
+  rotate: false
+  xy: 161, 236
+  size: 66, 119
+  orig: 68, 136
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 166, 182
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhu1
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu2
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu3
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu4
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu5
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu6
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1
+zhu7
+  rotate: false
+  xy: 2, 224
+  size: 67, 131
+  orig: 69, 133
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,167 @@
+
+r12_dacaichuang1.png
+size: 1202,297
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chuang2
+  rotate: true
+  xy: 2, 61
+  size: 234, 381
+  orig: 234, 381
+  offset: 0, 0
+  index: -1
+1_zhuant1
+  rotate: true
+  xy: 609, 18
+  size: 65, 84
+  orig: 66, 86
+  offset: 1, 1
+  index: -1
+1_zhuant10
+  rotate: true
+  xy: 383, 9
+  size: 50, 65
+  orig: 51, 66
+  offset: 0, 1
+  index: -1
+1_zhuant11
+  rotate: true
+  xy: 810, 97
+  size: 47, 68
+  orig: 47, 68
+  offset: 0, 0
+  index: -1
+1_zhuant12
+  rotate: true
+  xy: 299, 14
+  size: 45, 82
+  orig: 45, 82
+  offset: 0, 0
+  index: -1
+1_zhuant13
+  rotate: true
+  xy: 880, 98
+  size: 46, 56
+  orig: 46, 56
+  offset: 0, 0
+  index: -1
+1_zhuant14
+  rotate: false
+  xy: 766, 5
+  size: 94, 87
+  orig: 94, 87
+  offset: 0, 0
+  index: -1
+1_zhuant15
+  rotate: true
+  xy: 450, 2
+  size: 81, 78
+  orig: 81, 78
+  offset: 0, 0
+  index: -1
+1_zhuant16
+  rotate: true
+  xy: 938, 101
+  size: 43, 56
+  orig: 44, 57
+  offset: 0, 1
+  index: -1
+1_zhuant17
+  rotate: true
+  xy: 530, 2
+  size: 81, 77
+  orig: 81, 79
+  offset: 0, 1
+  index: -1
+1_zhuant2
+  rotate: true
+  xy: 116, 3
+  size: 56, 90
+  orig: 56, 91
+  offset: 0, 1
+  index: -1
+1_zhuant3
+  rotate: true
+  xy: 2, 11
+  size: 48, 112
+  orig: 48, 112
+  offset: 0, 0
+  index: -1
+1_zhuant4
+  rotate: true
+  xy: 208, 10
+  size: 49, 89
+  orig: 49, 90
+  offset: 0, 1
+  index: -1
+1_zhuant5
+  rotate: false
+  xy: 695, 7
+  size: 69, 76
+  orig: 70, 77
+  offset: 1, 1
+  index: -1
+1_zhuant6
+  rotate: false
+  xy: 1137, 36
+  size: 63, 72
+  orig: 64, 73
+  offset: 0, 1
+  index: -1
+1_zhuant7
+  rotate: false
+  xy: 1050, 110
+  size: 93, 84
+  orig: 96, 85
+  offset: 0, 1
+  index: -1
+1_zhuant8
+  rotate: false
+  xy: 744, 94
+  size: 64, 50
+  orig: 64, 50
+  offset: 0, 0
+  index: -1
+1_zhuant9
+  rotate: true
+  xy: 1046, 196
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+2_csboli
+  rotate: true
+  xy: 385, 85
+  size: 210, 357
+  orig: 211, 357
+  offset: 1, 0
+  index: -1
+2_maotu1
+  rotate: true
+  xy: 1000, 4
+  size: 98, 135
+  orig: 99, 135
+  offset: 0, 0
+  index: -1
+2_maotu1b
+  rotate: true
+  xy: 862, 2
+  size: 93, 136
+  orig: 95, 136
+  offset: 1, 0
+  index: -1
+caoguang1
+  rotate: false
+  xy: 744, 146
+  size: 300, 149
+  orig: 300, 149
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 996, 104
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

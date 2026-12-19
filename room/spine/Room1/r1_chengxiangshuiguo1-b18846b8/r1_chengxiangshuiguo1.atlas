@@ -1,0 +1,83 @@
+
+r1_chengxiangshuiguo1.png
+size: 318,318
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hua
+  rotate: false
+  xy: 2, 137
+  size: 84, 179
+  orig: 86, 181
+  offset: 1, 1
+  index: -1
+huapen1
+  rotate: false
+  xy: 238, 49
+  size: 43, 48
+  orig: 45, 50
+  offset: 1, 1
+  index: -1
+huapen2
+  rotate: true
+  xy: 88, 138
+  size: 60, 77
+  orig: 62, 79
+  offset: 1, 1
+  index: -1
+nihoutao1
+  rotate: true
+  xy: 2, 2
+  size: 133, 116
+  orig: 135, 118
+  offset: 1, 1
+  index: -1
+nihoutao2
+  rotate: true
+  xy: 2, 2
+  size: 133, 116
+  orig: 135, 118
+  offset: 1, 1
+  index: -1
+suliaoxiang
+  rotate: true
+  xy: 120, 12
+  size: 124, 116
+  orig: 126, 118
+  offset: 1, 1
+  index: -1
+taizi
+  rotate: true
+  xy: 224, 184
+  size: 132, 92
+  orig: 134, 94
+  offset: 1, 1
+  index: -1
+xigua
+  rotate: true
+  xy: 238, 99
+  size: 83, 70
+  orig: 85, 72
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 167, 146
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yixiangjuzi1
+  rotate: false
+  xy: 88, 200
+  size: 134, 116
+  orig: 136, 118
+  offset: 1, 1
+  index: -1
+yixiangjuzi2
+  rotate: false
+  xy: 88, 200
+  size: 134, 116
+  orig: 136, 118
+  offset: 1, 1
+  index: -1

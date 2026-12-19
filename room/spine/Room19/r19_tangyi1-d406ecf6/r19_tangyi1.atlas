@@ -1,0 +1,272 @@
+
+r19_tangyi1.png
+size: 570,570
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_dianzi
+  rotate: true
+  xy: 2, 101
+  size: 219, 175
+  orig: 219, 175
+  offset: 0, 0
+  index: -1
+1_maojin
+  rotate: true
+  xy: 354, 65
+  size: 144, 119
+  orig: 144, 119
+  offset: 0, 0
+  index: -1
+1_yizi
+  rotate: false
+  xy: 2, 357
+  size: 244, 211
+  orig: 246, 213
+  offset: 1, 1
+  index: -1
+2_dianzi
+  rotate: true
+  xy: 179, 103
+  size: 217, 173
+  orig: 219, 175
+  offset: 1, 1
+  index: -1
+2_maojin
+  rotate: true
+  xy: 358, 211
+  size: 144, 120
+  orig: 144, 120
+  offset: 0, 0
+  index: -1
+2_yizi
+  rotate: false
+  xy: 248, 357
+  size: 244, 211
+  orig: 246, 214
+  offset: 1, 1
+  index: -1
+3_guozhi
+  rotate: true
+  xy: 494, 399
+  size: 41, 67
+  orig: 43, 69
+  offset: 1, 1
+  index: -1
+3_huaban1
+  rotate: false
+  xy: 332, 330
+  size: 24, 25
+  orig: 27, 27
+  offset: 1, 1
+  index: -1
+3_huaban2
+  rotate: true
+  xy: 223, 328
+  size: 27, 21
+  orig: 29, 23
+  offset: 1, 1
+  index: -1
+3_huaban3
+  rotate: true
+  xy: 203, 84
+  size: 17, 14
+  orig: 19, 17
+  offset: 1, 1
+  index: -1
+3_lazhu
+  rotate: true
+  xy: 2, 323
+  size: 32, 36
+  orig: 34, 38
+  offset: 1, 1
+  index: -1
+3_lazhudi
+  rotate: false
+  xy: 301, 64
+  size: 47, 37
+  orig: 49, 39
+  offset: 1, 1
+  index: -1
+3_meiguihua
+  rotate: false
+  xy: 480, 274
+  size: 84, 46
+  orig: 87, 49
+  offset: 1, 2
+  index: -1
+3_zhuozi
+  rotate: false
+  xy: 103, 10
+  size: 98, 89
+  orig: 100, 91
+  offset: 1, 1
+  index: -1
+huo0001
+  rotate: true
+  xy: 475, 57
+  size: 43, 78
+  orig: 50, 80
+  offset: 4, 2
+  index: -1
+huo0002
+  rotate: true
+  xy: 494, 485
+  size: 44, 72
+  orig: 50, 80
+  offset: 4, 2
+  index: -1
+huo0003
+  rotate: true
+  xy: 378, 13
+  size: 42, 78
+  orig: 50, 80
+  offset: 5, 2
+  index: -1
+huo0004
+  rotate: true
+  xy: 458, 3
+  size: 39, 77
+  orig: 50, 80
+  offset: 7, 2
+  index: -1
+huo0005
+  rotate: true
+  xy: 494, 531
+  size: 37, 74
+  orig: 50, 80
+  offset: 7, 2
+  index: -1
+huo0006
+  rotate: true
+  xy: 301, 11
+  size: 44, 75
+  orig: 50, 80
+  offset: 4, 2
+  index: -1
+tge_zyinf1
+  rotate: true
+  xy: 537, 36
+  size: 19, 21
+  orig: 22, 23
+  offset: 1, 1
+  index: -1
+tge_zyinf2
+  rotate: true
+  xy: 537, 15
+  size: 19, 21
+  orig: 22, 23
+  offset: 1, 1
+  index: -1
+tge_zyinf3
+  rotate: false
+  xy: 458, 44
+  size: 15, 19
+  orig: 17, 22
+  offset: 1, 1
+  index: -1
+tinggee_zbiaoqing
+  rotate: true
+  xy: 40, 325
+  size: 30, 41
+  orig: 32, 43
+  offset: 1, 1
+  index: -1
+tinggee_zerjishang
+  rotate: true
+  xy: 494, 442
+  size: 41, 68
+  orig: 41, 68
+  offset: 0, 0
+  index: -1
+tinggee_zerjixia
+  rotate: true
+  xy: 203, 4
+  size: 59, 54
+  orig: 59, 54
+  offset: 0, 0
+  index: -1
+tinggee_zshenti
+  rotate: false
+  xy: 2, 9
+  size: 99, 90
+  orig: 99, 90
+  offset: 0, 0
+  index: -1
+tinggee_ztou
+  rotate: true
+  xy: 494, 322
+  size: 75, 63
+  orig: 77, 65
+  offset: 1, 1
+  index: -1
+tinggee_zxian1
+  rotate: true
+  xy: 246, 329
+  size: 26, 46
+  orig: 26, 46
+  offset: 0, 0
+  index: -1
+tinggee_zxian2
+  rotate: false
+  xy: 144, 327
+  size: 51, 28
+  orig: 51, 28
+  offset: 0, 0
+  index: -1
+tinggee_zxian3
+  rotate: true
+  xy: 114, 326
+  size: 29, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+tinggee_zxian4
+  rotate: false
+  xy: 555, 84
+  size: 13, 16
+  orig: 13, 17
+  offset: 0, 1
+  index: -1
+tinggee_zyoujiao
+  rotate: false
+  xy: 294, 329
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+tinggee_zyoushou
+  rotate: false
+  xy: 197, 327
+  size: 24, 28
+  orig: 26, 30
+  offset: 1, 1
+  index: -1
+tinggee_zzuojiao
+  rotate: false
+  xy: 313, 329
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+tinggee_zzuoshou
+  rotate: false
+  xy: 83, 325
+  size: 29, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 259, 11
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: true
+  xy: 480, 102
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

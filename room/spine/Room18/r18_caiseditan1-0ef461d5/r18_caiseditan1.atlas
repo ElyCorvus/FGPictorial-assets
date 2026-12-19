@@ -1,0 +1,20 @@
+
+r18_caiseditan1.png
+size: 913,511
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_ditan1
+  rotate: false
+  xy: 2, 2
+  size: 867, 507
+  orig: 868, 508
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 871, 457
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

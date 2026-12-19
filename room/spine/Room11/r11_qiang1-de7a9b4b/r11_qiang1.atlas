@@ -1,0 +1,216 @@
+
+r11_qiang1.png
+size: 2147,1939
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diaodeng1
+  rotate: false
+  xy: 1247, 1234
+  size: 67, 70
+  orig: 69, 72
+  offset: 1, 1
+  index: -1
+diaodeng2
+  rotate: false
+  xy: 1924, 62
+  size: 67, 70
+  orig: 69, 72
+  offset: 1, 1
+  index: -1
+diaodengguang
+  rotate: false
+  xy: 1204, 120
+  size: 66, 66
+  orig: 78, 78
+  offset: 6, 6
+  index: -1
+guidao
+  rotate: false
+  xy: 2, 58
+  size: 1200, 479
+  orig: 1202, 481
+  offset: 1, 1
+  index: -1
+jitapai
+  rotate: false
+  xy: 1924, 255
+  size: 148, 264
+  orig: 150, 266
+  offset: 1, 1
+  index: -1
+qiang
+  rotate: false
+  xy: 2, 1125
+  size: 1243, 812
+  orig: 1245, 814
+  offset: 1, 1
+  index: -1
+qiangbei
+  rotate: false
+  xy: 2, 539
+  size: 1345, 584
+  orig: 1347, 586
+  offset: 1, 1
+  index: -1
+qiangtou
+  rotate: true
+  xy: 1349, 48
+  size: 1256, 573
+  orig: 1258, 575
+  offset: 1, 1
+  index: -1
+sakesi
+  rotate: false
+  xy: 1247, 1306
+  size: 869, 631
+  orig: 871, 633
+  offset: 1, 1
+  index: -1
+sakesizuo
+  rotate: true
+  xy: 1924, 830
+  size: 474, 216
+  orig: 476, 218
+  offset: 1, 1
+  index: -1
+shedeng1
+  rotate: false
+  xy: 1204, 303
+  size: 110, 113
+  orig: 112, 115
+  offset: 1, 1
+  index: -1
+shedeng1liang
+  rotate: false
+  xy: 1307, 1173
+  size: 40, 59
+  orig: 42, 61
+  offset: 1, 1
+  index: -1
+shedeng1mie
+  rotate: true
+  xy: 128, 16
+  size: 40, 59
+  orig: 42, 61
+  offset: 1, 1
+  index: -1
+shedeng2liang
+  rotate: false
+  xy: 2074, 397
+  size: 48, 61
+  orig: 51, 63
+  offset: 2, 1
+  index: -1
+shedeng2mie
+  rotate: true
+  xy: 2, 7
+  size: 49, 61
+  orig: 51, 63
+  offset: 1, 1
+  index: -1
+shedeng3
+  rotate: false
+  xy: 1204, 418
+  size: 108, 119
+  orig: 110, 121
+  offset: 1, 1
+  index: -1
+shedeng3liang
+  rotate: true
+  xy: 1924, 2
+  size: 58, 59
+  orig: 60, 61
+  offset: 1, 1
+  index: -1
+shedeng3mie
+  rotate: false
+  xy: 1247, 1173
+  size: 58, 59
+  orig: 60, 61
+  offset: 1, 1
+  index: -1
+shedeng4
+  rotate: false
+  xy: 1204, 188
+  size: 110, 113
+  orig: 112, 115
+  offset: 1, 1
+  index: -1
+shedeng4liang
+  rotate: false
+  xy: 1272, 127
+  size: 41, 59
+  orig: 43, 61
+  offset: 1, 1
+  index: -1
+shedeng4mie
+  rotate: true
+  xy: 1247, 1130
+  size: 41, 59
+  orig: 43, 61
+  offset: 1, 1
+  index: -1
+shedeng5liang
+  rotate: true
+  xy: 65, 8
+  size: 48, 61
+  orig: 51, 63
+  offset: 1, 1
+  index: -1
+shedeng5mie
+  rotate: false
+  xy: 2074, 334
+  size: 48, 61
+  orig: 51, 63
+  offset: 1, 1
+  index: -1
+shedeng6
+  rotate: false
+  xy: 1924, 134
+  size: 108, 119
+  orig: 110, 121
+  offset: 1, 1
+  index: -1
+shedeng6liang
+  rotate: false
+  xy: 1204, 59
+  size: 58, 59
+  orig: 60, 61
+  offset: 1, 1
+  index: -1
+shedeng6mie
+  rotate: false
+  xy: 2074, 460
+  size: 58, 59
+  orig: 60, 61
+  offset: 1, 1
+  index: -1
+sheguang
+  rotate: false
+  xy: 1924, 521
+  size: 203, 307
+  orig: 216, 337
+  offset: 6, 1
+  index: -1
+shengdeng2
+  rotate: false
+  xy: 2034, 142
+  size: 111, 111
+  orig: 113, 113
+  offset: 1, 1
+  index: -1
+shengdeng5
+  rotate: false
+  xy: 2034, 29
+  size: 111, 111
+  orig: 113, 113
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 2074, 280
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

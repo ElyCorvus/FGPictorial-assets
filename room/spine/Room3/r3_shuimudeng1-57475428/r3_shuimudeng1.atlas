@@ -1,0 +1,55 @@
+
+r3_shuimudeng1.png
+size: 538,118
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chushou1
+  rotate: true
+  xy: 404, 64
+  size: 52, 132
+  orig: 52, 132
+  offset: 0, 0
+  index: -1
+chushou2
+  rotate: true
+  xy: 404, 12
+  size: 50, 128
+  orig: 50, 128
+  offset: 0, 0
+  index: -1
+chushou3
+  rotate: true
+  xy: 220, 4
+  size: 42, 108
+  orig: 42, 108
+  offset: 0, 0
+  index: -1
+dizuo
+  rotate: true
+  xy: 220, 48
+  size: 68, 182
+  orig: 70, 184
+  offset: 1, 1
+  index: -1
+shuimu
+  rotate: true
+  xy: 124, 28
+  size: 88, 94
+  orig: 90, 96
+  offset: 1, 1
+  index: -1
+shuimuguang
+  rotate: true
+  xy: 2, 2
+  size: 114, 120
+  orig: 120, 120
+  offset: 1, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 330, 6
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

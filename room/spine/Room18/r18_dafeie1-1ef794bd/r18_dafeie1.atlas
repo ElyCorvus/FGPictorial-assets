@@ -1,0 +1,146 @@
+
+r18_dafeie1.png
+size: 538,538
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_bijia
+  rotate: true
+  xy: 266, 22
+  size: 13, 44
+  orig: 15, 47
+  offset: 1, 1
+  index: -1
+1_bizi
+  rotate: true
+  xy: 334, 100
+  size: 60, 76
+  orig: 62, 78
+  offset: 1, 1
+  index: -1
+1_bizi2
+  rotate: false
+  xy: 332, 37
+  size: 73, 61
+  orig: 76, 64
+  offset: 1, 1
+  index: -1
+1_body
+  rotate: false
+  xy: 2, 198
+  size: 279, 338
+  orig: 279, 338
+  offset: 0, 0
+  index: -1
+1_shenzi
+  rotate: false
+  xy: 415, 145
+  size: 71, 64
+  orig: 71, 64
+  offset: 0, 0
+  index: -1
+1_shoubi
+  rotate: false
+  xy: 266, 113
+  size: 66, 83
+  orig: 68, 85
+  offset: 1, 1
+  index: -1
+1_toufa
+  rotate: false
+  xy: 427, 321
+  size: 100, 112
+  orig: 101, 112
+  offset: 1, 0
+  index: -1
+1_yanjin
+  rotate: true
+  xy: 499, 285
+  size: 34, 14
+  orig: 37, 16
+  offset: 2, 1
+  index: -1
+1_youjiao
+  rotate: false
+  xy: 488, 152
+  size: 48, 57
+  orig: 51, 60
+  offset: 1, 2
+  index: -1
+1_youshou
+  rotate: true
+  xy: 266, 37
+  size: 74, 64
+  orig: 76, 67
+  offset: 1, 1
+  index: -1
+1_zuojiao
+  rotate: true
+  xy: 412, 88
+  size: 55, 65
+  orig: 58, 67
+  offset: 2, 1
+  index: -1
+2_erji
+  rotate: false
+  xy: 2, 10
+  size: 262, 186
+  orig: 264, 189
+  offset: 1, 2
+  index: -1
+2_erjiyou
+  rotate: false
+  xy: 336, 299
+  size: 89, 134
+  orig: 91, 136
+  offset: 1, 1
+  index: -1
+2_mai
+  rotate: true
+  xy: 496, 436
+  size: 46, 32
+  orig: 48, 35
+  offset: 1, 2
+  index: -1
+2_mai2
+  rotate: false
+  xy: 336, 162
+  size: 77, 56
+  orig: 80, 58
+  offset: 2, 1
+  index: -1
+2_shugan
+  rotate: true
+  xy: 283, 210
+  size: 223, 51
+  orig: 227, 54
+  offset: 2, 1
+  index: -1
+2_ton
+  rotate: false
+  xy: 433, 211
+  size: 64, 108
+  orig: 66, 111
+  offset: 1, 2
+  index: -1
+2_ton2
+  rotate: false
+  xy: 336, 220
+  size: 95, 77
+  orig: 98, 79
+  offset: 1, 1
+  index: -1
+2_yanjin
+  rotate: false
+  xy: 283, 435
+  size: 211, 101
+  orig: 213, 103
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 496, 484
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

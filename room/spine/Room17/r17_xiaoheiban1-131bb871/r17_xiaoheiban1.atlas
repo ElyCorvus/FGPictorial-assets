@@ -1,0 +1,27 @@
+
+r17_xiaoheiban1.png
+size: 210,210
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_paizi1
+  rotate: true
+  xy: 2, 2
+  size: 111, 146
+  orig: 111, 147
+  offset: 0, 1
+  index: -1
+1_paizi2
+  rotate: false
+  xy: 56, 115
+  size: 97, 93
+  orig: 98, 94
+  offset: 1, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 168
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

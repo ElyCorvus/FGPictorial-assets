@@ -1,0 +1,181 @@
+
+r18_qiang1_env.png
+size: 1638,1638
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gan1
+  rotate: false
+  xy: 2, 770
+  size: 688, 425
+  orig: 690, 427
+  offset: 1, 1
+  index: -1
+gan2
+  rotate: false
+  xy: 2, 1197
+  size: 709, 439
+  orig: 711, 441
+  offset: 1, 1
+  index: -1
+gangpangdizuo
+  rotate: false
+  xy: 692, 834
+  size: 301, 334
+  orig: 303, 336
+  offset: 1, 1
+  index: -1
+guangpandi
+  rotate: false
+  xy: 1058, 387
+  size: 309, 309
+  orig: 311, 311
+  offset: 1, 1
+  index: -1
+guangpangshang
+  rotate: false
+  xy: 1058, 99
+  size: 286, 286
+  orig: 288, 288
+  offset: 1, 1
+  index: -1
+guangpanzhuan1
+  rotate: true
+  xy: 1346, 117
+  size: 268, 269
+  orig: 270, 271
+  offset: 1, 1
+  index: -1
+guangpanzhuan2
+  rotate: false
+  xy: 1369, 449
+  size: 259, 247
+  orig: 261, 250
+  offset: 1, 1
+  index: -1
+jianzhudi
+  rotate: false
+  xy: 713, 1170
+  size: 693, 466
+  orig: 695, 468
+  offset: 1, 1
+  index: -1
+langan
+  rotate: false
+  xy: 1408, 1466
+  size: 188, 170
+  orig: 190, 180
+  offset: 1, 1
+  index: -1
+pingmu
+  rotate: true
+  xy: 1058, 698
+  size: 470, 490
+  orig: 472, 492
+  offset: 1, 1
+  index: -1
+shangyiqu
+  rotate: true
+  xy: 1506, 1383
+  size: 81, 89
+  orig: 83, 91
+  offset: 1, 1
+  index: -1
+shouyinji
+  rotate: true
+  xy: 557, 169
+  size: 599, 499
+  orig: 601, 501
+  offset: 1, 1
+  index: -1
+taizi
+  rotate: true
+  xy: 2, 99
+  size: 669, 553
+  orig: 671, 555
+  offset: 1, 1
+  index: -1
+xiayiqu
+  rotate: true
+  xy: 1408, 1314
+  size: 81, 89
+  orig: 83, 91
+  offset: 1, 1
+  index: -1
+yinfu1
+  rotate: true
+  xy: 1408, 1253
+  size: 59, 88
+  orig: 61, 90
+  offset: 1, 1
+  index: -1
+yinfu1guang
+  rotate: true
+  xy: 1408, 1397
+  size: 67, 96
+  orig: 72, 100
+  offset: 2, 2
+  index: -1
+yinfu2
+  rotate: true
+  xy: 1408, 1191
+  size: 60, 78
+  orig: 62, 80
+  offset: 1, 1
+  index: -1
+yinfu2guang
+  rotate: true
+  xy: 1498, 1230
+  size: 68, 86
+  orig: 74, 91
+  offset: 3, 3
+  index: -1
+yinfu3
+  rotate: false
+  xy: 1597, 1386
+  size: 33, 70
+  orig: 35, 72
+  offset: 1, 1
+  index: -1
+yinfu3guang
+  rotate: false
+  xy: 1590, 1221
+  size: 43, 79
+  orig: 47, 84
+  offset: 2, 2
+  index: -1
+yinlang
+  rotate: false
+  xy: 1597, 1302
+  size: 24, 82
+  orig: 24, 82
+  offset: 0, 0
+  index: -1
+zhanting
+  rotate: true
+  xy: 1499, 1300
+  size: 81, 89
+  orig: 83, 91
+  offset: 1, 1
+  index: -1
+zhizhens
+  rotate: false
+  xy: 1598, 1492
+  size: 38, 144
+  orig: 40, 146
+  offset: 1, 1
+  index: -1
+zhizhenx
+  rotate: false
+  xy: 1598, 1458
+  size: 37, 32
+  orig: 39, 34
+  offset: 1, 1
+  index: -1
+zhizhenz
+  rotate: false
+  xy: 1488, 1181
+  size: 53, 47
+  orig: 55, 49
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,48 @@
+
+r7_pingfeng1.png
+size: 293,293
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lianjie1
+  rotate: false
+  xy: 258, 192
+  size: 12, 99
+  orig: 14, 101
+  offset: 1, 1
+  index: -1
+lianjie2
+  rotate: false
+  xy: 258, 192
+  size: 12, 99
+  orig: 14, 101
+  offset: 1, 1
+  index: -1
+men1
+  rotate: false
+  xy: 130, 113
+  size: 126, 178
+  orig: 128, 180
+  offset: 1, 1
+  index: -1
+men2
+  rotate: true
+  xy: 2, 51
+  size: 59, 247
+  orig: 61, 249
+  offset: 1, 1
+  index: -1
+men3
+  rotate: false
+  xy: 2, 112
+  size: 126, 179
+  orig: 128, 181
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 251, 59
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

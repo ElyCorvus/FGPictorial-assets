@@ -1,0 +1,293 @@
+
+r5_qiantaizhuo1.png
+size: 396,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huapen
+  rotate: false
+  xy: 76, 20
+  size: 44, 46
+  orig: 46, 48
+  offset: 1, 1
+  index: -1
+rili
+  rotate: true
+  xy: 122, 52
+  size: 64, 63
+  orig: 66, 65
+  offset: 1, 1
+  index: -1
+shugan
+  rotate: true
+  xy: 279, 39
+  size: 81, 57
+  orig: 83, 59
+  offset: 1, 1
+  index: -1
+suanpan
+  rotate: true
+  xy: 325, 329
+  size: 65, 62
+  orig: 69, 66
+  offset: 1, 3
+  index: -1
+suanpan_2a
+  rotate: false
+  xy: 2, 5
+  size: 72, 47
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+suanpan_2b
+  rotate: true
+  xy: 312, 152
+  size: 72, 57
+  orig: 72, 59
+  offset: 0, 2
+  index: -1
+suanpan_2zhu1
+  rotate: true
+  xy: 187, 46
+  size: 11, 9
+  orig: 13, 11
+  offset: 1, 1
+  index: -1
+suanpan_2zhu2
+  rotate: false
+  xy: 187, 59
+  size: 10, 10
+  orig: 11, 12
+  offset: 1, 1
+  index: -1
+suanpan_2zhu3
+  rotate: true
+  xy: 187, 71
+  size: 11, 10
+  orig: 12, 11
+  offset: 1, 1
+  index: -1
+waimai_zbaobao
+  rotate: true
+  xy: 312, 226
+  size: 66, 62
+  orig: 68, 64
+  offset: 1, 1
+  index: -1
+waimai_zbaodai
+  rotate: false
+  xy: 2, 160
+  size: 118, 52
+  orig: 118, 54
+  offset: 0, 0
+  index: -1
+waimai_zbiaoqing
+  rotate: false
+  xy: 244, 18
+  size: 30, 37
+  orig: 32, 39
+  offset: 1, 1
+  index: -1
+waimai_zbolizhao
+  rotate: true
+  xy: 76, 68
+  size: 90, 44
+  orig: 92, 46
+  offset: 1, 1
+  index: -1
+waimai_zdanzi
+  rotate: true
+  xy: 202, 159
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+waimai_zlasuo
+  rotate: true
+  xy: 187, 102
+  size: 14, 13
+  orig: 16, 15
+  offset: 1, 1
+  index: -1
+waimai_zshenti
+  rotate: true
+  xy: 122, 118
+  size: 94, 78
+  orig: 96, 80
+  offset: 1, 1
+  index: -1
+waimai_ztou
+  rotate: false
+  xy: 202, 57
+  size: 75, 63
+  orig: 77, 65
+  offset: 1, 1
+  index: -1
+waimai_ztoukui
+  rotate: true
+  xy: 227, 294
+  size: 100, 96
+  orig: 102, 98
+  offset: 1, 1
+  index: -1
+waimai_ztoukuikou
+  rotate: true
+  xy: 176, 24
+  size: 20, 19
+  orig: 22, 21
+  offset: 1, 1
+  index: -1
+waimai_zwanou
+  rotate: false
+  xy: 198, 15
+  size: 44, 40
+  orig: 46, 42
+  offset: 1, 1
+  index: -1
+waimai_zyifu
+  rotate: true
+  xy: 2, 54
+  size: 104, 72
+  orig: 104, 72
+  offset: 0, 0
+  index: -1
+waimai_zyoujiao
+  rotate: true
+  xy: 353, 309
+  size: 18, 27
+  orig: 20, 29
+  offset: 1, 1
+  index: -1
+waimai_zyoushou
+  rotate: true
+  xy: 276, 7
+  size: 30, 36
+  orig: 32, 38
+  offset: 1, 1
+  index: -1
+waimai_zzhidai
+  rotate: true
+  xy: 338, 90
+  size: 40, 38
+  orig: 42, 40
+  offset: 1, 1
+  index: -1
+waimai_zzuojiao
+  rotate: true
+  xy: 312, 132
+  size: 18, 26
+  orig: 20, 28
+  offset: 1, 1
+  index: -1
+waimai_zzuoshou2
+  rotate: true
+  xy: 314, 10
+  size: 27, 31
+  orig: 29, 33
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 122, 10
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+ye1
+  rotate: false
+  xy: 176, 5
+  size: 17, 17
+  orig: 19, 19
+  offset: 1, 1
+  index: -1
+ye3
+  rotate: false
+  xy: 176, 5
+  size: 17, 17
+  orig: 19, 19
+  offset: 1, 1
+  index: -1
+ye4
+  rotate: false
+  xy: 176, 5
+  size: 17, 17
+  orig: 19, 19
+  offset: 1, 1
+  index: -1
+ye2
+  rotate: false
+  xy: 340, 133
+  size: 17, 17
+  orig: 19, 19
+  offset: 1, 1
+  index: -1
+ye5
+  rotate: false
+  xy: 325, 302
+  size: 26, 25
+  orig: 28, 27
+  offset: 1, 1
+  index: -1
+ye6
+  rotate: false
+  xy: 202, 189
+  size: 23, 23
+  orig: 25, 25
+  offset: 1, 1
+  index: -1
+yingzi
+  rotate: true
+  xy: 227, 122
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1
+zhuishang1
+  rotate: true
+  xy: 76, 2
+  size: 16, 26
+  orig: 18, 28
+  offset: 1, 1
+  index: -1
+zhuishang3
+  rotate: true
+  xy: 76, 2
+  size: 16, 26
+  orig: 18, 28
+  offset: 1, 1
+  index: -1
+zhuishang2
+  rotate: false
+  xy: 202, 130
+  size: 19, 27
+  orig: 21, 29
+  offset: 1, 1
+  index: -1
+zhuixia1
+  rotate: false
+  xy: 187, 84
+  size: 12, 16
+  orig: 14, 18
+  offset: 1, 1
+  index: -1
+zhuixia2
+  rotate: false
+  xy: 187, 84
+  size: 12, 16
+  orig: 14, 18
+  offset: 1, 1
+  index: -1
+zhuixia3
+  rotate: false
+  xy: 187, 84
+  size: 12, 16
+  orig: 14, 18
+  offset: 1, 1
+  index: -1
+zhuozi
+  rotate: false
+  xy: 2, 214
+  size: 223, 180
+  orig: 225, 182
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,20 @@
+
+r19_diban1.png
+size: 1050,596
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room19_floor_00
+  rotate: false
+  xy: 2, 2
+  size: 1004, 592
+  orig: 1004, 593
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1008, 542
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

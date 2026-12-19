@@ -1,0 +1,76 @@
+
+r12_qiangbizhuangshi1_2.png
+size: 157,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_muzs1
+  rotate: false
+  xy: 2, 137
+  size: 119, 131
+  orig: 119, 131
+  offset: 0, 0
+  index: -1
+1_muzs2
+  rotate: false
+  xy: 2, 58
+  size: 108, 77
+  orig: 108, 77
+  offset: 0, 0
+  index: -1
+2_lvye1
+  rotate: false
+  xy: 112, 46
+  size: 35, 37
+  orig: 35, 37
+  offset: 0, 0
+  index: -1
+2_lvye2
+  rotate: false
+  xy: 102, 7
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+2_lvye3
+  rotate: true
+  xy: 123, 182
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+2_lvye4
+  rotate: true
+  xy: 123, 135
+  size: 45, 31
+  orig: 45, 31
+  offset: 0, 0
+  index: -1
+2_lvye5
+  rotate: true
+  xy: 112, 85
+  size: 48, 35
+  orig: 48, 35
+  offset: 0, 0
+  index: -1
+2_lvye6
+  rotate: false
+  xy: 123, 224
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+2_pen1
+  rotate: false
+  xy: 2, 2
+  size: 56, 54
+  orig: 56, 56
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 60, 4
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

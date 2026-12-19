@@ -1,0 +1,48 @@
+
+r12_heiban1.png
+size: 318,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_heiban
+  rotate: true
+  xy: 2, 84
+  size: 190, 237
+  orig: 190, 238
+  offset: 0, 1
+  index: -1
+2_wz1
+  rotate: true
+  xy: 137, 6
+  size: 76, 56
+  orig: 76, 60
+  offset: 0, 4
+  index: -1
+2_wz2
+  rotate: true
+  xy: 241, 148
+  size: 126, 75
+  orig: 126, 75
+  offset: 0, 0
+  index: -1
+2_wz3
+  rotate: true
+  xy: 241, 15
+  size: 131, 72
+  orig: 131, 72
+  offset: 0, 0
+  index: -1
+2_wz4
+  rotate: false
+  xy: 2, 2
+  size: 133, 80
+  orig: 133, 80
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 195, 30
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

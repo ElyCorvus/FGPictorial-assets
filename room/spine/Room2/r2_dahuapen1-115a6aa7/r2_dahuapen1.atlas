@@ -1,0 +1,76 @@
+
+r2_dahuapen1.png
+size: 275,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huapenshang
+  rotate: false
+  xy: 138, 115
+  size: 77, 61
+  orig: 79, 63
+  offset: 1, 1
+  index: -1
+huapenxia
+  rotate: true
+  xy: 218, 46
+  size: 76, 45
+  orig: 78, 48
+  offset: 1, 2
+  index: -1
+kele1
+  rotate: false
+  xy: 176, 31
+  size: 40, 82
+  orig: 42, 84
+  offset: 1, 1
+  index: -1
+kele2
+  rotate: false
+  xy: 176, 31
+  size: 40, 82
+  orig: 42, 84
+  offset: 1, 1
+  index: -1
+kele3
+  rotate: false
+  xy: 176, 31
+  size: 40, 82
+  orig: 42, 84
+  offset: 1, 1
+  index: -1
+kele4
+  rotate: false
+  xy: 119, 35
+  size: 55, 78
+  orig: 57, 80
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 217, 124
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yinliangxiangshang1
+  rotate: false
+  xy: 138, 178
+  size: 125, 95
+  orig: 127, 98
+  offset: 1, 1
+  index: -1
+yinliaoxiangxia1
+  rotate: false
+  xy: 2, 2
+  size: 115, 112
+  orig: 118, 114
+  offset: 2, 1
+  index: -1
+zhiwu
+  rotate: false
+  xy: 2, 116
+  size: 134, 157
+  orig: 136, 160
+  offset: 1, 2
+  index: -1

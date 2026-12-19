@@ -1,0 +1,90 @@
+
+r2_qianghua1.png
+size: 374,374
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuan1
+  rotate: false
+  xy: 93, 65
+  size: 119, 121
+  orig: 122, 124
+  offset: 1, 1
+  index: -1
+chuan2
+  rotate: false
+  xy: 2, 11
+  size: 89, 175
+  orig: 92, 177
+  offset: 1, 1
+  index: -1
+chuan3
+  rotate: false
+  xy: 232, 189
+  size: 73, 183
+  orig: 75, 185
+  offset: 1, 1
+  index: -1
+chuanbj
+  rotate: false
+  xy: 2, 188
+  size: 228, 184
+  orig: 269, 186
+  offset: 1, 1
+  index: -1
+hua1
+  rotate: true
+  xy: 93, 3
+  size: 60, 101
+  orig: 62, 103
+  offset: 1, 1
+  index: -1
+hua2
+  rotate: false
+  xy: 307, 175
+  size: 55, 91
+  orig: 57, 93
+  offset: 1, 1
+  index: -1
+hua3
+  rotate: false
+  xy: 342, 123
+  size: 30, 50
+  orig: 32, 52
+  offset: 1, 1
+  index: -1
+hua4
+  rotate: true
+  xy: 288, 47
+  size: 39, 63
+  orig: 41, 65
+  offset: 1, 1
+  index: -1
+hua5
+  rotate: false
+  xy: 288, 88
+  size: 52, 85
+  orig: 54, 87
+  offset: 1, 1
+  index: -1
+hua6
+  rotate: false
+  xy: 307, 268
+  size: 61, 104
+  orig: 63, 106
+  offset: 1, 1
+  index: -1
+hua7
+  rotate: false
+  xy: 214, 49
+  size: 72, 137
+  orig: 79, 139
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 196, 7
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

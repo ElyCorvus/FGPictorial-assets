@@ -1,0 +1,20 @@
+
+r9_ditan1.png
+size: 515,515
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+r9_ditan1
+  rotate: false
+  xy: 2, 222
+  size: 469, 291
+  orig: 469, 291
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 473, 461
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

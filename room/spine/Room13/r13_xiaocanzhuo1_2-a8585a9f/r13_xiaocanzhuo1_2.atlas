@@ -1,0 +1,272 @@
+
+r13_xiaocanzhuo1_2.png
+size: 429,429
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_bandeng
+  rotate: true
+  xy: 88, 78
+  size: 106, 76
+  orig: 108, 78
+  offset: 1, 1
+  index: -1
+1_tui1
+  rotate: true
+  xy: 2, 6
+  size: 21, 46
+  orig: 23, 48
+  offset: 1, 1
+  index: -1
+1_tui2
+  rotate: true
+  xy: 2, 6
+  size: 21, 46
+  orig: 23, 48
+  offset: 1, 1
+  index: -1
+1_yizibei
+  rotate: false
+  xy: 2, 29
+  size: 84, 155
+  orig: 86, 158
+  offset: 1, 1
+  index: -1
+1_zhuodizuo
+  rotate: true
+  xy: 366, 354
+  size: 73, 51
+  orig: 75, 55
+  offset: 1, 2
+  index: -1
+1_zhuogun
+  rotate: false
+  xy: 234, 34
+  size: 30, 50
+  orig: 32, 52
+  offset: 1, 1
+  index: -1
+1_zhuomian
+  rotate: false
+  xy: 2, 303
+  size: 190, 124
+  orig: 192, 126
+  offset: 1, 1
+  index: -1
+1_zuodian
+  rotate: false
+  xy: 194, 269
+  size: 102, 73
+  orig: 104, 75
+  offset: 1, 1
+  index: -1
+2_dangao1
+  rotate: false
+  xy: 308, 62
+  size: 38, 32
+  orig: 40, 36
+  offset: 1, 2
+  index: -1
+2_dangao2
+  rotate: false
+  xy: 348, 62
+  size: 38, 32
+  orig: 40, 36
+  offset: 1, 2
+  index: -1
+2_gaodian1
+  rotate: true
+  xy: 266, 46
+  size: 43, 39
+  orig: 45, 41
+  offset: 1, 1
+  index: -1
+2_gaodian2
+  rotate: false
+  xy: 307, 28
+  size: 34, 32
+  orig: 38, 36
+  offset: 2, 2
+  index: -1
+2_gaodian3
+  rotate: false
+  xy: 270, 3
+  size: 34, 41
+  orig: 38, 45
+  offset: 2, 2
+  index: -1
+2_huaban1
+  rotate: false
+  xy: 397, 44
+  size: 19, 17
+  orig: 21, 19
+  offset: 1, 1
+  index: -1
+2_huaban2
+  rotate: false
+  xy: 397, 44
+  size: 19, 17
+  orig: 21, 19
+  offset: 1, 1
+  index: -1
+2_lanzi
+  rotate: true
+  xy: 298, 252
+  size: 90, 72
+  orig: 92, 74
+  offset: 1, 1
+  index: -1
+2_lanzishang
+  rotate: false
+  xy: 239, 91
+  size: 67, 89
+  orig: 70, 92
+  offset: 2, 1
+  index: -1
+2_lanzixia
+  rotate: false
+  xy: 379, 103
+  size: 35, 51
+  orig: 37, 54
+  offset: 1, 2
+  index: -1
+2_lvye
+  rotate: false
+  xy: 308, 96
+  size: 69, 84
+  orig: 73, 86
+  offset: 2, 1
+  index: -1
+2_panzi1
+  rotate: false
+  xy: 374, 250
+  size: 53, 38
+  orig: 57, 40
+  offset: 2, 1
+  index: -1
+2_panzi2
+  rotate: false
+  xy: 374, 210
+  size: 53, 38
+  orig: 57, 40
+  offset: 2, 1
+  index: -1
+2_shaozi1
+  rotate: false
+  xy: 332, 11
+  size: 29, 15
+  orig: 31, 17
+  offset: 1, 1
+  index: -1
+2_shaozi2
+  rotate: false
+  xy: 306, 2
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+2_xiaoye
+  rotate: false
+  xy: 275, 254
+  size: 21, 13
+  orig: 23, 15
+  offset: 1, 1
+  index: -1
+2_zhuobu
+  rotate: false
+  xy: 2, 186
+  size: 176, 115
+  orig: 176, 115
+  offset: 0, 0
+  index: -1
+lvshie_bbao
+  rotate: false
+  xy: 388, 63
+  size: 38, 38
+  orig: 40, 40
+  offset: 1, 1
+  index: -1
+lvshie_bchenshan
+  rotate: false
+  xy: 275, 182
+  size: 97, 68
+  orig: 99, 72
+  offset: 1, 1
+  index: -1
+lvshie_blvhai
+  rotate: true
+  xy: 372, 290
+  size: 62, 45
+  orig: 63, 45
+  offset: 0, 0
+  index: -1
+lvshie_bshenti
+  rotate: false
+  xy: 180, 188
+  size: 93, 79
+  orig: 95, 81
+  offset: 1, 1
+  index: -1
+lvshie_bshouji
+  rotate: true
+  xy: 375, 38
+  size: 22, 20
+  orig: 24, 22
+  offset: 1, 1
+  index: -1
+lvshie_btou
+  rotate: true
+  xy: 166, 2
+  size: 82, 66
+  orig: 84, 68
+  offset: 1, 1
+  index: -1
+lvshie_btoufa
+  rotate: true
+  xy: 88, 2
+  size: 74, 69
+  orig: 76, 71
+  offset: 1, 1
+  index: -1
+lvshie_byifu
+  rotate: true
+  xy: 166, 86
+  size: 98, 71
+  orig: 100, 73
+  offset: 1, 1
+  index: -1
+lvshie_byoushou
+  rotate: true
+  xy: 234, 2
+  size: 30, 34
+  orig: 32, 36
+  offset: 1, 1
+  index: -1
+lvshie_bzuojiao
+  rotate: false
+  xy: 50, 2
+  size: 18, 25
+  orig: 20, 27
+  offset: 1, 1
+  index: -1
+lvshie_bzuoshou
+  rotate: false
+  xy: 343, 28
+  size: 30, 32
+  orig: 32, 34
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 379, 156
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: false
+  xy: 194, 344
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

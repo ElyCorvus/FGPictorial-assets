@@ -1,0 +1,174 @@
+
+r12_dangaogui1.png
+size: 309,530
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_guiz1
+  rotate: false
+  xy: 92, 249
+  size: 65, 104
+  orig: 65, 104
+  offset: 0, 0
+  index: -1
+1_guiz2
+  rotate: true
+  xy: 2, 207
+  size: 146, 88
+  orig: 146, 88
+  offset: 0, 0
+  index: -1
+1_guiz4
+  rotate: true
+  xy: 189, 360
+  size: 168, 108
+  orig: 168, 108
+  offset: 0, 0
+  index: -1
+1_guiz5
+  rotate: false
+  xy: 2, 355
+  size: 185, 173
+  orig: 185, 173
+  offset: 0, 0
+  index: -1
+1_guiz6
+  rotate: true
+  xy: 2, 3
+  size: 185, 146
+  orig: 185, 146
+  offset: 0, 0
+  index: -1
+1_guizi4
+  rotate: true
+  xy: 189, 190
+  size: 168, 108
+  orig: 168, 108
+  offset: 0, 0
+  index: -1
+2_gangao1
+  rotate: false
+  xy: 136, 206
+  size: 45, 41
+  orig: 45, 41
+  offset: 0, 0
+  index: -1
+2_gangao12
+  rotate: false
+  xy: 159, 290
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+2_gangao13
+  rotate: false
+  xy: 159, 290
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+2_gangao14
+  rotate: false
+  xy: 159, 290
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+2_gangao15
+  rotate: false
+  xy: 159, 290
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+2_gangao2
+  rotate: true
+  xy: 150, 2
+  size: 52, 44
+  orig: 52, 44
+  offset: 0, 0
+  index: -1
+2_gangao3
+  rotate: true
+  xy: 92, 199
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+2_gangao4
+  rotate: false
+  xy: 159, 322
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+2_gangao5
+  rotate: false
+  xy: 159, 322
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+2_gangao6
+  rotate: false
+  xy: 159, 322
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+2_gangao7
+  rotate: false
+  xy: 159, 322
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+2_gangao8
+  rotate: true
+  xy: 159, 262
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+2_gangao10
+  rotate: true
+  xy: 159, 262
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+2_gangao11
+  rotate: true
+  xy: 159, 262
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+2_gangao9
+  rotate: true
+  xy: 159, 262
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+2_guiz3
+  rotate: true
+  xy: 150, 56
+  size: 132, 138
+  orig: 132, 138
+  offset: 0, 0
+  index: -1
+2_shoukuanma1
+  rotate: true
+  xy: 196, 16
+  size: 38, 57
+  orig: 39, 58
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 255, 14
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

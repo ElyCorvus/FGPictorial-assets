@@ -1,0 +1,27 @@
+
+r14_muditan1.png
+size: 806,806
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diban
+  rotate: false
+  xy: 2, 353
+  size: 774, 451
+  orig: 777, 453
+  offset: 1, 1
+  index: -1
+tiao
+  rotate: false
+  xy: 2, 2
+  size: 589, 349
+  orig: 598, 351
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 593, 299
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

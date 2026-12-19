@@ -1,0 +1,146 @@
+
+r13_chuanghu1.png
+size: 642,642
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_chuanghu1
+  rotate: false
+  xy: 489, 336
+  size: 61, 304
+  orig: 63, 306
+  offset: 1, 1
+  index: -1
+1_chuanghu2
+  rotate: false
+  xy: 496, 80
+  size: 109, 254
+  orig: 111, 256
+  offset: 1, 1
+  index: -1
+1_chuangkuang
+  rotate: false
+  xy: 2, 224
+  size: 246, 416
+  orig: 250, 420
+  offset: 3, 3
+  index: -1
+1_chuangtai
+  rotate: false
+  xy: 2, 41
+  size: 284, 181
+  orig: 286, 183
+  offset: 1, 1
+  index: -1
+1_fengjing
+  rotate: false
+  xy: 250, 241
+  size: 237, 399
+  orig: 239, 402
+  offset: 1, 2
+  index: -1
+2_hua1
+  rotate: false
+  xy: 2, 10
+  size: 30, 29
+  orig: 32, 31
+  offset: 1, 1
+  index: -1
+2_hua2
+  rotate: false
+  xy: 34, 10
+  size: 30, 29
+  orig: 32, 33
+  offset: 1, 2
+  index: -1
+2_huapen1
+  rotate: false
+  xy: 552, 363
+  size: 62, 58
+  orig: 64, 60
+  offset: 1, 1
+  index: -1
+2_huapen2
+  rotate: false
+  xy: 418, 6
+  size: 52, 49
+  orig: 54, 51
+  offset: 1, 1
+  index: -1
+2_lianzi1
+  rotate: false
+  xy: 288, 98
+  size: 206, 141
+  orig: 208, 143
+  offset: 1, 1
+  index: -1
+2_lianzi2
+  rotate: false
+  xy: 288, 98
+  size: 206, 141
+  orig: 208, 143
+  offset: 1, 1
+  index: -1
+2_lianzi3
+  rotate: false
+  xy: 288, 98
+  size: 206, 141
+  orig: 208, 143
+  offset: 1, 1
+  index: -1
+2_lianzi4
+  rotate: false
+  xy: 288, 98
+  size: 206, 141
+  orig: 208, 143
+  offset: 1, 1
+  index: -1
+2_lianzi5
+  rotate: false
+  xy: 288, 98
+  size: 206, 141
+  orig: 208, 143
+  offset: 1, 1
+  index: -1
+2_shengzishang
+  rotate: false
+  xy: 552, 423
+  size: 62, 217
+  orig: 65, 219
+  offset: 2, 1
+  index: -1
+2_shengzixia
+  rotate: true
+  xy: 288, 57
+  size: 39, 185
+  orig: 41, 191
+  offset: 1, 5
+  index: -1
+2_xianrenqiu
+  rotate: true
+  xy: 362, 5
+  size: 50, 54
+  orig: 52, 56
+  offset: 1, 1
+  index: -1
+2_yezi1
+  rotate: false
+  xy: 616, 612
+  size: 24, 28
+  orig: 26, 30
+  offset: 1, 1
+  index: -1
+2_yezi2
+  rotate: false
+  xy: 288, 14
+  size: 72, 41
+  orig: 74, 43
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 475, 38
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

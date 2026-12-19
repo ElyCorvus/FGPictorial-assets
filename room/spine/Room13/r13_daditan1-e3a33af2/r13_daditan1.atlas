@@ -1,0 +1,20 @@
+
+r13_daditan1.png
+size: 725,725
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daditan
+  rotate: false
+  xy: 2, 251
+  size: 679, 472
+  orig: 679, 472
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 683, 671
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

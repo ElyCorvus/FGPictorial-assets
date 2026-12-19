@@ -1,0 +1,34 @@
+
+r17_heiban1.png
+size: 230,230
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_huaban1
+  rotate: false
+  xy: 2, 2
+  size: 124, 226
+  orig: 124, 226
+  offset: 0, 0
+  index: -1
+1_huaban2
+  rotate: false
+  xy: 128, 58
+  size: 92, 170
+  orig: 92, 170
+  offset: 0, 0
+  index: -1
+1_huaban3
+  rotate: true
+  xy: 170, 3
+  size: 53, 34
+  orig: 53, 34
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 128, 4
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

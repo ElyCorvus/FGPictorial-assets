@@ -1,0 +1,125 @@
+
+r16_penzaizu1_1.png
+size: 344,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_lvye1
+  rotate: true
+  xy: 267, 8
+  size: 62, 51
+  orig: 62, 52
+  offset: 0, 1
+  index: -1
+1_lvye2
+  rotate: true
+  xy: 137, 49
+  size: 61, 42
+  orig: 61, 42
+  offset: 0, 0
+  index: -1
+1_lvye3
+  rotate: true
+  xy: 278, 104
+  size: 68, 64
+  orig: 68, 64
+  offset: 0, 0
+  index: -1
+1_lvye4
+  rotate: false
+  xy: 267, 72
+  size: 73, 30
+  orig: 73, 30
+  offset: 0, 0
+  index: -1
+1_lvye5
+  rotate: false
+  xy: 65, 40
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+1_lvye6
+  rotate: false
+  xy: 2, 25
+  size: 61, 147
+  orig: 61, 147
+  offset: 0, 0
+  index: -1
+1_pen1
+  rotate: false
+  xy: 181, 8
+  size: 84, 110
+  orig: 84, 110
+  offset: 0, 0
+  index: -1
+1_zhuo1
+  rotate: false
+  xy: 2, 191
+  size: 233, 151
+  orig: 234, 153
+  offset: 1, 1
+  index: -1
+1_zhuo2
+  rotate: false
+  xy: 65, 6
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+1_zhuo3
+  rotate: false
+  xy: 65, 6
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+1_zhuo4
+  rotate: false
+  xy: 65, 6
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+1_zhuo5
+  rotate: false
+  xy: 65, 6
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+2_hua2
+  rotate: false
+  xy: 237, 174
+  size: 88, 80
+  orig: 90, 82
+  offset: 1, 1
+  index: -1
+2_lvzhi
+  rotate: false
+  xy: 181, 120
+  size: 53, 69
+  orig: 53, 69
+  offset: 0, 0
+  index: -1
+2_ping1
+  rotate: true
+  xy: 65, 112
+  size: 77, 114
+  orig: 77, 114
+  offset: 0, 0
+  index: -1
+2_ping2
+  rotate: true
+  xy: 237, 256
+  size: 86, 90
+  orig: 86, 90
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 236, 120
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

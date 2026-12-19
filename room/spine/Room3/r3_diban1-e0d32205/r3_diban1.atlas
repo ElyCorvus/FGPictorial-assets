@@ -1,0 +1,20 @@
+
+r3_diban1.png
+size: 1207,674
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room3_floor_01
+  rotate: false
+  xy: 2, 2
+  size: 1161, 670
+  orig: 1161, 670
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1165, 620
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

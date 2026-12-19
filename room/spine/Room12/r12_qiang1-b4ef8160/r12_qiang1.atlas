@@ -1,0 +1,118 @@
+
+r12_qiang1.png
+size: 1756,675
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bu1shang
+  rotate: false
+  xy: 1472, 21
+  size: 64, 74
+  orig: 66, 76
+  offset: 1, 1
+  index: -1
+bu1xia
+  rotate: false
+  xy: 1596, 2
+  size: 114, 132
+  orig: 117, 134
+  offset: 1, 1
+  index: -1
+bu2shang
+  rotate: false
+  xy: 1538, 30
+  size: 56, 65
+  orig: 58, 67
+  offset: 1, 1
+  index: -1
+bu2xia
+  rotate: true
+  xy: 1134, 9
+  size: 326, 237
+  orig: 328, 239
+  offset: 1, 1
+  index: -1
+ding
+  rotate: false
+  xy: 583, 337
+  size: 890, 336
+  orig: 892, 338
+  offset: 1, 1
+  index: -1
+gun1
+  rotate: false
+  xy: 1584, 136
+  size: 52, 66
+  orig: 54, 68
+  offset: 1, 1
+  index: -1
+gun2
+  rotate: false
+  xy: 1638, 136
+  size: 52, 66
+  orig: 54, 68
+  offset: 1, 1
+  index: -1
+peng
+  rotate: false
+  xy: 583, 2
+  size: 549, 333
+  orig: 551, 335
+  offset: 1, 1
+  index: -1
+piaodai1
+  rotate: false
+  xy: 1373, 97
+  size: 81, 124
+  orig: 81, 124
+  offset: 0, 0
+  index: -1
+piaodai2
+  rotate: true
+  xy: 1456, 97
+  size: 105, 126
+  orig: 105, 126
+  offset: 0, 0
+  index: -1
+piaodai3
+  rotate: false
+  xy: 1373, 223
+  size: 98, 112
+  orig: 98, 112
+  offset: 0, 0
+  index: -1
+qiang1
+  rotate: true
+  xy: 2, 38
+  size: 635, 579
+  orig: 637, 581
+  offset: 1, 1
+  index: -1
+qiang2
+  rotate: false
+  xy: 1475, 204
+  size: 279, 469
+  orig: 282, 471
+  offset: 2, 0
+  index: -1
+qigan
+  rotate: true
+  xy: 2, 2
+  size: 34, 94
+  orig: 36, 96
+  offset: 1, 1
+  index: -1
+qizi
+  rotate: false
+  xy: 1373, 11
+  size: 97, 84
+  orig: 97, 84
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1692, 150
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

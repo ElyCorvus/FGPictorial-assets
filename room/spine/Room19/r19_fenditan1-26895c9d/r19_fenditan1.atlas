@@ -1,0 +1,20 @@
+
+r19_fenditan1.png
+size: 698,698
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_fenditan
+  rotate: false
+  xy: 2, 305
+  size: 652, 391
+  orig: 652, 391
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 656, 644
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

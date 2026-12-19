@@ -1,0 +1,20 @@
+
+r19_OutButton1.png
+size: 268,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 150
+  size: 183, 116
+  orig: 190, 130
+  offset: 3, 7
+  index: -1
+jiantou
+  rotate: true
+  xy: 187, 181
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

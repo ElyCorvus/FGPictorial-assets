@@ -1,0 +1,104 @@
+
+r14_yingbine1.png
+size: 221,221
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+canpan
+  rotate: true
+  xy: 139, 126
+  size: 93, 54
+  orig: 95, 57
+  offset: 1, 2
+  index: -1
+dou1
+  rotate: false
+  xy: 195, 190
+  size: 14, 13
+  orig: 16, 15
+  offset: 1, 1
+  index: -1
+dou2
+  rotate: false
+  xy: 195, 175
+  size: 14, 13
+  orig: 16, 15
+  offset: 1, 1
+  index: -1
+dou3
+  rotate: false
+  xy: 195, 205
+  size: 17, 14
+  orig: 20, 17
+  offset: 2, 2
+  index: -1
+dou4
+  rotate: false
+  xy: 139, 111
+  size: 16, 13
+  orig: 18, 15
+  offset: 1, 1
+  index: -1
+dou5
+  rotate: false
+  xy: 195, 160
+  size: 14, 13
+  orig: 16, 15
+  offset: 1, 1
+  index: -1
+dou6
+  rotate: false
+  xy: 195, 145
+  size: 14, 13
+  orig: 17, 16
+  offset: 1, 2
+  index: -1
+eshen
+  rotate: false
+  xy: 2, 105
+  size: 135, 114
+  orig: 137, 116
+  offset: 1, 1
+  index: -1
+etou
+  rotate: true
+  xy: 2, 2
+  size: 101, 114
+  orig: 103, 116
+  offset: 1, 1
+  index: -1
+panzi
+  rotate: true
+  xy: 118, 47
+  size: 56, 39
+  orig: 58, 41
+  offset: 1, 1
+  index: -1
+shutiao
+  rotate: false
+  xy: 118, 2
+  size: 31, 43
+  orig: 42, 46
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 159, 72
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+youshou
+  rotate: false
+  xy: 151, 9
+  size: 30, 29
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+zuoshou
+  rotate: true
+  xy: 159, 40
+  size: 30, 31
+  orig: 32, 33
+  offset: 1, 1
+  index: -1

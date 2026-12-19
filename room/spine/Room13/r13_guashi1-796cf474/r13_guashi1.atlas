@@ -1,0 +1,55 @@
+
+r13_guashi1.png
+size: 271,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian1
+  rotate: false
+  xy: 229, 187
+  size: 30, 28
+  orig: 32, 30
+  offset: 1, 1
+  index: -1
+dian2
+  rotate: false
+  xy: 229, 187
+  size: 30, 28
+  orig: 32, 30
+  offset: 1, 1
+  index: -1
+dian3
+  rotate: false
+  xy: 229, 187
+  size: 30, 28
+  orig: 32, 30
+  offset: 1, 1
+  index: -1
+toubu
+  rotate: false
+  xy: 2, 142
+  size: 155, 127
+  orig: 157, 129
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 229, 217
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhui1
+  rotate: true
+  xy: 159, 213
+  size: 56, 68
+  orig: 58, 70
+  offset: 1, 1
+  index: -1
+zhui2
+  rotate: true
+  xy: 159, 155
+  size: 56, 68
+  orig: 58, 70
+  offset: 1, 1
+  index: -1

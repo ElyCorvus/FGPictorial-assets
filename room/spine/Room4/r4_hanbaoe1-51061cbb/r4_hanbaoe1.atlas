@@ -1,0 +1,27 @@
+
+r4_hanbaoe1.png
+size: 425,425
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hanbao
+  rotate: true
+  xy: 235, 242
+  size: 181, 188
+  orig: 183, 190
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 383
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+zhalan
+  rotate: false
+  xy: 56, 250
+  size: 177, 173
+  orig: 180, 175
+  offset: 1, 1
+  index: -1

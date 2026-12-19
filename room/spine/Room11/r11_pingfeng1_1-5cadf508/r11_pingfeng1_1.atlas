@@ -1,0 +1,48 @@
+
+r11_pingfeng1_1.png
+size: 607,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_pingf1
+  rotate: false
+  xy: 565, 18
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+1_pingf2
+  rotate: false
+  xy: 565, 18
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+1_pingf3
+  rotate: true
+  xy: 2, 2
+  size: 104, 179
+  orig: 105, 180
+  offset: 1, 1
+  index: -1
+1_pingf4
+  rotate: true
+  xy: 183, 9
+  size: 97, 184
+  orig: 97, 185
+  offset: 0, 0
+  index: -1
+1_pingf5
+  rotate: true
+  xy: 369, 11
+  size: 95, 194
+  orig: 95, 194
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 565, 54
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

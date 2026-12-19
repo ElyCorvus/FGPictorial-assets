@@ -1,0 +1,48 @@
+
+r11_zhuangshihua1.png
+size: 320,590
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_hua
+  rotate: false
+  xy: 241, 99
+  size: 77, 171
+  orig: 77, 171
+  offset: 0, 0
+  index: -1
+1_xk
+  rotate: true
+  xy: 2, 136
+  size: 134, 237
+  orig: 134, 237
+  offset: 0, 0
+  index: -1
+1_xk1
+  rotate: true
+  xy: 2, 2
+  size: 132, 237
+  orig: 132, 237
+  offset: 0, 0
+  index: -1
+caoguang1
+  rotate: false
+  xy: 2, 272
+  size: 300, 149
+  orig: 300, 149
+  offset: 0, 0
+  index: -1
+qiangnei
+  rotate: true
+  xy: 2, 423
+  size: 165, 293
+  orig: 198, 295
+  offset: 7, 2
+  index: -1
+xingxing
+  rotate: true
+  xy: 241, 57
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

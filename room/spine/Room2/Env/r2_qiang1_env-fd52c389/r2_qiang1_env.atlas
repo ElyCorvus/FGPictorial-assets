@@ -1,0 +1,104 @@
+
+r2_qiang1_env.png
+size: 785,785
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chaundeng1
+  rotate: false
+  xy: 546, 127
+  size: 88, 135
+  orig: 90, 137
+  offset: 1, 1
+  index: -1
+chaundeng2
+  rotate: false
+  xy: 546, 127
+  size: 88, 135
+  orig: 90, 137
+  offset: 1, 1
+  index: -1
+chaundeng3
+  rotate: false
+  xy: 546, 127
+  size: 88, 135
+  orig: 90, 137
+  offset: 1, 1
+  index: -1
+chaundeng4
+  rotate: false
+  xy: 546, 127
+  size: 88, 135
+  orig: 90, 137
+  offset: 1, 1
+  index: -1
+dading
+  rotate: false
+  xy: 2, 264
+  size: 781, 519
+  orig: 783, 521
+  offset: 1, 1
+  index: -1
+liang1
+  rotate: false
+  xy: 546, 27
+  size: 98, 98
+  orig: 116, 116
+  offset: 9, 9
+  index: -1
+liang2
+  rotate: false
+  xy: 546, 27
+  size: 98, 98
+  orig: 116, 116
+  offset: 9, 9
+  index: -1
+liang3
+  rotate: false
+  xy: 546, 27
+  size: 98, 98
+  orig: 116, 116
+  offset: 9, 9
+  index: -1
+liang4
+  rotate: false
+  xy: 546, 27
+  size: 98, 98
+  orig: 116, 116
+  offset: 9, 9
+  index: -1
+mugun
+  rotate: false
+  xy: 636, 158
+  size: 81, 51
+  orig: 84, 53
+  offset: 2, 1
+  index: -1
+xiaoding
+  rotate: false
+  xy: 305, 75
+  size: 239, 187
+  orig: 241, 189
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 646, 104
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yigedeng
+  rotate: true
+  xy: 636, 211
+  size: 51, 83
+  orig: 53, 85
+  offset: 1, 1
+  index: -1
+zhaopai
+  rotate: false
+  xy: 2, 25
+  size: 301, 237
+  orig: 303, 239
+  offset: 1, 1
+  index: -1

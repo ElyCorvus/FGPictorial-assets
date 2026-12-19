@@ -1,0 +1,27 @@
+
+r18_shuiniditan1.png
+size: 664,664
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shuini_1
+  rotate: false
+  xy: 2, 2
+  size: 651, 292
+  orig: 653, 295
+  offset: 1, 2
+  index: -1
+shuini_2
+  rotate: false
+  xy: 2, 296
+  size: 612, 366
+  orig: 615, 368
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 616, 610
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,20 @@
+
+r8_diban1.png
+size: 1226,686
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room8_floor_01
+  rotate: false
+  xy: 2, 2
+  size: 1180, 682
+  orig: 1180, 684
+  offset: 0, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 1184, 632
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

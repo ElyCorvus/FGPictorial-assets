@@ -1,0 +1,48 @@
+
+r9_qiang1.png
+size: 1066,1066
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mozi
+  rotate: false
+  xy: 614, 139
+  size: 450, 249
+  orig: 452, 251
+  offset: 1, 1
+  index: -1
+paomo
+  rotate: false
+  xy: 302, 170
+  size: 137, 205
+  orig: 139, 207
+  offset: 1, 1
+  index: -1
+pinggai
+  rotate: false
+  xy: 2, 198
+  size: 298, 177
+  orig: 300, 179
+  offset: 1, 1
+  index: -1
+qiang1
+  rotate: false
+  xy: 2, 377
+  size: 610, 687
+  orig: 612, 689
+  offset: 1, 1
+  index: -1
+qiang2
+  rotate: false
+  xy: 614, 390
+  size: 450, 674
+  orig: 452, 710
+  offset: 1, 30
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 156
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

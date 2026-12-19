@@ -1,0 +1,20 @@
+
+r8_OutButton1.png
+size: 269,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 145
+  size: 184, 122
+  orig: 189, 122
+  offset: 4, 0
+  index: -1
+jiantou
+  rotate: true
+  xy: 188, 182
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

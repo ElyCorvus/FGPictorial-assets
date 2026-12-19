@@ -1,0 +1,279 @@
+
+r16_chaji1.png
+size: 769,769
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_zhuobu1
+  rotate: false
+  xy: 2, 508
+  size: 390, 259
+  orig: 390, 259
+  offset: 0, 0
+  index: -1
+1_zhuot1
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuot2
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuot3
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuot4
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuot5
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuot6
+  rotate: false
+  xy: 274, 382
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+1_zhuozi1
+  rotate: false
+  xy: 394, 526
+  size: 373, 241
+  orig: 373, 242
+  offset: 0, 1
+  index: -1
+1_zhuozi2
+  rotate: false
+  xy: 394, 283
+  size: 373, 241
+  orig: 373, 242
+  offset: 0, 1
+  index: -1
+2_beizi1
+  rotate: true
+  xy: 219, 388
+  size: 40, 53
+  orig: 42, 53
+  offset: 1, 0
+  index: -1
+2_panzi
+  rotate: true
+  xy: 88, 354
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+2_panzi1
+  rotate: false
+  xy: 308, 445
+  size: 83, 61
+  orig: 83, 61
+  offset: 0, 0
+  index: -1
+2_panzi2
+  rotate: false
+  xy: 308, 341
+  size: 51, 37
+  orig: 51, 37
+  offset: 0, 0
+  index: -1
+2_pen1
+  rotate: false
+  xy: 222, 430
+  size: 84, 76
+  orig: 84, 76
+  offset: 0, 0
+  index: -1
+2_pen2
+  rotate: true
+  xy: 179, 349
+  size: 80, 38
+  orig: 80, 38
+  offset: 0, 0
+  index: -1
+2_shiwu1
+  rotate: false
+  xy: 116, 343
+  size: 36, 33
+  orig: 36, 33
+  offset: 0, 0
+  index: -1
+2_shiwu2
+  rotate: true
+  xy: 47, 347
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+2_shiwu3
+  rotate: false
+  xy: 94, 403
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+2_shiwu4
+  rotate: false
+  xy: 108, 309
+  size: 35, 32
+  orig: 35, 32
+  offset: 0, 0
+  index: -1
+2_shiwu5
+  rotate: false
+  xy: 175, 314
+  size: 36, 33
+  orig: 38, 34
+  offset: 1, 0
+  index: -1
+2_shiwu6
+  rotate: true
+  xy: 273, 343
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+2_shiwu7
+  rotate: false
+  xy: 154, 332
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+2_shiwu8
+  rotate: false
+  xy: 2, 314
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+3_beizi1
+  rotate: false
+  xy: 361, 342
+  size: 29, 36
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+3_beizi2
+  rotate: false
+  xy: 361, 304
+  size: 29, 36
+  orig: 29, 37
+  offset: 0, 1
+  index: -1
+3_beizi3
+  rotate: true
+  xy: 2, 389
+  size: 38, 46
+  orig: 38, 46
+  offset: 0, 0
+  index: -1
+3_panzi1
+  rotate: false
+  xy: 117, 431
+  size: 103, 75
+  orig: 103, 75
+  offset: 0, 0
+  index: -1
+3_panzi2
+  rotate: false
+  xy: 2, 429
+  size: 113, 77
+  orig: 113, 77
+  offset: 0, 0
+  index: -1
+3_shiwu1
+  rotate: true
+  xy: 88, 337
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+3_shiwu2
+  rotate: false
+  xy: 145, 317
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+3_shiwu3
+  rotate: true
+  xy: 41, 313
+  size: 32, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+3_shiwu5
+  rotate: false
+  xy: 2, 350
+  size: 43, 37
+  orig: 44, 37
+  offset: 1, 0
+  index: -1
+3_shiwu6
+  rotate: false
+  xy: 94, 381
+  size: 20, 20
+  orig: 20, 21
+  offset: 0, 1
+  index: -1
+3_shiwu7
+  rotate: false
+  xy: 77, 304
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+3_shiwu8
+  rotate: true
+  xy: 117, 378
+  size: 51, 60
+  orig: 51, 60
+  offset: 0, 0
+  index: -1
+3_shiwu9
+  rotate: true
+  xy: 154, 352
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+3_shuihu1
+  rotate: false
+  xy: 308, 380
+  size: 70, 63
+  orig: 70, 63
+  offset: 0, 0
+  index: -1
+3_shuihu2
+  rotate: false
+  xy: 50, 387
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 219, 346
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

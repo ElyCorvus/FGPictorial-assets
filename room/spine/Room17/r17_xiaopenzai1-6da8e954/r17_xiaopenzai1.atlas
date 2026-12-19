@@ -1,0 +1,83 @@
+
+r17_xiaopenzai1.png
+size: 234,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_lvye1
+  rotate: false
+  xy: 2, 2
+  size: 67, 54
+  orig: 67, 54
+  offset: 0, 0
+  index: -1
+1_lvye10
+  rotate: false
+  xy: 165, 108
+  size: 38, 68
+  orig: 38, 68
+  offset: 0, 0
+  index: -1
+1_lvye2
+  rotate: false
+  xy: 106, 158
+  size: 51, 74
+  orig: 51, 74
+  offset: 0, 0
+  index: -1
+1_lvye3
+  rotate: false
+  xy: 71, 9
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+1_lvye4
+  rotate: false
+  xy: 159, 178
+  size: 61, 54
+  orig: 61, 54
+  offset: 0, 0
+  index: -1
+1_lvye8
+  rotate: false
+  xy: 2, 58
+  size: 71, 63
+  orig: 71, 63
+  offset: 0, 0
+  index: -1
+1_lvye9
+  rotate: false
+  xy: 75, 53
+  size: 47, 68
+  orig: 47, 68
+  offset: 0, 0
+  index: -1
+1_pen1
+  rotate: false
+  xy: 2, 123
+  size: 102, 109
+  orig: 102, 110
+  offset: 0, 0
+  index: -1
+1_shu1
+  rotate: false
+  xy: 124, 70
+  size: 39, 86
+  orig: 40, 86
+  offset: 0, 0
+  index: -1
+1_shu2
+  rotate: true
+  xy: 205, 122
+  size: 54, 20
+  orig: 54, 20
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 165, 54
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

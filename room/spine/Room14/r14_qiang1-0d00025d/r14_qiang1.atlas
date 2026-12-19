@@ -1,0 +1,41 @@
+
+r14_qiang1.png
+size: 981,981
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xingxing
+  rotate: true
+  xy: 488, 672
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+youqiang
+  rotate: false
+  xy: 2, 468
+  size: 484, 511
+  orig: 486, 513
+  offset: 1, 1
+  index: -1
+zhu1
+  rotate: false
+  xy: 488, 714
+  size: 75, 265
+  orig: 77, 267
+  offset: 1, 1
+  index: -1
+zhu2
+  rotate: false
+  xy: 488, 714
+  size: 75, 265
+  orig: 77, 267
+  offset: 1, 1
+  index: -1
+zuoqiang
+  rotate: true
+  xy: 2, 2
+  size: 464, 505
+  orig: 466, 507
+  offset: 1, 1
+  index: -1

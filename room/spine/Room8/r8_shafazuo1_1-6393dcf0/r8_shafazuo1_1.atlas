@@ -1,0 +1,153 @@
+
+r8_shafazuo1_1.png
+size: 523,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_baozhen
+  rotate: true
+  xy: 79, 6
+  size: 62, 63
+  orig: 64, 65
+  offset: 1, 1
+  index: -1
+1_huaban
+  rotate: false
+  xy: 247, 81
+  size: 178, 127
+  orig: 180, 129
+  offset: 1, 1
+  index: -1
+1_shafa1
+  rotate: false
+  xy: 2, 264
+  size: 291, 257
+  orig: 293, 259
+  offset: 1, 1
+  index: -1
+1_shafa2
+  rotate: true
+  xy: 295, 249
+  size: 272, 216
+  orig: 274, 218
+  offset: 1, 1
+  index: -1
+2_chaji1
+  rotate: false
+  xy: 2, 70
+  size: 243, 192
+  orig: 245, 194
+  offset: 1, 1
+  index: -1
+3_cao1
+  rotate: false
+  xy: 372, 10
+  size: 22, 19
+  orig: 25, 21
+  offset: 2, 1
+  index: -1
+3_cao2
+  rotate: true
+  xy: 363, 219
+  size: 28, 34
+  orig: 31, 36
+  offset: 1, 1
+  index: -1
+3_huapen
+  rotate: true
+  xy: 144, 28
+  size: 40, 43
+  orig: 42, 45
+  offset: 1, 1
+  index: -1
+3_huaping1
+  rotate: true
+  xy: 343, 31
+  size: 48, 76
+  orig: 50, 78
+  offset: 1, 1
+  index: -1
+3_huaping2
+  rotate: true
+  xy: 421, 24
+  size: 51, 97
+  orig: 53, 99
+  offset: 1, 1
+  index: -1
+baie_zbiaoqing
+  rotate: true
+  xy: 289, 216
+  size: 31, 40
+  orig: 34, 45
+  offset: 1, 2
+  index: -1
+baie_zshenti
+  rotate: false
+  xy: 247, 2
+  size: 94, 77
+  orig: 96, 80
+  offset: 1, 2
+  index: -1
+baie_ztou
+  rotate: false
+  xy: 2, 6
+  size: 75, 62
+  orig: 77, 67
+  offset: 1, 3
+  index: -1
+baie_zyoujiao
+  rotate: false
+  xy: 189, 42
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+baie_zyoushou
+  rotate: false
+  xy: 399, 219
+  size: 24, 28
+  orig: 26, 30
+  offset: 1, 1
+  index: -1
+baie_zyoushou2
+  rotate: true
+  xy: 189, 24
+  size: 16, 17
+  orig: 18, 19
+  offset: 1, 1
+  index: -1
+baie_zzuojiao
+  rotate: false
+  xy: 396, 2
+  size: 17, 27
+  orig: 19, 29
+  offset: 1, 1
+  index: -1
+baie_zzuoshou
+  rotate: true
+  xy: 331, 218
+  size: 29, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 247, 210
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: true
+  xy: 427, 77
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1
+zzz
+  rotate: true
+  xy: 343, 9
+  size: 20, 27
+  orig: 23, 29
+  offset: 1, 1
+  index: -1

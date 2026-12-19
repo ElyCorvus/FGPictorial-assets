@@ -1,0 +1,69 @@
+
+r3_geban1_1.png
+size: 456,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dizuo
+  rotate: false
+  xy: 2, 66
+  size: 452, 273
+  orig: 455, 275
+  offset: 1, 1
+  index: -1
+men1
+  rotate: true
+  xy: 203, 341
+  size: 113, 246
+  orig: 115, 248
+  offset: 1, 1
+  index: -1
+men2
+  rotate: true
+  xy: 203, 341
+  size: 113, 246
+  orig: 115, 248
+  offset: 1, 1
+  index: -1
+men3
+  rotate: true
+  xy: 203, 341
+  size: 113, 246
+  orig: 115, 248
+  offset: 1, 1
+  index: -1
+men4
+  rotate: true
+  xy: 203, 341
+  size: 113, 246
+  orig: 115, 248
+  offset: 1, 1
+  index: -1
+shuan1
+  rotate: true
+  xy: 2, 437
+  size: 17, 145
+  orig: 19, 147
+  offset: 1, 1
+  index: -1
+shuan2
+  rotate: true
+  xy: 2, 437
+  size: 17, 145
+  orig: 19, 147
+  offset: 1, 1
+  index: -1
+shuan3
+  rotate: true
+  xy: 2, 437
+  size: 17, 145
+  orig: 19, 147
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 149, 414
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

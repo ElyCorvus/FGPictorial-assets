@@ -1,0 +1,62 @@
+
+r1_gouwulan1.png
+size: 377,377
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lanzi1shang
+  rotate: true
+  xy: 269, 273
+  size: 102, 106
+  orig: 105, 108
+  offset: 1, 1
+  index: -1
+lanzi2shang
+  rotate: true
+  xy: 269, 273
+  size: 102, 106
+  orig: 105, 108
+  offset: 1, 1
+  index: -1
+lanzi1xia
+  rotate: true
+  xy: 165, 278
+  size: 97, 102
+  orig: 99, 104
+  offset: 1, 1
+  index: -1
+lanzi2xia
+  rotate: true
+  xy: 165, 278
+  size: 97, 102
+  orig: 99, 104
+  offset: 1, 1
+  index: -1
+lanzi3
+  rotate: false
+  xy: 56, 284
+  size: 107, 91
+  orig: 110, 93
+  offset: 2, 1
+  index: -1
+lanzi4
+  rotate: false
+  xy: 56, 284
+  size: 107, 91
+  orig: 110, 93
+  offset: 2, 1
+  index: -1
+lanzi5
+  rotate: false
+  xy: 56, 284
+  size: 107, 91
+  orig: 110, 93
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 335
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

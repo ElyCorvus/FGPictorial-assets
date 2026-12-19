@@ -1,0 +1,146 @@
+
+r16_changshafa1.png
+size: 608,608
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_safa1
+  rotate: false
+  xy: 2, 316
+  size: 383, 290
+  orig: 383, 291
+  offset: 0, 0
+  index: -1
+1_safadian1
+  rotate: false
+  xy: 387, 297
+  size: 155, 155
+  orig: 155, 156
+  offset: 0, 0
+  index: -1
+1_safadian3
+  rotate: false
+  xy: 387, 297
+  size: 155, 155
+  orig: 155, 156
+  offset: 0, 0
+  index: -1
+2_safadian2
+  rotate: false
+  xy: 387, 297
+  size: 155, 155
+  orig: 155, 156
+  offset: 0, 0
+  index: -1
+1_safadian2
+  rotate: true
+  xy: 237, 114
+  size: 200, 132
+  orig: 202, 132
+  offset: 1, 0
+  index: -1
+1_safadian4
+  rotate: true
+  xy: 237, 114
+  size: 200, 132
+  orig: 202, 132
+  offset: 1, 0
+  index: -1
+2_safadian1
+  rotate: true
+  xy: 237, 114
+  size: 200, 132
+  orig: 202, 132
+  offset: 1, 0
+  index: -1
+2_dianzi1
+  rotate: false
+  xy: 387, 454
+  size: 183, 152
+  orig: 183, 152
+  offset: 0, 0
+  index: -1
+2_safa1
+  rotate: false
+  xy: 2, 91
+  size: 233, 223
+  orig: 234, 223
+  offset: 0, 0
+  index: -1
+2_safa2
+  rotate: false
+  xy: 371, 148
+  size: 130, 147
+  orig: 130, 147
+  offset: 0, 0
+  index: -1
+3_dianzi1
+  rotate: false
+  xy: 247, 3
+  size: 114, 109
+  orig: 114, 109
+  offset: 0, 0
+  index: -1
+3_dianzi2
+  rotate: false
+  xy: 371, 27
+  size: 128, 119
+  orig: 128, 119
+  offset: 0, 0
+  index: -1
+baie_biaoqing
+  rotate: false
+  xy: 557, 157
+  size: 38, 40
+  orig: 41, 43
+  offset: 1, 2
+  index: -1
+baie_shenti
+  rotate: true
+  xy: 503, 199
+  size: 96, 93
+  orig: 99, 95
+  offset: 2, 1
+  index: -1
+baie_shou
+  rotate: false
+  xy: 572, 579
+  size: 34, 27
+  orig: 38, 30
+  offset: 1, 1
+  index: -1
+baie_tou
+  rotate: true
+  xy: 174, 6
+  size: 83, 71
+  orig: 85, 73
+  offset: 1, 1
+  index: -1
+baie_yjiao
+  rotate: true
+  xy: 544, 425
+  size: 27, 18
+  orig: 29, 20
+  offset: 1, 1
+  index: -1
+baie_zjiao
+  rotate: true
+  xy: 544, 425
+  size: 27, 18
+  orig: 29, 20
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 503, 157
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 6
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1

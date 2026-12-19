@@ -1,0 +1,48 @@
+
+r18_yinbindengguan1.png
+size: 1045,1045
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_banzi
+  rotate: true
+  xy: 2, 510
+  size: 292, 503
+  orig: 294, 505
+  offset: 1, 1
+  index: -1
+1_d1
+  rotate: true
+  xy: 507, 479
+  size: 323, 536
+  orig: 325, 538
+  offset: 1, 1
+  index: -1
+deng
+  rotate: false
+  xy: 56, 810
+  size: 278, 233
+  orig: 280, 235
+  offset: 1, 1
+  index: -1
+liang
+  rotate: false
+  xy: 336, 804
+  size: 283, 239
+  orig: 286, 242
+  offset: 1, 2
+  index: -1
+mie
+  rotate: false
+  xy: 621, 804
+  size: 283, 239
+  orig: 286, 242
+  offset: 1, 2
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 1003
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

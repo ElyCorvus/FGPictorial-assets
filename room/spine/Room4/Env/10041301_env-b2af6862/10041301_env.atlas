@@ -1,0 +1,34 @@
+
+10041301_env.png
+size: 713,713
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lanzi
+  rotate: false
+  xy: 244, 437
+  size: 357, 274
+  orig: 359, 277
+  offset: 1, 1
+  index: -1
+paizi
+  rotate: true
+  xy: 56, 568
+  size: 143, 186
+  orig: 145, 190
+  offset: 1, 2
+  index: -1
+qiang
+  rotate: true
+  xy: 2, 79
+  size: 356, 709
+  orig: 359, 711
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 671
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

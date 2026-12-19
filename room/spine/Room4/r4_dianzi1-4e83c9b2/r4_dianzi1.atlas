@@ -1,0 +1,20 @@
+
+r4_dianzi1.png
+size: 987,562
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianzi
+  rotate: false
+  xy: 2, 2
+  size: 941, 558
+  orig: 943, 560
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 945, 508
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

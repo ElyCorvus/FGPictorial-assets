@@ -1,0 +1,90 @@
+
+r14_zhijiaohuatan1.png
+size: 1037,1037
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_huatan
+  rotate: false
+  xy: 2, 831
+  size: 466, 204
+  orig: 468, 206
+  offset: 1, 1
+  index: -1
+2_cao
+  rotate: false
+  xy: 470, 828
+  size: 455, 207
+  orig: 455, 207
+  offset: 0, 0
+  index: -1
+2_hua1
+  rotate: true
+  xy: 927, 982
+  size: 53, 54
+  orig: 57, 56
+  offset: 1, 1
+  index: -1
+2_hua2
+  rotate: false
+  xy: 927, 903
+  size: 39, 37
+  orig: 41, 40
+  offset: 1, 1
+  index: -1
+2_hua3
+  rotate: true
+  xy: 927, 865
+  size: 36, 38
+  orig: 39, 40
+  offset: 2, 1
+  index: -1
+2_hua4
+  rotate: false
+  xy: 927, 942
+  size: 41, 38
+  orig: 44, 42
+  offset: 1, 2
+  index: -1
+2_hua5
+  rotate: true
+  xy: 967, 836
+  size: 36, 37
+  orig: 38, 40
+  offset: 1, 2
+  index: -1
+2_hua6
+  rotate: true
+  xy: 970, 913
+  size: 38, 39
+  orig: 41, 42
+  offset: 2, 2
+  index: -1
+2_hua7
+  rotate: false
+  xy: 968, 874
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1
+2_hua8
+  rotate: false
+  xy: 927, 827
+  size: 36, 36
+  orig: 39, 38
+  offset: 2, 1
+  index: -1
+2_hua9
+  rotate: false
+  xy: 983, 953
+  size: 40, 40
+  orig: 42, 42
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 983, 995
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

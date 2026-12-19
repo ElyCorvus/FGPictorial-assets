@@ -1,0 +1,48 @@
+
+r3_penzai1.png
+size: 335,169
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jing
+  rotate: true
+  xy: 2, 2
+  size: 165, 208
+  orig: 167, 210
+  offset: 1, 1
+  index: -1
+pen
+  rotate: false
+  xy: 212, 78
+  size: 72, 89
+  orig: 74, 91
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 286, 61
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
+ye1
+  rotate: false
+  xy: 212, 7
+  size: 61, 69
+  orig: 63, 72
+  offset: 1, 2
+  index: -1
+ye2
+  rotate: false
+  xy: 275, 21
+  size: 40, 38
+  orig: 43, 40
+  offset: 1, 1
+  index: -1
+ye3
+  rotate: true
+  xy: 286, 115
+  size: 52, 47
+  orig: 54, 49
+  offset: 1, 1
+  index: -1

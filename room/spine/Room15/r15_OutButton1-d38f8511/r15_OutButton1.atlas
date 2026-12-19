@@ -1,0 +1,20 @@
+
+r15_OutButton1.png
+size: 254,254
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ditan
+  rotate: false
+  xy: 2, 147
+  size: 169, 105
+  orig: 169, 105
+  offset: 0, 0
+  index: -1
+jiantou
+  rotate: true
+  xy: 173, 167
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1

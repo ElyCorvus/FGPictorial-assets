@@ -1,0 +1,83 @@
+
+10070001_evn.png
+size: 293,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bandeng
+  rotate: false
+  xy: 193, 22
+  size: 98, 85
+  orig: 100, 87
+  offset: 1, 1
+  index: -1
+hua1
+  rotate: true
+  xy: 2, 436
+  size: 106, 236
+  orig: 108, 238
+  offset: 1, 1
+  index: -1
+hua2
+  rotate: true
+  xy: 2, 328
+  size: 106, 236
+  orig: 108, 238
+  offset: 1, 1
+  index: -1
+jiang
+  rotate: true
+  xy: 240, 428
+  size: 55, 48
+  orig: 57, 50
+  offset: 1, 1
+  index: -1
+qizhi
+  rotate: false
+  xy: 2, 3
+  size: 89, 221
+  orig: 91, 223
+  offset: 1, 1
+  index: -1
+shanzi
+  rotate: true
+  xy: 240, 485
+  size: 57, 51
+  orig: 59, 53
+  offset: 1, 1
+  index: -1
+shousi
+  rotate: true
+  xy: 93, 2
+  size: 105, 98
+  orig: 107, 100
+  offset: 1, 1
+  index: -1
+shuye
+  rotate: false
+  xy: 2, 226
+  size: 170, 100
+  orig: 172, 102
+  offset: 1, 1
+  index: -1
+zhaopaibian1
+  rotate: false
+  xy: 240, 226
+  size: 44, 200
+  orig: 46, 203
+  offset: 1, 2
+  index: -1
+zhaopaibian2
+  rotate: false
+  xy: 240, 226
+  size: 44, 200
+  orig: 46, 203
+  offset: 1, 2
+  index: -1
+zhaopaidi
+  rotate: false
+  xy: 93, 109
+  size: 174, 115
+  orig: 176, 118
+  offset: 1, 1
+  index: -1

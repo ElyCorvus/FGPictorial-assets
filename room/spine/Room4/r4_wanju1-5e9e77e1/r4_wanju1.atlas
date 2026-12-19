@@ -1,0 +1,55 @@
+
+r4_wanju1.png
+size: 268,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bandian
+  rotate: false
+  xy: 173, 76
+  size: 65, 59
+  orig: 67, 62
+  offset: 1, 1
+  index: -1
+hezishang
+  rotate: false
+  xy: 2, 25
+  size: 169, 101
+  orig: 171, 132
+  offset: 1, 1
+  index: -1
+hezixia
+  rotate: false
+  xy: 2, 128
+  size: 169, 138
+  orig: 171, 141
+  offset: 1, 1
+  index: -1
+sanjiao
+  rotate: false
+  xy: 173, 18
+  size: 51, 56
+  orig: 53, 58
+  offset: 1, 1
+  index: -1
+shaizi
+  rotate: false
+  xy: 173, 199
+  size: 69, 67
+  orig: 71, 69
+  offset: 1, 1
+  index: -1
+xing
+  rotate: false
+  xy: 173, 137
+  size: 68, 60
+  orig: 70, 62
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 226, 22
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

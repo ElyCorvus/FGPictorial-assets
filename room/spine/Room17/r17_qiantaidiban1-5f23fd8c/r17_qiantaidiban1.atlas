@@ -1,0 +1,48 @@
+
+r17_qiantaidiban1.png
+size: 1033,1033
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_diban1
+  rotate: false
+  xy: 2, 85
+  size: 793, 470
+  orig: 794, 470
+  offset: 1, 0
+  index: -1
+1_diban2
+  rotate: false
+  xy: 2, 9
+  size: 108, 74
+  orig: 108, 74
+  offset: 0, 0
+  index: -1
+1_diban4
+  rotate: false
+  xy: 2, 557
+  size: 792, 474
+  orig: 792, 475
+  offset: 0, 1
+  index: -1
+1_zhuangs1
+  rotate: false
+  xy: 112, 2
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+1_zhuangs1b
+  rotate: false
+  xy: 140, 2
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 112, 31
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

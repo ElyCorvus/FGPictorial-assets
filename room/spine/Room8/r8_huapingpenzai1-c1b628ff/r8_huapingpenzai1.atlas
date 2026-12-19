@@ -1,0 +1,76 @@
+
+r8_huapingpenzai1.png
+size: 191,467
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_changhuaping
+  rotate: false
+  xy: 123, 119
+  size: 65, 156
+  orig: 67, 159
+  offset: 1, 2
+  index: -1
+1_xiangzi1
+  rotate: false
+  xy: 2, 126
+  size: 111, 99
+  orig: 113, 101
+  offset: 1, 1
+  index: -1
+1_xiangzi2
+  rotate: false
+  xy: 2, 227
+  size: 119, 111
+  orig: 121, 113
+  offset: 1, 1
+  index: -1
+2_huaping
+  rotate: true
+  xy: 2, 340
+  size: 125, 134
+  orig: 127, 138
+  offset: 1, 2
+  index: -1
+2_yezi1
+  rotate: false
+  xy: 138, 356
+  size: 51, 109
+  orig: 53, 112
+  offset: 1, 2
+  index: -1
+2_yezi2
+  rotate: false
+  xy: 2, 56
+  size: 101, 68
+  orig: 103, 70
+  offset: 1, 1
+  index: -1
+2_yezi3
+  rotate: false
+  xy: 105, 26
+  size: 69, 91
+  orig: 71, 93
+  offset: 1, 1
+  index: -1
+2_yezi4
+  rotate: true
+  xy: 138, 277
+  size: 77, 50
+  orig: 79, 53
+  offset: 1, 1
+  index: -1
+2_yezi5
+  rotate: false
+  xy: 2, 3
+  size: 56, 51
+  orig: 58, 53
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 60, 2
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

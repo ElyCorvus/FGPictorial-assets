@@ -1,0 +1,41 @@
+
+r16_taidenggui1.png
+size: 262,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_guizi1
+  rotate: false
+  xy: 2, 2
+  size: 156, 106
+  orig: 158, 107
+  offset: 1, 0
+  index: -1
+1_guizi2
+  rotate: false
+  xy: 2, 110
+  size: 145, 150
+  orig: 145, 150
+  offset: 0, 0
+  index: -1
+1_taideng1
+  rotate: true
+  xy: 149, 142
+  size: 118, 105
+  orig: 119, 106
+  offset: 1, 1
+  index: -1
+1_taideng2
+  rotate: true
+  xy: 160, 82
+  size: 58, 67
+  orig: 58, 67
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 160, 28
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,41 @@
+
+r18_wutaidiban1.png
+size: 894,894
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+louti1
+  rotate: false
+  xy: 56, 817
+  size: 90, 75
+  orig: 92, 82
+  offset: 1, 1
+  index: -1
+louti2
+  rotate: false
+  xy: 148, 810
+  size: 89, 82
+  orig: 92, 84
+  offset: 1, 1
+  index: -1
+wutai1
+  rotate: false
+  xy: 239, 719
+  size: 477, 173
+  orig: 519, 177
+  offset: 2, 1
+  index: -1
+wutai2
+  rotate: false
+  xy: 2, 191
+  size: 890, 526
+  orig: 893, 528
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 852
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1
