@@ -1,5 +1,5 @@
 {
-  "notice": "卡牌赛季「冬日暖意」最后一周，大家佛系游玩，能集齐则集齐，集不齐不要梭哈。\n本周活动推荐 汉堡≈烹调>木桶≫可乐",
+  "notice": "卡牌赛季「冬日暖意」最后一周，大家佛系游玩，能集齐则集齐，集不齐不要梭哈。\n现在芝士也要5天菜了，性价比有所下降。\n本周活动没有推荐度排序，大家随缘做，没菜就囤，有菜就交（。）",
   "changelog": [
     {
       "date": "2026-12-18",
@@ -96,56 +96,56 @@
       {
         "label": "周一",
         "acts": [
-          "FloatRace",
+          "CloudMelodies",
           "Clover"
         ]
       },
       {
         "label": "周二",
         "acts": [
-          "FireRank",
+          "UpgradeRace",
           "DoubleCardPack"
         ]
       },
       {
         "label": "周三",
         "acts": [
-          "FireRank",
-          "DrawerRush",
-          "Gems"
+          "UpgradeRace",
+          "DrawerRush"
         ]
       },
       {
         "label": "周四",
         "acts": [
-          "birdToFly",
-          "SurpriseBox",
-          "Gems"
+          "GymSprint",
+          "BigdayRush",
+          "SurpriseBox"
         ]
       },
       {
         "label": "周五",
         "acts": [
-          "Burger"
+          "bumperCar",
+          "BigdayRush"
         ]
       },
       {
         "label": "周六",
         "acts": [
-          "Burger",
+          "bumperCar",
+          "BigdayRush",
           "DoubleCardPack"
         ]
       },
       {
         "label": "周日",
         "acts": [
-          "Burger",
-          "ClimbTower",
-          "DoubleCardPack"
+          "bumperCar",
+          "ClimbTower"
         ]
       }
     ],
-    "weekStart": "2026-12-21"
+    "weekStart": "2026-12-28"
   },
   "thanks": {
     "list": [
@@ -194,23 +194,23 @@
         "amount": 10
       },
       {
-        "name": "牵羊一起看世界",
-        "amount": 10
-      },
-      {
         "name": "Crescent",
         "amount": 8
+      },
+      {
+        "name": "牵羊一起看世界",
+        "amount": 10
       },
       {
         "name": "温雅",
         "amount": 6.66
       },
       {
-        "name": "露琪娅",
+        "name": "了了",
         "amount": 6
       },
       {
-        "name": "了了",
+        "name": "露琪娅",
         "amount": 6
       },
       {
@@ -230,11 +230,7 @@
         "amount": 5
       },
       {
-        "name": "打雷",
-        "amount": 5
-      },
-      {
-        "name": "夏目有只猫",
+        "name": "jo",
         "amount": 5
       },
       {
@@ -242,11 +238,15 @@
         "amount": 5
       },
       {
+        "name": "打雷",
+        "amount": 5
+      },
+      {
         "name": "半颗云丸",
         "amount": 5
       },
       {
-        "name": "jo",
+        "name": "夏目有只猫",
         "amount": 5
       },
       {
@@ -338,12 +338,12 @@
         "amount": 2
       },
       {
-        "name": "＃",
-        "amount": 2
-      },
-      {
         "name": "tutrly",
         "amount": 1
+      },
+      {
+        "name": "＃",
+        "amount": 2
       }
     ]
   },
@@ -351,5 +351,5 @@
     "mode": "auto",
     "probeTimeoutMs": 3000
   },
-  "updatedAt": "2026-12-23T07:59:12.743Z"
+  "updatedAt": "2026-12-27T18:36:10.056Z"
 }
