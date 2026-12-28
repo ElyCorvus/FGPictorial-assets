@@ -1,5 +1,5 @@
 {
-  "notice": "【醒目提示】凌晨发生了错误的数据更新事故，小部分用户可能会看到不完整的“小鹅照相馆”副棋盘图鉴页面，这个页面当前不能正常使用，请无视它直到下次更新。\n当前的本周活动时间表同样未必准确，以上午的官方更新为准。\n\n现在芝士也要5天菜了，性价比有所下降。\n本周活动没有推荐度排序，大家随缘做，没菜就囤，有菜就交（。）",
+  "notice": "【醒目提示】凌晨发生了错误的数据更新事故，小部分用户可能会看到不完整的“小鹅照相馆”副棋盘图鉴页面，这个页面当前不能正常使用，请无视它直到下次更新。\n\n现在芝士也要5天菜了，性价比有所下降。\n本周活动没有推荐度排序，大家随缘做，没菜就囤，有菜就交（。）",
   "changelog": [
     {
       "date": "2026-12-18",
@@ -103,14 +103,14 @@
       {
         "label": "周二",
         "acts": [
-          "UpgradeRace",
+          "WeightRace",
           "DoubleCardPack"
         ]
       },
       {
         "label": "周三",
         "acts": [
-          "UpgradeRace",
+          "WeightRace",
           "DrawerRush"
         ]
       },
@@ -126,7 +126,8 @@
         "label": "周五",
         "acts": [
           "bumperCar",
-          "BigdayRush"
+          "BigdayRush",
+          "Gems"
         ]
       },
       {
@@ -134,14 +135,16 @@
         "acts": [
           "bumperCar",
           "BigdayRush",
-          "DoubleCardPack"
+          "DoubleCardPack",
+          "Gems"
         ]
       },
       {
         "label": "周日",
         "acts": [
           "bumperCar",
-          "ClimbTower"
+          "ClimbTower",
+          "Gems"
         ]
       }
     ],
@@ -351,5 +354,5 @@
     "mode": "auto",
     "probeTimeoutMs": 3000
   },
-  "updatedAt": "2026-12-27T18:58:07.406Z"
+  "updatedAt": "2026-12-28T02:07:01.458Z"
 }
