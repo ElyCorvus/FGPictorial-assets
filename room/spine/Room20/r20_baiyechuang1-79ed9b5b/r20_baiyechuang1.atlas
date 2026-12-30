@@ -1,0 +1,132 @@
+
+r20_baiyechuang1.png
+size: 815,815
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_baiye1
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye2
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye3
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye4
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye5
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye6
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye7
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye8
+  rotate: false
+  xy: 521, 67
+  size: 246, 154
+  orig: 248, 156
+  offset: 1, 1
+  index: -1
+1_baiye9
+  rotate: false
+  xy: 276, 52
+  size: 243, 155
+  orig: 245, 158
+  offset: 1, 1
+  index: -1
+1_beijing
+  rotate: false
+  xy: 2, 44
+  size: 272, 420
+  orig: 275, 422
+  offset: 1, 1
+  index: -1
+1_chuangding
+  rotate: false
+  xy: 453, 223
+  size: 331, 234
+  orig: 333, 236
+  offset: 1, 1
+  index: -1
+1_chuanghu
+  rotate: false
+  xy: 484, 459
+  size: 243, 354
+  orig: 245, 356
+  offset: 1, 1
+  index: -1
+1_chuangkuang1
+  rotate: false
+  xy: 729, 514
+  size: 37, 299
+  orig: 40, 301
+  offset: 1, 1
+  index: -1
+1_chuangkuang2
+  rotate: false
+  xy: 729, 514
+  size: 37, 299
+  orig: 40, 301
+  offset: 1, 1
+  index: -1
+1_dipingxian
+  rotate: false
+  xy: 2, 466
+  size: 480, 347
+  orig: 483, 349
+  offset: 1, 1
+  index: -1
+1_hengliang
+  rotate: true
+  xy: 276, 209
+  size: 255, 175
+  orig: 257, 177
+  offset: 1, 1
+  index: -1
+1_xiangkuang
+  rotate: true
+  xy: 521, 6
+  size: 59, 94
+  orig: 61, 96
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 2
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

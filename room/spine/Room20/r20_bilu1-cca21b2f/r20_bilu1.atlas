@@ -1,0 +1,174 @@
+
+r20_bilu1.png
+size: 638,638
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_luzidi
+  rotate: true
+  xy: 482, 66
+  size: 230, 140
+  orig: 232, 143
+  offset: 1, 2
+  index: -1
+1_luzishang
+  rotate: true
+  xy: 306, 66
+  size: 230, 174
+  orig: 232, 177
+  offset: 1, 1
+  index: -1
+1_luzixia
+  rotate: false
+  xy: 535, 476
+  size: 83, 77
+  orig: 86, 80
+  offset: 2, 1
+  index: -1
+1_qiang
+  rotate: false
+  xy: 2, 338
+  size: 302, 298
+  orig: 304, 300
+  offset: 1, 1
+  index: -1
+1_qiangtai
+  rotate: true
+  xy: 306, 298
+  size: 338, 227
+  orig: 340, 229
+  offset: 1, 1
+  index: -1
+1_qiangxia
+  rotate: false
+  xy: 2, 136
+  size: 302, 200
+  orig: 304, 203
+  offset: 1, 1
+  index: -1
+2_mutou1
+  rotate: false
+  xy: 535, 433
+  size: 55, 41
+  orig: 58, 43
+  offset: 1, 1
+  index: -1
+2_mutou2
+  rotate: false
+  xy: 562, 10
+  size: 42, 54
+  orig: 44, 56
+  offset: 1, 1
+  index: -1
+2_mutou3
+  rotate: false
+  xy: 120, 2
+  size: 53, 36
+  orig: 55, 38
+  offset: 1, 1
+  index: -1
+2_xiaoluzishang
+  rotate: true
+  xy: 535, 555
+  size: 81, 84
+  orig: 84, 86
+  offset: 2, 1
+  index: -1
+2_xiaoluzixia
+  rotate: true
+  xy: 2, 2
+  size: 132, 116
+  orig: 134, 119
+  offset: 1, 1
+  index: -1
+3_dingzi
+  rotate: false
+  xy: 606, 44
+  size: 22, 20
+  orig: 24, 23
+  offset: 1, 1
+  index: -1
+3_guanzi
+  rotate: false
+  xy: 286, 3
+  size: 60, 61
+  orig: 63, 63
+  offset: 1, 1
+  index: -1
+3_huapen
+  rotate: false
+  xy: 196, 56
+  size: 88, 78
+  orig: 90, 82
+  offset: 1, 2
+  index: -1
+3_shuihushang
+  rotate: false
+  xy: 589, 367
+  size: 38, 51
+  orig: 40, 53
+  offset: 1, 1
+  index: -1
+3_shuihuxia
+  rotate: false
+  xy: 120, 40
+  size: 74, 94
+  orig: 76, 96
+  offset: 1, 1
+  index: -1
+3_yezi1
+  rotate: true
+  xy: 518, 2
+  size: 62, 42
+  orig: 64, 44
+  offset: 1, 1
+  index: -1
+3_yezi2
+  rotate: true
+  xy: 226, 2
+  size: 52, 54
+  orig: 54, 56
+  offset: 1, 1
+  index: -1
+3_yezi3
+  rotate: true
+  xy: 409, 4
+  size: 60, 51
+  orig: 62, 53
+  offset: 1, 1
+  index: -1
+3_yezi4
+  rotate: true
+  xy: 462, 8
+  size: 56, 54
+  orig: 58, 56
+  offset: 1, 1
+  index: -1
+3_yezi5
+  rotate: true
+  xy: 592, 420
+  size: 54, 41
+  orig: 56, 43
+  offset: 1, 1
+  index: -1
+3_yezi6
+  rotate: false
+  xy: 348, 5
+  size: 59, 59
+  orig: 61, 61
+  offset: 1, 1
+  index: -1
+3_yezi7
+  rotate: false
+  xy: 175, 3
+  size: 49, 35
+  orig: 51, 37
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: true
+  xy: 535, 391
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,153 @@
+
+r20_bilugui1.png
+size: 629,629
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_guizi1
+  rotate: false
+  xy: 2, 204
+  size: 203, 204
+  orig: 205, 206
+  offset: 1, 1
+  index: -1
+1_guizi2
+  rotate: false
+  xy: 2, 204
+  size: 203, 204
+  orig: 205, 206
+  offset: 1, 1
+  index: -1
+1_guizi1di
+  rotate: true
+  xy: 207, 189
+  size: 219, 144
+  orig: 222, 146
+  offset: 1, 1
+  index: -1
+1_guizi2di
+  rotate: false
+  xy: 353, 132
+  size: 213, 142
+  orig: 216, 144
+  offset: 2, 1
+  index: -1
+1_guizimuban1
+  rotate: true
+  xy: 365, 276
+  size: 351, 216
+  orig: 353, 218
+  offset: 1, 1
+  index: -1
+1_guizimuban2
+  rotate: false
+  xy: 2, 410
+  size: 361, 217
+  orig: 363, 219
+  offset: 1, 1
+  index: -1
+2_pingzi
+  rotate: true
+  xy: 2, 16
+  size: 71, 103
+  orig: 73, 106
+  offset: 1, 2
+  index: -1
+2_zhidai1
+  rotate: true
+  xy: 430, 62
+  size: 68, 84
+  orig: 70, 86
+  offset: 1, 1
+  index: -1
+2_zhidai2
+  rotate: true
+  xy: 430, 62
+  size: 68, 84
+  orig: 70, 86
+  offset: 1, 1
+  index: -1
+2_zhidai3
+  rotate: true
+  xy: 430, 62
+  size: 68, 84
+  orig: 70, 86
+  offset: 1, 1
+  index: -1
+3_lanzishang
+  rotate: true
+  xy: 166, 28
+  size: 126, 137
+  orig: 130, 140
+  offset: 2, 1
+  index: -1
+3_lanzixia
+  rotate: false
+  xy: 305, 11
+  size: 123, 119
+  orig: 126, 121
+  offset: 2, 1
+  index: -1
+3_zhuobu
+  rotate: false
+  xy: 2, 89
+  size: 162, 113
+  orig: 162, 113
+  offset: 0, 0
+  index: -1
+4_dasuan1
+  rotate: true
+  xy: 107, 2
+  size: 38, 41
+  orig: 40, 45
+  offset: 1, 2
+  index: -1
+4_dasuan2
+  rotate: false
+  xy: 166, 156
+  size: 38, 46
+  orig: 40, 49
+  offset: 1, 2
+  index: -1
+4_dasuan3
+  rotate: false
+  xy: 107, 42
+  size: 40, 45
+  orig: 42, 47
+  offset: 1, 1
+  index: -1
+4_xihongshi1
+  rotate: false
+  xy: 516, 92
+  size: 37, 38
+  orig: 39, 40
+  offset: 1, 1
+  index: -1
+4_xihongshi2
+  rotate: false
+  xy: 516, 53
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1
+4_xihongshi3
+  rotate: true
+  xy: 430, 24
+  size: 36, 38
+  orig: 38, 40
+  offset: 1, 1
+  index: -1
+4_xihongshi4
+  rotate: false
+  xy: 555, 93
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 305, 135
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

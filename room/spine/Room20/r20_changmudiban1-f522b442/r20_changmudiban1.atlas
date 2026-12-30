@@ -1,0 +1,20 @@
+
+r20_changmudiban1.png
+size: 1186,1186
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_changmudiban
+  rotate: false
+  xy: 2, 503
+  size: 1140, 681
+  orig: 1140, 681
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1144, 1132
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

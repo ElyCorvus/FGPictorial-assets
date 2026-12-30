@@ -1,0 +1,76 @@
+
+r20_caodi1.png
+size: 695,695
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_caodi
+  rotate: false
+  xy: 2, 307
+  size: 649, 386
+  orig: 649, 386
+  offset: 0, 0
+  index: -1
+1_xiaohua1
+  rotate: true
+  xy: 653, 471
+  size: 34, 33
+  orig: 37, 35
+  offset: 2, 1
+  index: -1
+1_xiaohua2
+  rotate: true
+  xy: 653, 435
+  size: 34, 33
+  orig: 37, 35
+  offset: 1, 1
+  index: -1
+1_xiaohua3
+  rotate: true
+  xy: 653, 595
+  size: 44, 39
+  orig: 48, 42
+  offset: 2, 1
+  index: -1
+1_xiaohua4
+  rotate: true
+  xy: 653, 550
+  size: 43, 39
+  orig: 45, 42
+  offset: 1, 1
+  index: -1
+1_xiaohua5
+  rotate: true
+  xy: 653, 550
+  size: 43, 39
+  orig: 45, 42
+  offset: 1, 1
+  index: -1
+1_xiaohua6
+  rotate: true
+  xy: 653, 361
+  size: 34, 32
+  orig: 36, 34
+  offset: 1, 1
+  index: -1
+1_xiaohua7
+  rotate: true
+  xy: 653, 507
+  size: 41, 36
+  orig: 43, 38
+  offset: 1, 1
+  index: -1
+1_xiaohua8
+  rotate: true
+  xy: 653, 397
+  size: 36, 32
+  orig: 39, 35
+  offset: 2, 2
+  index: -1
+xingxing
+  rotate: false
+  xy: 653, 641
+  size: 40, 52
+  orig: 50, 70
+  offset: 5, 9
+  index: -1

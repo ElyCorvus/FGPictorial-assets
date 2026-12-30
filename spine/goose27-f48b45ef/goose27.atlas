@@ -1,0 +1,265 @@
+
+goose27.png
+size: 328,328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+meishibozhu_bbeidai
+  rotate: false
+  xy: 270, 194
+  size: 56, 50
+  orig: 56, 50
+  offset: 0, 0
+  index: -1
+meishibozhu_bbeidai2
+  rotate: false
+  xy: 136, 16
+  size: 22, 48
+  orig: 22, 48
+  offset: 0, 0
+  index: -1
+meishibozhu_bcuo
+  rotate: true
+  xy: 148, 109
+  size: 49, 34
+  orig: 51, 36
+  offset: 1, 1
+  index: -1
+meishibozhu_bdaimao
+  rotate: false
+  xy: 233, 57
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+meishibozhu_bdui
+  rotate: false
+  xy: 184, 120
+  size: 34, 49
+  orig: 37, 51
+  offset: 1, 1
+  index: -1
+meishibozhu_bfacha
+  rotate: true
+  xy: 160, 33
+  size: 45, 22
+  orig: 47, 24
+  offset: 1, 1
+  index: -1
+meishibozhu_bkuzi
+  rotate: false
+  xy: 174, 256
+  size: 97, 70
+  orig: 97, 70
+  offset: 0, 0
+  index: -1
+meishibozhu_blinjin
+  rotate: false
+  xy: 72, 66
+  size: 77, 24
+  orig: 79, 26
+  offset: 1, 1
+  index: -1
+meishibozhu_bmaozi
+  rotate: true
+  xy: 273, 246
+  size: 80, 51
+  orig: 82, 53
+  offset: 1, 1
+  index: -1
+meishibozhu_bshenti
+  rotate: false
+  xy: 2, 163
+  size: 92, 78
+  orig: 94, 80
+  offset: 1, 1
+  index: -1
+meishibozhu_bshou
+  rotate: false
+  xy: 266, 104
+  size: 27, 32
+  orig: 29, 34
+  offset: 1, 1
+  index: -1
+meishibozhu_bshou1
+  rotate: false
+  xy: 266, 72
+  size: 27, 30
+  orig: 29, 32
+  offset: 1, 1
+  index: -1
+meishibozhu_btou
+  rotate: true
+  xy: 96, 160
+  size: 81, 66
+  orig: 83, 68
+  offset: 1, 1
+  index: -1
+meishibozhu_btoufa
+  rotate: false
+  xy: 2, 5
+  size: 72, 58
+  orig: 74, 58
+  offset: 2, 0
+  index: -1
+meishibozhu_byoujiao
+  rotate: false
+  xy: 261, 27
+  size: 17, 24
+  orig: 19, 26
+  offset: 1, 1
+  index: -1
+meishibozhu_bzuojiao
+  rotate: false
+  xy: 261, 27
+  size: 17, 24
+  orig: 19, 26
+  offset: 1, 1
+  index: -1
+meishibozhu_zbeidai1
+  rotate: true
+  xy: 270, 138
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+meishibozhu_zbeidai2
+  rotate: true
+  xy: 184, 96
+  size: 22, 47
+  orig: 22, 47
+  offset: 0, 0
+  index: -1
+meishibozhu_zcuo
+  rotate: true
+  xy: 184, 58
+  size: 36, 47
+  orig: 38, 49
+  offset: 1, 1
+  index: -1
+meishibozhu_zdaimao
+  rotate: true
+  xy: 243, 173
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+meishibozhu_zdui
+  rotate: true
+  xy: 220, 120
+  size: 49, 33
+  orig: 51, 35
+  offset: 1, 1
+  index: -1
+meishibozhu_zlinjie
+  rotate: false
+  xy: 184, 21
+  size: 46, 35
+  orig: 46, 35
+  offset: 0, 0
+  index: -1
+meishibozhu_zliuhan
+  rotate: true
+  xy: 164, 235
+  size: 6, 8
+  orig: 6, 8
+  offset: 0, 0
+  index: -1
+meishibozhu_zmaikefen
+  rotate: false
+  xy: 160, 4
+  size: 22, 27
+  orig: 24, 29
+  offset: 1, 1
+  index: -1
+meishibozhu_zmaozi
+  rotate: false
+  xy: 76, 12
+  size: 58, 52
+  orig: 60, 54
+  offset: 1, 1
+  index: -1
+meishibozhu_zshenti1
+  rotate: false
+  xy: 174, 207
+  size: 94, 47
+  orig: 94, 47
+  offset: 0, 0
+  index: -1
+meishibozhu_zshenti2
+  rotate: true
+  xy: 2, 65
+  size: 96, 68
+  orig: 96, 68
+  offset: 0, 0
+  index: -1
+meishibozhu_zshou1
+  rotate: false
+  xy: 295, 106
+  size: 27, 30
+  orig: 29, 32
+  offset: 1, 1
+  index: -1
+meishibozhu_zshou2
+  rotate: false
+  xy: 151, 80
+  size: 31, 27
+  orig: 33, 29
+  offset: 1, 1
+  index: -1
+meishibozhu_ztou
+  rotate: false
+  xy: 72, 92
+  size: 74, 66
+  orig: 76, 68
+  offset: 1, 1
+  index: -1
+meishibozhu_ztoufa
+  rotate: false
+  xy: 164, 171
+  size: 77, 34
+  orig: 77, 34
+  offset: 0, 0
+  index: -1
+meishibozhu_zwuguan
+  rotate: false
+  xy: 233, 76
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+meishibozhu_zyanjin
+  rotate: false
+  xy: 184, 2
+  size: 37, 17
+  orig: 39, 19
+  offset: 1, 1
+  index: -1
+meishibozhu_zyoujiao
+  rotate: false
+  xy: 295, 78
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+meishibozhu_zzuojiao
+  rotate: true
+  xy: 266, 53
+  size: 17, 26
+  orig: 19, 28
+  offset: 1, 1
+  index: -1
+meishibozhue_bliuhai
+  rotate: false
+  xy: 232, 22
+  size: 27, 33
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 243
+  size: 170, 83
+  orig: 172, 85
+  offset: 1, 1
+  index: -1
