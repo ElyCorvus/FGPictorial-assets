@@ -1,8 +1,8 @@
 {
-  "releaseId": "v20261218-2",
-  "generatedAt": "2026-12-18T09:21:40.313Z",
+  "releaseId": "v20261231",
+  "generatedAt": "2026-12-31T01:14:09.162Z",
   "keyId": "bd9d63884be6",
-  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261218-2/",
+  "dataBase": "https://7261-ravurn-d4ggetdxs5f31cd04-1475014024.tcb.qcloud.la/v20261231/",
   "assetBase": "https://cdn.jsdelivr.net/gh/ElyCorvus/FGPictorial-assets@main",
   "tables": {
     "main": {
@@ -16,43 +16,43 @@
       "src": "jsd"
     },
     "sub": {
-      "hash": "963e0a1c2d208d2b67ab0a7baef35e651a5d546ead0854a1d0947ae729435aac",
-      "count": 125,
+      "hash": "ad06c2a89f0486e1a04f31cc25c04025312c9e804b588413800019852994180e",
+      "count": 131,
       "file": "data/sub.enc",
-      "bytes": 24196,
-      "plainBytes": 18131,
+      "bytes": 25384,
+      "plainBytes": 19022,
       "fileZ": "data/sub.z.enc",
-      "bytesZ": 3760,
+      "bytesZ": 3944,
       "src": "jsd"
     },
     "item": {
-      "hash": "3b3d9bd64918a7b5e099d7c3e9d2cf6bc6bcf066f56201db8c78581c9a4b8751",
-      "count": 1453,
+      "hash": "144f4e24b689b38a0e7d8cc7b9de6ae305cd7d201b0ba68f70fc714ed9013022",
+      "count": 1520,
       "file": "data/item.enc",
-      "bytes": 385744,
-      "plainBytes": 289292,
+      "bytes": 403868,
+      "plainBytes": 302885,
       "fileZ": "data/item.z.enc",
-      "bytesZ": 109352,
+      "bytesZ": 114156,
       "src": "jsd"
     },
     "recipe": {
-      "hash": "2002a030b8d4d4332b438a1694da1933e19d8c86091fa6ca2eaa9bfe34bc946c",
-      "count": 886,
+      "hash": "67b79626921bddb34051d4041628cea4ae242a096d042213390616e030fdb683",
+      "count": 936,
       "file": "data/recipe.enc",
-      "bytes": 108316,
-      "plainBytes": 81221,
+      "bytes": 114700,
+      "plainBytes": 86009,
       "fileZ": "data/recipe.z.enc",
-      "bytesZ": 11428,
+      "bytesZ": 12068,
       "src": "jsd"
     },
     "daily": {
-      "hash": "7f79729f932eb09428fae527c6af5a5963945a712d9c14f04152d44c16fc0f0a",
-      "count": 600,
+      "hash": "4058dfb81864da8c9c1e3d46e6afd4eb948f72b5e69be9505008b058fd3e2afa",
+      "count": 635,
       "file": "data/daily.enc",
-      "bytes": 271572,
-      "plainBytes": 203663,
+      "bytes": 287436,
+      "plainBytes": 215561,
       "fileZ": "data/daily.z.enc",
-      "bytesZ": 29644,
+      "bytesZ": 31432,
       "src": "jsd"
     },
     "activity": {
@@ -76,63 +76,83 @@
       "src": "jsd"
     },
     "rewards": {
-      "hash": "78681e967aeaa79457c67da2a0b28285949cf2595ec09984a9bee0e4e5b57dc4",
-      "count": 63,
+      "hash": "6f101d00840b98187553e06685fef8153469c0bd68263d2e95323a688dd14c3e",
+      "count": 64,
       "file": "data/rewards.enc",
-      "bytes": 3908,
-      "plainBytes": 2914,
+      "bytes": 3980,
+      "plainBytes": 2968,
       "fileZ": "data/rewards.z.enc",
-      "bytesZ": 1100,
+      "bytesZ": 1112,
       "src": "jsd"
     },
     "generator": {
-      "hash": "e2d8eded21418c2d915d63002d2933dc18a684ffa9f220648cad538c9dc4a647",
-      "count": 139,
+      "hash": "450fc0dfadb245a419b8a97218f4c43f9042d05422bbdc7f24ec79674e4b2b25",
+      "count": 145,
       "file": "data/generator.enc",
-      "bytes": 11084,
-      "plainBytes": 8295,
+      "bytes": 11492,
+      "plainBytes": 8603,
       "fileZ": "data/generator.z.enc",
-      "bytesZ": 1560,
+      "bytesZ": 1616,
       "src": "jsd"
     },
     "chess2": {
-      "hash": "1735e9ade5acacb3875c0c7ae4b3dc6b68d861e0c99533883e2f0e0fae976765",
-      "count": 6,
+      "hash": "2df81e72be70ebd7a777f83b6ec921742458e96bbe78f6b1fa8a173025af8209",
+      "count": 7,
       "file": "data/chess2.enc",
-      "bytes": 108556,
-      "plainBytes": 81400,
+      "bytes": 154772,
+      "plainBytes": 116061,
       "fileZ": "data/chess2.z.enc",
-      "bytesZ": 16016,
+      "bytesZ": 22192,
       "src": "jsd"
     },
     "cardSeasons": {
-      "hash": "2178a2a8d224f04897458c2bd165b87d2dbbe04926f4010bc7bd8e561039f935",
-      "count": 11,
+      "hash": "0fa770f8f274a04d753e3c06d28707337c70291b04bccb9964f54cf735a98a22",
+      "count": 12,
       "file": "data/cardSeasons.enc",
-      "bytes": 126732,
-      "plainBytes": 95033,
+      "bytes": 142300,
+      "plainBytes": 106709,
       "fileZ": "data/cardSeasons.z.enc",
-      "bytesZ": 42540,
+      "bytesZ": 46972,
       "src": "jsd"
     },
     "goose": {
-      "hash": "eaac72dd0b83a4198c9bed5c4d38b9507328ed71a861e4b58d0fc353a29b9eec",
-      "count": 20,
+      "hash": "4f178050be8179a55294d1c6eb664cce15149545cba5e8d75a58ad1ff5f52211",
+      "count": 21,
       "file": "data/goose.enc",
-      "bytes": 24528,
-      "plainBytes": 18380,
+      "bytes": 21116,
+      "plainBytes": 15821,
       "fileZ": "data/goose.z.enc",
-      "bytesZ": 7692,
+      "bytesZ": 7800,
       "src": "jsd"
     },
     "narrative": {
-      "hash": "fe23b72360041ac1eec4b6560eb2d25570e4973b6da293cdabb841c06614d942",
-      "count": 19,
+      "hash": "933fa506c385f67ab3ff0ef656706bda333a7cc515370d71d34c5d34338c6bb6",
+      "count": 20,
       "file": "data/narrative.enc",
-      "bytes": 642308,
-      "plainBytes": 481715,
+      "bytes": 661560,
+      "plainBytes": 496154,
       "fileZ": "data/narrative.z.enc",
-      "bytesZ": 195800,
+      "bytesZ": 203180,
+      "src": "jsd"
+    },
+    "room": {
+      "hash": "ea35641d221543c7691c1886db42fef1b5a1307988b681ca548b9a469fb78bfd",
+      "count": 20,
+      "file": "data/room.enc",
+      "bytes": 2964,
+      "plainBytes": 2205,
+      "fileZ": "data/room.z.enc",
+      "bytesZ": 1228,
+      "src": "jsd"
+    },
+    "roomScene": {
+      "hash": "db8c29cdbe92204fa38a5400abe1348e5a3bd97160250f3e2062a308459faaa4",
+      "count": 20,
+      "file": "data/roomScene.enc",
+      "bytes": 281072,
+      "plainBytes": 210788,
+      "fileZ": "data/roomScene.z.enc",
+      "bytesZ": 61592,
       "src": "jsd"
     }
   },
@@ -154,15 +174,15 @@
     "banner/e357d8cbb1ff.png",
     "banner/f1ddf98255ba.png"
   ],
-  "assetTotalBytes": 16193446,
+  "assetTotalBytes": 17075319,
   "bundle": {
     "file": "data/all.enc",
-    "bytes": 1016020,
+    "bytes": 1103838,
     "src": "jsd"
   },
   "bundleZ": {
     "file": "data/all.z.enc",
-    "bytes": 190744,
+    "bytes": 205750,
     "src": "jsd"
   }
 }
